@@ -4,7 +4,7 @@ Active source remains v0.1.6. Latest owner updates are implemented and independe
 
 Builder: 61/61 scoped offline tests and 99/99 Guides/Crafting Chrome assertions. Independent Reviewer: 79/79 full offline tests, 12/12 PoE 2 EN/VN Chrome checks, current catalog verification and six-page packaging; no actionable findings. Frozen 13 product files stayed stable. Playback, mechanics and private Sheet history were not verified. See TEAM-007 in agent-team/TASKS.md for evidence and delivery.
 
-Prior release delivery is now confirmed: origin/main b5a896e matched local baseline; Pages run45564539281 and its deploy job succeeded, and public Home showed v0.1.6. Current synchronization is ready for commit/push; its deployment must be checked separately. Preserve unrelated dirty v0.1.5/root paths. Remaining content: Ravage Bomb crafting, avatar/WIP, PoE 2 roadmap; counter cleanup confirmation and three historical Shorts browser expectations remain open. No recurring sync runner was added.
+Prior release delivery is now confirmed: origin/main b5a896e matched local baseline; Pages run 45564539281 and its deploy job succeeded, and public Home showed v0.1.6. Current synchronization was pushed and deployed as application commit 95f69d6; see the TEAM-007 delivery receipt below. Preserve unrelated dirty v0.1.5/root paths. Remaining content: Ravage Bomb crafting, avatar/WIP, PoE 2 roadmap; counter cleanup confirmation and three historical Shorts browser expectations remain open. No recurring sync runner was added.
 
 Earlier sections below are historical checkpoints.
 # MistDory v0.1.6 - release resume pack
@@ -49,3 +49,7 @@ Release commit: `c8569d638b346c20a17de05e7df6526828a903cb` (`feat(release): cons
 GitHub Pages run for that release: https://github.com/mphCat/MistDory-PoE/actions/runs/45564457407 . Public API returned in_progress at the last check; no deployment success or live-browser verification is claimed in this receipt. This documentation checkpoint follows the application commit and may trigger another Pages run. Next Coordinator verifies the newest run/SHA and live version label before claiming publication.
 
 Release work is complete for the requested version creation, commit and push. Remaining local changes under v0.1.5 and legacy root paths are preserved recovery/unrelated work, deliberately excluded from release commits. Do not stage or restore them implicitly. Future sessions start with root AGENTS.md, active HANDOFF.md and team HANDOFF/TASKS; agents must be started anew.
+
+## TEAM-007 delivery receipt - 2026-12-01
+
+Application commit 95f69d60c56fab05fc605f81825bf9947f3da09e was committed and pushed to origin/main. Pages run https://github.com/mphCat/MistDory-PoE/actions/runs/46585247907 completed success for this exact SHA. Public JSON checks at https://mphcat.github.io/MistDory-PoE/ confirmed 47/56 videos, 9 PoE1 build snapshots, 4 verified crafting walkthroughs and workbook inspectedAt 2026-12-01. No production playback/full browser verification is claimed. Local preview PID 26644 at 127.0.0.1:8007 served v0.1.6 during review; verify process/source before reuse. No recurring automation was added. Unrelated dirty historical work remains untouched.

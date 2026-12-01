@@ -1,3 +1,8 @@
+# Current handoff - TEAM-007 / v0.1.6 / 2026-12-01
+
+Latest YouTube and linked Google Sheet content synchronization is complete and independently reviewed. Public site: 47/56 videos; PoE1 nine build snapshots, current PoB/warnings/source row links; Crafting four verified CWS walkthroughs and Ravage Bomb pending; PoE2 Builds/current sources 0.5.5. Full offline 79/79, Builder Guides/Crafting Chrome 99/99, independent PoE2 EN/VN Chrome 12/12, fresh catalog verification and six-page packaging passed. No actionable findings.
+
+Application 95f69d60c56fab05fc605f81825bf9947f3da09e pushed and deployed successfully in Pages run 46585247907; public JSON counts/date verified. See active HANDOFF and TASKS TEAM-007 for evidence, remaining scope and limits. No production playback audit, continuous sync or new schedule. Preserve unrelated v0.1.5/root dirty work. Old sections below are historical.
 # Current handoff - TEAM-006 / v0.1.6 / 2026-11-25
 
 This section supersedes older continuation and authorization statements below. User requested crash recovery, v0.1.6, commit and push. Active source and resume pack: [v0.1.6 HANDOFF](../mistdory_v0.1.6/HANDOFF.md). TEAM-006 in TASKS.md records current checks and actual delivery state.
