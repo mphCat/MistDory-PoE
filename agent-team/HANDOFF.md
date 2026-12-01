@@ -2,7 +2,7 @@
 
 User requested persistent /resume, /wrap, /videos and /sheets conventions and editor discovery. Implemented root AGENTS.md rules, four repository skills (.agents/skills) with UI metadata, and bounded video/Sheet recipes under active tasks/. Current session catalog discovered all four skills and user invoked /wrap. Actual visual menu discovery remains unverified; Codex supports $skill invocation. No new application/catalog refresh occurred for this task; TEAM-007 application delivery remains the latest content update.
 
-See active HANDOFF and TASKS TEAM-008 for checks and delivery. Next session uses /resume and current Git state. Preserve unrelated historical work. Earlier sections below are historical.
+Delivery confirmed: configuration commit 65d9b961546d446b8800ea7f86c1888b03f4fefa pushed; Pages run 46589791854 completed success for that exact SHA. See active HANDOFF and TASKS TEAM-008 for checks and delivery. Next session uses /resume and current Git state. Preserve unrelated historical work. Earlier sections below are historical.
 # Current handoff - TEAM-007 / v0.1.6 / 2026-12-01
 
 Latest YouTube and linked Google Sheet content synchronization is complete and independently reviewed. Public site: 47/56 videos; PoE1 nine build snapshots, current PoB/warnings/source row links; Crafting four verified CWS walkthroughs and Ravage Bomb pending; PoE2 Builds/current sources 0.5.5. Full offline 79/79, Builder Guides/Crafting Chrome 99/99, independent PoE2 EN/VN Chrome 12/12, fresh catalog verification and six-page packaging passed. No actionable findings.
