@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "inspectedAt": "2026-12-01",
+  "sources": {
+    "poedb": {"label": "PoEDB", "kind": "database", "url": "https://poedb.tw/us/"},
+    "poe2db": {"label": "PoE2DB", "kind": "database", "url": "https://poe2db.tw/us/"},
+    "poe2event": {"label": "PoE2DB · 0.5.5", "kind": "database", "url": "https://poe2db.tw/us/Version_0.5.5"},
+    "reveal": {"label": "GGG · ExileCon 2026", "kind": "official", "url": "https://www.pathofexile.com/forum/view-thread/4012710"},
+    "announcement": {"label": "GGG · Full Release announcement", "kind": "official", "url": "https://store.steampowered.com/news/app/2694490/view/698779962638862661?l=english"},
+    "keynote": {"label": "GGG · Full Keynote", "kind": "official-video", "url": "https://www.youtube.com/watch?v=yul3Bt_irNY"},
+    "conquerors": {"label": "PoE2DB · Conquerors of Wraeclast", "kind": "database", "url": "https://poe2db.tw/us/Conquerors_of_Wraeclast_league"},
+    "interviews": {"label": "PoE2DB · Interview summary", "kind": "interview-summary", "url": "https://poe2db.tw/us/Version_1.0.0"}
+  },
+  "games": {
+    "poe1": {
+      "name": "Path of Exile 1",
+      "patch": "3.30",
+      "expansion": "Covens of Umbra",
+      "leagues": [{"name": "Covens of Umbra", "kind": "league", "patch": "3.30"}],
+      "sources": ["poedb", "reveal"]
+    },
+    "poe2": {
+      "name": "Path of Exile 2",
+      "patch": "0.5.5",
+      "expansion": "Return of the Ancients",
+      "leagues": [{"name": "Runes of Aldur", "kind": "league", "patch": "0.5"}, {"name": "Forbidden Rites", "kind": "event", "patch": "0.5.5"}],
+      "sources": ["poe2db", "poe2event"]
+    }
+  },
+  "release": {
+    "game": "poe2",
+    "version": "1.0",
+    "league": "Conquerors of Wraeclast",
+    "date": "2026-12-11",
+    "timeZone": "America/Los_Angeles",
+    "zoneLabel": "PST",
+    "precision": "date",
+    "instant": null,
+    "sources": ["reveal", "announcement"]
+  },
+  "topics": [
+    {
+      "id": "army",
+      "title": "Army",
+      "patch": "1.0",
+      "status": "announced",
+      "summary": {"en": "Recruit warriors, deploy troops and fight alongside your army in Conquerors of Wraeclast.", "vi": "Chiêu mộ chiến binh, bố trí quân và cùng đội quân chiến đấu trong Conquerors of Wraeclast."},
+      "details": {"en": "The reveal describes recruitment opportunities and missions throughout the campaign, followed by castle sieges and a new endgame story.", "vi": "Bản công bố giới thiệu cơ hội tuyển quân và nhiệm vụ trong chiến dịch, tiếp nối bằng công thành và cốt truyện endgame mới."},
+      "sources": ["announcement", "conquerors"]
+    },
+    {
+      "id": "strongholds",
+      "title": "Strongholds",
+      "patch": "1.0",
+      "status": "announced",
+      "summary": {"en": "Establish an endgame stronghold. Three factions offer their own fortress styles and troops.", "vi": "Xây thành trì ở endgame. Ba phe có phong cách thành trì và lực lượng quân riêng."},
+      "details": {"en": "GGG also announced faction cooperation to capture castles. This overview is not a tested building order or farming recommendation.", "vi": "GGG cũng công bố việc hợp tác trong phe để chiếm thành. Tổng quan này chưa phải thứ tự xây dựng hay chiến thuật farm đã thử nghiệm."},
+      "sources": ["announcement", "conquerors"]
+    },
+    {
+      "id": "commanders",
+      "title": "Commanders",
+      "patch": "1.0",
+      "status": "announced",
+      "summary": {"en": "Delegate Atlas progression to commanders through a new real-time endgame system.", "vi": "Giao tiến trình Atlas cho các chỉ huy qua hệ thống endgame mới hoạt động theo thời gian thực."},
+      "details": {"en": "Detailed costs, timing, offline behavior and optimal setups are not verified here. Follow the linked sources as release details develop.", "vi": "Chi phí, thời gian, hoạt động khi offline và setup tối ưu chưa được kiểm chứng tại đây. Theo dõi nguồn bên dưới khi có thêm thông tin ra mắt."},
+      "sources": ["announcement", "conquerors"]
+    }
+  ]
+}

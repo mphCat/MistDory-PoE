@@ -1,3 +1,10 @@
+# Current handoff - TEAM-009 / v0.1.7 / 2026-12-01
+
+Active source is now mistdory_v0.1.7/. Reviewed release adds both-game status, source-backed PoE2 1.0 date/countdown and Army/Strongholds/Commanders hub. Current patch, expansion, concurrent league/event and upcoming release are separate. Sources: PoEDB/PoE2DB plus GGG originals; no official launch hour inferred. Date-only calendar countdown uses PST and expiry never asserts servers are live. Existing47/56 catalogs, PoE1 guide data and cumulative counter bytes retained.
+
+Builder84/84 offline,118/118 feature Chrome,99/99 Guides/Crafting; independent Reviewer84/84 offline,118/118 Chrome,fresh catalogs and seven-page packaging. No actionable findings;103/103 freeze files stable. Root AGENTS and skill task links point to v0.1.7; UPDATE_GAME_INFO.md bounds future reads. Coordinator finalizes commit/push/actual deployment; final receipt in TASKS TEAM-009 supersedes this checkpoint. No playback/mechanics/production-browser certification, schedule or continuous scraping. Unrelated historical changes preserved. Next owner: Coordinator, then /resume for future requested work.
+
+Earlier sections below are historical.
 # Current handoff - TEAM-008 / session commands / 2026-12-01
 
 User requested persistent /resume, /wrap, /videos and /sheets conventions and editor discovery. Implemented root AGENTS.md rules, four repository skills (.agents/skills) with UI metadata, and bounded video/Sheet recipes under active tasks/. Current session catalog discovered all four skills and user invoked /wrap. Actual visual menu discovery remains unverified; Codex supports $skill invocation. No new application/catalog refresh occurred for this task; TEAM-007 application delivery remains the latest content update.
