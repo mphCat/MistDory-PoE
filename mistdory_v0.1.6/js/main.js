@@ -28,6 +28,8 @@ CatalogI18n.addTranslations({
   'Featured video — {title}': 'Video nổi bật — {title}',
   'Featured video from MistDory': 'Video nổi bật của MistDory',
   'WIP Projects': 'Dự án đang phát triển',
+  'Mist PoE 2 Builds & Strats': 'Build và chiến thuật PoE 2 của Mist',
+  'Leveling Regex': 'Regex lên cấp',
   'Document': 'Tài liệu',
   'Leveling': 'Leveling',
   'Crafting Recipes': 'Công thức Crafting',

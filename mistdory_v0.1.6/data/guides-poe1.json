@@ -3,7 +3,7 @@
   "game": "poe1",
   "source": {
     "url": "https://docs.google.com/spreadsheets/d/1nMhuegfqKisuEikG2I4FI14MhHIpsAQUVjU3y09OTCQ/edit",
-    "inspectedAt": "2026-11-25",
+    "inspectedAt": "2026-12-01",
     "note": "Public workbook snapshot; source observations, not independently verified current game mechanics."
   },
   "patches": [
@@ -44,7 +44,7 @@
       "patch": "3.30",
       "title": "ATLAS ULTIMATUM 8+2 + MERC + ORE",
       "url": "https://hypostasis.faith/atlas/data.html#t=QBPqiPfnOUtZXvqz56_nuSXt6S3dbf6Tjs79tPRw",
-      "source": "https://docs.google.com/spreadsheets/d/1nMhuegfqKisuEikG2I4FI14MhHIpsAQUVjU3y09OTCQ/edit#gid=17157168&range=A44:V44",
+      "source": "https://docs.google.com/spreadsheets/d/1nMhuegfqKisuEikG2I4FI14MhHIpsAQUVjU3y09OTCQ/edit#gid=17157168&range=A29:V29",
       "status": "source-notes"
     },
     {
@@ -52,7 +52,7 @@
       "patch": "3.30",
       "title": "ATLAS ULTIMATUM 8 + MERC + THREAD (TESTING DONT FOLLOW YET)",
       "url": "https://hypostasis.faith/atlas/data.html#t=bsMBive3p6z-UvNu1le-rPnp-e5Xt6S00t-nN79s6Mlg",
-      "source": "https://docs.google.com/spreadsheets/d/1nMhuegfqKisuEikG2I4FI14MhHIpsAQUVjU3y09OTCQ/edit#gid=17157168&range=A78:V78",
+      "source": "https://docs.google.com/spreadsheets/d/1nMhuegfqKisuEikG2I4FI14MhHIpsAQUVjU3y09OTCQ/edit#gid=17157168&range=A63:V63",
       "status": "testing"
     },
     {
@@ -249,8 +249,8 @@
       "patch": "3.30",
       "title": "Fire CWS Latest Update",
       "ascendancy": "Gladiator",
-      "pob": "https://pobb.in/rFgIXpWQFqhU",
-      "note": "",
+      "pob": "https://pobb.in/4tqIJoBpPi9X",
+      "note": "SUPA EXPENSIVE",
       "video": {
         "title": "PoE - 3.29 | CWS Gladiator 2.0 | Poison the Ultimatum",
         "url": "https://youtu.be/bSMMEhPMAy8",
@@ -272,6 +272,21 @@
         "patch": "3.29"
       },
       "source": "https://docs.google.com/spreadsheets/d/1nMhuegfqKisuEikG2I4FI14MhHIpsAQUVjU3y09OTCQ/edit#gid=17157168&range=A15:V15"
+    },
+    {
+      "id": "build-330-16",
+      "group": "Fire CWS Gladiator",
+      "patch": "3.30",
+      "title": "Fire CWS 99% STARTER",
+      "ascendancy": "Gladiator",
+      "pob": "https://pobb.in/oFBai0xbFmSJ",
+      "note": "10+ div SUPA CHEAP/ROBO issue",
+      "video": {
+        "title": "PoE - 3.29 | CWS Ultimatum and Profit | No MB no Nebulis no Problem - YouTube",
+        "url": "https://youtu.be/dRJxyXETD2I?si=IwDMhcMP7UZ5mDpV",
+        "patch": "3.29"
+      },
+      "source": "https://docs.google.com/spreadsheets/d/1nMhuegfqKisuEikG2I4FI14MhHIpsAQUVjU3y09OTCQ/edit#gid=17157168&range=A16:V16"
     }
   ],
   "regex": [
@@ -287,14 +302,14 @@
       "patch": "3.30",
       "title": "Inscribed Ultimatum",
       "value": "\"Turing OR|f MiR|unate|divine|table F|Khan|tral VI Vi|VEN YE|odn|Nspire|Use of MI|HE PATIE|Nurse|Last Stand|He RabB|The Pact|Wealth and Po|FriE|cturing O|CRated V|hean T|he May|inous T|rish P|he Enl|RalA|Ural INS|hE SeP|Aegis A|L's PelT\"",
-      "source": "https://docs.google.com/spreadsheets/d/1nMhuegfqKisuEikG2I4FI14MhHIpsAQUVjU3y09OTCQ/edit#gid=17157168&range=A48:V48"
+      "source": "https://docs.google.com/spreadsheets/d/1nMhuegfqKisuEikG2I4FI14MhHIpsAQUVjU3y09OTCQ/edit#gid=17157168&range=A33:V33"
     },
     {
       "id": "regex-330-51",
       "patch": "3.30",
       "title": "Rare maps",
       "value": "\"!te o|id e|m energy shield$|s of co|ur$|^buffs|ter e|m resistances$|e charge on hit$|ore mo|t reg|re he\"",
-      "source": "https://docs.google.com/spreadsheets/d/1nMhuegfqKisuEikG2I4FI14MhHIpsAQUVjU3y09OTCQ/edit#gid=17157168&range=A51:V51"
+      "source": "https://docs.google.com/spreadsheets/d/1nMhuegfqKisuEikG2I4FI14MhHIpsAQUVjU3y09OTCQ/edit#gid=17157168&range=A36:V36"
     },
     {
       "id": "regex-329-11",
@@ -326,10 +341,48 @@
       "videoUrl": null
     },
     {
-      "id": "fire-cws-gear",
-      "title": "Fire CWS",
-      "status": "awaiting-video",
-      "videoUrl": null
+      "id": "cws-gladiator-ring",
+      "title": "PoE - 3.30 | How I craft my CWS Gladiator Ring",
+      "status": "verified-video",
+      "patch": "3.30",
+      "itemTarget": "Ring",
+      "videoId": "mjRFKJFBsi8",
+      "videoUrl": "https://www.youtube.com/watch?v=mjRFKJFBsi8",
+      "privacyStatus": "public",
+      "verifiedAt": "2026-12-01T05:35:00.121Z"
+    },
+    {
+      "id": "cws-gladiator-boots",
+      "title": "PoE - 3.30 | How I craft my CWS Gladiator Boots",
+      "status": "verified-video",
+      "patch": "3.30",
+      "itemTarget": "Boots",
+      "videoId": "EpP49dYF_Y8",
+      "videoUrl": "https://www.youtube.com/watch?v=EpP49dYF_Y8",
+      "privacyStatus": "public",
+      "verifiedAt": "2026-12-01T05:35:00.121Z"
+    },
+    {
+      "id": "cws-gladiator-gloves",
+      "title": "PoE - 3.30 | How I craft my CWS Gladiator Gloves",
+      "status": "verified-video",
+      "patch": "3.30",
+      "itemTarget": "Gloves",
+      "videoId": "dqX1dMjCCZI",
+      "videoUrl": "https://www.youtube.com/watch?v=dqX1dMjCCZI",
+      "privacyStatus": "public",
+      "verifiedAt": "2026-12-01T05:35:00.121Z"
+    },
+    {
+      "id": "cws-gladiator-helmet",
+      "title": "PoE - 3.30 | How I craft my CWS Gladiator Helmet",
+      "status": "verified-video",
+      "patch": "3.30",
+      "itemTarget": "Helmet",
+      "videoId": "aCBCSrDp92k",
+      "videoUrl": "https://www.youtube.com/watch?v=aCBCSrDp92k",
+      "privacyStatus": "public",
+      "verifiedAt": "2026-12-01T05:35:00.121Z"
     }
   ],
   "farms": [
@@ -414,7 +467,7 @@
         },
         {
           "label": "Div",
-          "value": "51"
+          "value": "51.0"
         },
         {
           "label": "Big",
@@ -447,7 +500,7 @@
         },
         {
           "label": "Div",
-          "value": "54"
+          "value": "54.0"
         },
         {
           "label": "Big",
@@ -468,7 +521,7 @@
   ],
   "ultimatum": {
     "mapUrl": "https://www.pathofexile.com/trade/search/Covens/H4sIAAAAAAAACpVU227bMAz9Fz4bBUXd_StDYCix3AnwDbJcpMj874OSoHOLqfP8Ylg855A8In2DJbm0LlDfYJpTmEaoYfGXNbpz72Gr7vEF6h83SO-zhxrGKUEFXeiTj49AaKEGf537cAnpJRMawQxDTRYVbNVfEZyIUJFmJQAZo7VCZngJwawwVpHQWEyiyRIxY0RRg5iWhlvBoII2LLntFuoUV1_S5FoJYzTqYlapNREZqQ5rKqWlFpzsUQZjAq02jORRhmDIhUBh8XAOzrnA_7CGWYZMavbNrXOJBrlU_KgmcVKERPYwI0-WMISiOBYkJCoysjw4DElxi4rLogbjhlBmd4qVM0Iy0ijYThnzXCA3tv9eIBJcSWlR6KNta2tJM0W7eubFr-308ng14zqcfWymrnFdF67NMLULVPDm-tXn_R_CCLXcttM-Yef6xe-KL2x_GD65py2R4ULwX7tqihgqYUgqzgxHpLLODnNEhx_AiCJGWSU0Gq3zjZ52PtxgcHOz-_wSScHHD4-Z2qr76bkPrz9Ttnn39707Dk_EevbxO9S2VfebKaS-uORfp_j-iTq4OctHF0P6HIkuPjWHsFwKmt0U-ubNxeAerB1_nMZ75ZcpxnUuNhZaP6bQhS_xPNvPjqJrSy3NMVz-jOu49n126go1x-pDKx9v-fkN5CAUjOAGAAA",
-    "source": "https://docs.google.com/spreadsheets/d/1nMhuegfqKisuEikG2I4FI14MhHIpsAQUVjU3y09OTCQ/edit#gid=17157168&range=A44:V44",
+    "source": "https://docs.google.com/spreadsheets/d/1nMhuegfqKisuEikG2I4FI14MhHIpsAQUVjU3y09OTCQ/edit#gid=17157168&range=A29:V29",
     "flow": [
       {
         "en": "Enter a map and find Ultimatum.",

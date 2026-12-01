@@ -23,16 +23,20 @@ test('build variants preserve PoB mapping and cross-patch video labels', () => {
   assert.equal(data.builds[7].pob,'https://pobb.in/s8eA2nk9KaG9');
   assert.ok(data.builds.slice(3).every(item=>item.video.patch==='3.29'&&item.patch==='3.30'));
 });
-test('crafting remains unavailable without fabricated video destinations',()=>{
-  assert.equal(data.crafting.length,2);
-  assert.ok(data.crafting.every(item=>item.status==='awaiting-video'&&item.videoUrl===null));
+test('crafting walkthroughs match verified public catalog entries while Ravage Bomb remains pending',()=>{
+  const catalog=require('../data/poe1.json');
+  const pending=data.crafting.filter(item=>item.status==='awaiting-video');
+  assert.equal(pending.length,1);assert.equal(pending[0].id,'ravage-bomb-gear');assert.equal(pending[0].videoUrl,null);
+  const videos=data.crafting.filter(item=>item.status==='verified-video');assert.equal(videos.length,4);
+  assert.deepEqual(videos.map(item=>item.itemTarget).sort(),['Boots','Gloves','Helmet','Ring']);
+  for(const item of videos){const video=catalog.cards.find(card=>card.id===item.videoId);assert.ok(video);assert.equal(item.title,video.title);assert.equal(item.videoUrl,video.url);assert.equal(item.privacyStatus,video.privacyStatus);assert.equal(item.verifiedAt,catalog.source.visibilityCheckedAt);assert.ok(!Object.hasOwn(item,'steps'));}
 });
 test('runtime package includes the guide page and no recipe is inferred from farm results',()=>{
   assert.match(fs.readFileSync(path.join(__dirname,'../scripts/prepare-pages.cjs'),'utf8'),/'guides.html'/);
   assert.match(fs.readFileSync(path.join(__dirname,'../scripts/prepare-pages.cjs'),'utf8'),/'crafting.html'/);
-  assert.equal(data.builds.length,8);
+  assert.equal(data.builds.length,9);
   assert.equal(data.builds.filter(item=>item.group==='Fire CWS Chieftain').length,1);
-  assert.equal(data.builds.filter(item=>item.group==='Fire CWS Gladiator').length,4);
+  assert.equal(data.builds.filter(item=>item.group==='Fire CWS Gladiator').length,5);
   assert.equal(data.builds.filter(item=>item.group==='Ravage Bomb').length,3);
   assert.equal(data.farms.find(item=>item.id==='ultimatum-t16').jackpot,'x2 Mir');
   assert.ok(data.farms.every(item=>!Object.hasOwn(item,'netProfit')));

@@ -1,3 +1,12 @@
+# TEAM-007 content synchronization - 2026-12-01
+
+Active source remains v0.1.6. Latest owner updates are implemented and independently reviewed: public catalogs 47 PoE 1 / 56 PoE 2; nine PoE 1 build snapshots including the new starter, updated Gladiator PoB/warnings and repaired Sheet row links; four verified CWS crafting walkthroughs (Ring, Boots, Gloves, Helmet), with Ravage Bomb still pending; PoE 2 Builds/current source panels now point to workbook tab 0.5.5 and its strategy/regex/filter sources. Original titles, exact regex and experimental warnings are preserved. No crafting steps or game-mechanics guarantees were invented.
+
+Builder: 61/61 scoped offline tests and 99/99 Guides/Crafting Chrome assertions. Independent Reviewer: 79/79 full offline tests, 12/12 PoE 2 EN/VN Chrome checks, current catalog verification and six-page packaging; no actionable findings. Frozen 13 product files stayed stable. Playback, mechanics and private Sheet history were not verified. See TEAM-007 in agent-team/TASKS.md for evidence and delivery.
+
+Prior release delivery is now confirmed: origin/main b5a896e matched local baseline; Pages run45564539281 and its deploy job succeeded, and public Home showed v0.1.6. Current synchronization is ready for commit/push; its deployment must be checked separately. Preserve unrelated dirty v0.1.5/root paths. Remaining content: Ravage Bomb crafting, avatar/WIP, PoE 2 roadmap; counter cleanup confirmation and three historical Shorts browser expectations remain open. No recurring sync runner was added.
+
+Earlier sections below are historical checkpoints.
 # MistDory v0.1.6 - release resume pack
 
 Updated: 2026-11-25 (Asia/Saigon). Active source: `mistdory_v0.1.6/`.

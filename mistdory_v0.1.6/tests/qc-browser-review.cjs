@@ -14,7 +14,7 @@ const TEMP_ROOT = fs.realpathSync(process.env.MISTDORY_QA_TEMP || 'C:\\Users\\mi
 const RUN_PREFIX = 'mistdory-v54-qc-review-';
 const BUILD_SHEETS = {
   poe1: 'https://docs.google.com/spreadsheets/d/1nMhuegfqKisuEikG2I4FI14MhHIpsAQUVjU3y09OTCQ/edit?gid=2005846808#gid=2005846808',
-  poe2: 'https://docs.google.com/spreadsheets/d/1aGhWarz7gICqplYfhh7JxqnGgUu7kUDhYwDtnMv2AGk/edit?gid=1434431165#gid=1434431165'
+  poe2: 'https://docs.google.com/spreadsheets/d/1aGhWarz7gICqplYfhh7JxqnGgUu7kUDhYwDtnMv2AGk/edit?gid=1478233064#gid=1478233064'
 };
 const PLAYER_BLOCKS = ['*://www.youtube.com/embed/*', '*://www.youtube-nocookie.com/embed/*'];
 const results = [];

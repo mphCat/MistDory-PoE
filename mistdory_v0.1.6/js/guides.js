@@ -9,14 +9,17 @@
     'Choose a build family, then open a guide for its recorded PoBs, videos and notes.': 'Chọn nhóm build, rồi mở hướng dẫn để xem PoB, video và ghi chú nguồn.',
     'Guide not found. Choose a build from the library.': 'Không tìm thấy hướng dẫn. Hãy chọn build trong thư viện.',
     'MistDory — Crafting': 'MistDory — Crafting', 'Crafting walkthroughs': 'Hướng dẫn Crafting',
-    'PoE 1 crafting videos are being prepared.': 'Video Crafting PoE 1 đang được chuẩn bị.',
+    'PoE 1 crafting walkthroughs by Mist.': 'Video hướng dẫn Crafting PoE 1 của Mist.',
+    'Watch walkthrough': 'Xem video hướng dẫn',
+    'Follow the crafting steps in the video.': 'Làm theo các bước craft trong video.',
+    'Ring': 'Nhẫn', 'Boots': 'Giày', 'Gloves': 'Găng tay', 'Helmet': 'Mũ',
     'Guides': 'Hướng dẫn', 'PoE 1 field notes': 'Ghi chép PoE 1',
     'MistDory — PoE 1 Guides': 'MistDory — Hướng dẫn PoE 1', 'Guide sections': 'Các mục hướng dẫn',
     'Choose a strategy. Follow your progression.': 'Chọn cách farm. Theo dõi tiến trình build.',
     'Atlas library': 'Thư viện Atlas', 'Ultimatum 3.30': 'Ultimatum 3.30',
     'Build progression': 'Tiến trình build', 'Regex library': 'Thư viện regex',
     'Crafting videos': 'Video Crafting', 'Farm experiments': 'Thử nghiệm farm',
-    'Workbook inspected: 25 November 2026. Patch labels describe the source, not a current-patch recommendation.': 'Đọc tài liệu ngày 25/11/2026. Nhãn patch mô tả nguồn, không có nghĩa là khuyến nghị cho patch hiện tại.',
+    'Workbook inspected: 1 December 2026. Patch labels describe the source, not a current-patch recommendation.': 'Đọc tài liệu ngày 01/12/2026. Nhãn patch mô tả nguồn, không có nghĩa là khuyến nghị cho patch hiện tại.',
     'Open source workbook': 'Mở tài liệu nguồn', 'Loading guides…': 'Đang tải hướng dẫn…',
     'Guides could not be loaded. Please try again.': 'Không tải được hướng dẫn. Vui lòng thử lại.',
     'Try again': 'Thử lại', 'Patch': 'Patch', 'All patches': 'Tất cả patch',
@@ -140,7 +143,18 @@
   }
   function renderCrafting() {
     const crafting=section('crafting','Crafting videos');const craftCards=el('div',null,'guide-grid');
-    for(const item of data.crafting) {const card=el('article',null,'guide-card');card.id=item.id;card.append(el('h3',item.title),tr('p','Video coming later','guide-status'),tr('p','Mist will record a YouTube walkthrough. Item targets and crafting steps will be added with the video.'),tr('p','No recipe or video is available yet.','guide-meta'));craftCards.append(card);}crafting.append(craftCards);
+    for (const item of data.crafting) {
+      const card=el('article',null,'guide-card');card.id=item.id;card.append(el('h3',item.title));
+      const verified = item.status === 'verified-video' && item.privacyStatus === 'public' && item.verifiedAt && /^[A-Za-z0-9_-]{11}$/.test(item.videoId || '') && item.videoUrl === 'https://www.youtube.com/watch?v=' + item.videoId;
+      if (verified) {
+        card.append(el('p','PoE 1 · '+item.patch+' · '+I.t(item.itemTarget),'guide-meta'),tr('p','Follow the crafting steps in the video.'));
+        const actions=el('div',null,'guide-actions');actions.append(link(I.t('Watch walkthrough'),item.videoUrl));card.append(actions);
+      } else {
+        card.append(tr('p','Video coming later','guide-status'),tr('p','Mist will record a YouTube walkthrough. Item targets and crafting steps will be added with the video.'),tr('p','No recipe or video is available yet.','guide-meta'));
+      }
+      craftCards.append(card);
+    }
+    crafting.append(craftCards);
   }
   let trackingFrame=0;
   function updateSectionNavigation() {

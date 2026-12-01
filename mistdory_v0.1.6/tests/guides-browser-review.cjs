@@ -90,7 +90,7 @@ await page.send('Page.removeScriptToEvaluateOnNewDocument',{identifier:injection
 await go(BASE+'/guides.html?game=poe1&lang=en#builds');
 ok(await evalCode("document.querySelectorAll('.guide-sidebar-links a').length===5 && [...document.querySelectorAll('.guide-sidebar-links a')].map(a=>a.textContent).join('|')==='Atlas|Ultimatum|Build Progress|Regex|Farm Experiments'"),'exact five sidebar sections');
 ok(await evalCode("document.querySelector('.build-guide-tree ul ul').innerText.includes('CWS Chieftain') && document.querySelector('.build-guide-tree ul ul').innerText.includes('CWS Gladiator') && !document.querySelector('.build-snapshots')"),'CWS parent exposes nested children without flattened snapshots');
-for(const [view,count,ascendancy] of [['ravagebomb',3,'Chieftain'],['cws-chieftain',1,'Chieftain'],['cws-gladiator',4,'Gladiator']]){
+for(const [view,count,ascendancy] of [['ravagebomb',3,'Chieftain'],['cws-chieftain',1,'Chieftain'],['cws-gladiator',5,'Gladiator']]){
 await go(BASE+'/guides.html?game=poe1&lang=en&build='+view+'#builds');
 ok(await evalCode("document.querySelectorAll('.build-snapshots article').length==="+count),'leaf '+view+' preserves source record count');
 ok(await evalCode("[...document.querySelectorAll('.build-snapshots .guide-meta:first-child')].every(p=>p.innerText.includes('"+ascendancy+"'))"),'leaf '+view+' has correct ascendancy');
@@ -106,14 +106,21 @@ if(width>760){ok(await evalCode("document.querySelector('.guide-sidebar').getBou
 else {await evalCode("document.querySelector('#guideSectionSelect').focus()");await page.send('Input.dispatchKeyEvent',{type:'keyDown',key:'End',code:'End',windowsVirtualKeyCode:35});await page.send('Input.dispatchKeyEvent',{type:'keyUp',key:'End',code:'End',windowsVirtualKeyCode:35});await page.send('Input.dispatchKeyEvent',{type:'keyDown',key:'Enter',code:'Enter',windowsVirtualKeyCode:13});await pause(100);ok(await evalCode("location.hash==='#farms' && document.querySelector('#guideSectionSelect').value==='farms'"),'mobile selector keyboard changes section');}
 const shot=await page.send('Page.captureScreenshot',{format:'png'});fs.writeFileSync(path.join(dir,width+'-sidebar-vi.png'),Buffer.from(shot.data,'base64'));
 }
-await go(BASE+'/crafting.html?game=poe1&lang=vi');ok(await evalCode("document.body.dataset.page==='crafting' && document.querySelectorAll('#crafting article').length===2 && document.querySelectorAll('#crafting a,#crafting iframe').length===0"),'dedicated crafting has two honest placeholders');
+await go(BASE+'/crafting.html?game=poe1&lang=vi');ok(await evalCode("document.body.dataset.page==='crafting' && document.querySelectorAll('#crafting article').length===5 && document.querySelectorAll('#crafting a').length===4 && document.querySelectorAll('#crafting iframe').length===0 && !document.querySelector('#ravage-bomb-gear a')"),'dedicated crafting has four walkthroughs and pending Ravage Bomb');
+for(const lang of ['en','vi']){
+await go(BASE+'/crafting.html?game=poe1&lang='+lang);
+ok(await evalCode("[...document.querySelectorAll('#crafting a')].every(a=>a.href.startsWith('https://www.youtube.com/watch?v=') && a.target==='_blank' && a.rel.includes('noopener'))"),lang+' crafting links use verified YouTube destinations');
+ok(await evalCode("document.querySelector('#cws-gladiator-ring').innerText.includes('PoE - 3.30 | How I craft my CWS Gladiator Ring')"),lang+' crafting preserves original title');
+ok(await evalCode("document.querySelector('#crafting a').textContent==="+JSON.stringify(lang==='vi'?'Xem video hướng dẫn':'Watch walkthrough')),lang+' crafting action localized');
+ok(await evalCode("!document.querySelector('#ravage-bomb-gear a') && document.documentElement.scrollWidth<=innerWidth"),lang+' pending craft remains unavailable and layout fits');
+}
 ok(await evalCode("document.querySelector('[data-crafting-link]').pathname.endsWith('/crafting.html') && document.querySelector('[data-crafting-link]').href.includes('lang=vi')"),'Crafting menu points dedicated localized page');
 await evalCode("localStorage.setItem('mistdory.realm','poe2')");await go(BASE+'/crafting.html?lang=vi');ok(await evalCode("!document.querySelector('#poe2Notice').hidden && !document.querySelector('#crafting')"),'Crafting respects stored PoE2 scope');
-await go(BASE+'/guides.html?game=poe1&lang=vi#crafting');ok(await evalCode("location.pathname.endsWith('/crafting.html') && document.querySelectorAll('#crafting article').length===2"),'legacy crafting anchor reaches dedicated page');
+await go(BASE+'/guides.html?game=poe1&lang=vi#crafting');ok(await evalCode("location.pathname.endsWith('/crafting.html') && document.querySelectorAll('#crafting article').length===5"),'legacy crafting anchor reaches dedicated page');
 
 await go(BASE+'/guides.html?game=poe1&lang=en&build=cws-gladiator#builds');
 await evalCode("MistI18n.setLanguage('vi')");
-ok(await evalCode("new URL(location.href).searchParams.get('build')==='cws-gladiator' && location.hash==='#builds' && document.querySelectorAll('.build-snapshots article').length===4"),'leaf guide survives language switch');
+ok(await evalCode("new URL(location.href).searchParams.get('build')==='cws-gladiator' && location.hash==='#builds' && document.querySelectorAll('.build-snapshots article').length===5"),'leaf guide survives language switch');
 await go(BASE+'/guides.html?game=poe2&lang=vi&build=cws-chieftain#builds');
 ok(await evalCode("document.querySelector('[data-poe1-guide]').href.includes('build=cws-chieftain') && document.querySelector('[data-poe1-guide]').href.includes('lang=vi')"),'realm scope return link preserves leaf and language');
 await evalCode("document.querySelector('[data-poe1-guide]').click()");await pause(450);
