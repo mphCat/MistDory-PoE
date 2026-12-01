@@ -1,0 +1,4 @@
+interface:
+  display_name: "MistDory Videos"
+  short_description: "Refresh local YouTube catalogs and report changes"
+  default_prompt: "Use $videos to update the local MistDory YouTube catalogs and report the changes."

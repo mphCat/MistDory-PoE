@@ -1,0 +1,4 @@
+interface:
+  display_name: "MistDory Sheets"
+  short_description: "Reconcile linked Sheets into local website content"
+  default_prompt: "Use $sheets to check the linked Google Sheets and update existing local website content."

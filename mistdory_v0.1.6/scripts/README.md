@@ -1,5 +1,7 @@
 # Refresh video catalogs before a release
 
+For routine agent execution, start with the short [/videos task recipe](../tasks/UPDATE_VIDEOS.md). It bounds reads, outputs, curated Crafting reconciliation and checks; implementation files need inspection only for failures or behavior changes. `/videos` updates local data; `/wrap` handles session handoff, scoped commit/push and delivery verification. These are project chat conventions defined in [AGENTS.md](../../AGENTS.md).
+
 The website remains a static site. Refreshing the JSON files runs on the maintainer's computer before publishing; visitors do not need a server or YouTube API key.
 
 For each new upload, add it to the appropriate POE or PoE2 playlist and make it public, then run the launcher below. New eligible cards are discovered and generated automatically; individual video entries do not need to be typed into JSON.
@@ -46,6 +48,8 @@ Review the resulting JSON diff, confirm the on-page update time, and then follow
 
 The refresh also reads the official channel Shorts tab and all continuation pages. Each card receives `isShort`; short duration alone does not classify a video as a Short. Unrecognized channel/layout or incomplete Shorts pagination aborts the refresh before writing. Home and Videos show long-form videos by default, with Shorts under a separate category. Run `node tests/shorts.test.cjs` for parser/pagination safeguards.
 # Curated PoE 1 guides
+
+For routine source reconciliation, use the [/sheets recipe and source registry](../tasks/UPDATE_SHEETS.md). `/sheets` checks existing workbook mappings; `/sheets poe1 builds` or `/sheets poe2` narrows scope. It updates local content without a YouTube refresh or publication, unless separately requested. There is no automatic Google Sheets importer.
 
 The [guide hub](../guides.html) reads [guides-poe1.json](../data/guides-poe1.json), a manually curated snapshot separate from the generated video catalogs. `refresh-videos.cjs` does not update this file. Source: [Mist Path of Exile 1 workbook](https://docs.google.com/spreadsheets/d/1nMhuegfqKisuEikG2I4FI14MhHIpsAQUVjU3y09OTCQ/edit), inspected 2026-12-01. Source links retain sheet IDs and row ranges. HTML from all six visible tabs and 13 embedded images were inspected; downstream PoBs/planners, comments, revision history and game mechanics were not independently verified. No raw workbook exports are shipped.
 

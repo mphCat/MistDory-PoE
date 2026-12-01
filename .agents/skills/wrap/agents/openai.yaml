@@ -1,0 +1,4 @@
+interface:
+  display_name: "MistDory Wrap"
+  short_description: "Save handoff, commit and push session changes"
+  default_prompt: "Use $wrap to close this MistDory session with handoff, scoped commit and push."

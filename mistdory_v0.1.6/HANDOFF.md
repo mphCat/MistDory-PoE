@@ -1,3 +1,12 @@
+# TEAM-008 session commands and bounded update recipes - 2026-12-01
+
+Project commands are now persisted in root AGENTS.md: /resume (status), /wrap (handoff and scoped delivery), /videos (local YouTube update), /sheets (local Google Sheets reconciliation). Four repository skills in .agents/skills expose the workflows with Codex UI metadata. The current session's skill catalog discovered all four; this /wrap invocation exercises the wrap entrypoint. Actual visual slash-menu suggestions have not been inspected. Codex users can select $resume/$wrap/$videos/$sheets; built-in /resume may mean conversation history.
+
+Routine updates route through tasks/UPDATE_VIDEOS.md and tasks/UPDATE_SHEETS.md, linked from PROJECT_MAP and scripts/README. Read only affected source tabs/records and necessary dependencies. Existing importer behavior is unchanged. No additional video refresh or Sheet reconciliation was run for this documentation/configuration task. No website runtime or catalog data changed. Validation is limited to file structure, local links, skill metadata and scoped diffs; prior application test results below are historical.
+
+This wrap saves and pushes the session configuration and handoffs only. Next owner: Coordinator, using /resume. Remaining application scope is unchanged from TEAM-007. Preserve unrelated root/legacy/v0.1.5 work. Check current Git/Pages state before claiming delivery; this documentation change can trigger the existing Pages workflow. No schedule or unattended runner was added.
+
+Earlier checkpoints follow.
 # TEAM-007 content synchronization - 2026-12-01
 
 Active source remains v0.1.6. Latest owner updates are implemented and independently reviewed: public catalogs 47 PoE 1 / 56 PoE 2; nine PoE 1 build snapshots including the new starter, updated Gladiator PoB/warnings and repaired Sheet row links; four verified CWS crafting walkthroughs (Ring, Boots, Gloves, Helmet), with Ravage Bomb still pending; PoE 2 Builds/current source panels now point to workbook tab 0.5.5 and its strategy/regex/filter sources. Original titles, exact regex and experimental warnings are preserved. No crafting steps or game-mechanics guarantees were invented.

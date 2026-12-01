@@ -1,0 +1,4 @@
+interface:
+  display_name: "MistDory Resume"
+  short_description: "Read handoff and report current project state"
+  default_prompt: "Use $resume to read the MistDory handoff and report current project state."
