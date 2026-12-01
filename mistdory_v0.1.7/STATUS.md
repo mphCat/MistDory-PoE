@@ -17,3 +17,6 @@ Builder checks and independent review are recorded in `../agent-team/TASKS.md` T
 ## Remaining content
 
 Owner PoE2 league-start roadmap, tested strategies and Copium remain pending actual supplied content. Ravage Bomb crafting, avatar/WIP, counter cleanup confirmation and historical Shorts browser expectation mismatches remain outside this change. Gameplay, performance, external planner/trade behavior and video playback are not certified by interface checks.
+## Verified delivery - 2026-12-01
+
+Application a28efc1ad492afec304c850840a07446cfef6621 pushed and deployed in successful Pages run46621110726. Public HTTP checks confirmed Home/hub v0.1.7, game snapshot values and new JS/CSS assets. A documentation receipt checkpoint follows. No new production-browser/playback/mechanics certification is claimed. See HANDOFF.md for exact evidence and remaining content.

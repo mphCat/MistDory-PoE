@@ -4,7 +4,7 @@ Updated: 2026-12-01 (Asia/Saigon). Active source: `mistdory_v0.1.7/`.
 
 ## Current task
 
-TEAM-009 creates v0.1.7 from v0.1.6 and adds source-backed game status, a PoE 2 1.0 release banner/countdown and an Army/Strongholds/Commanders hub. Coordinator owns records and delivery; named Builder implements; named Reviewer independently verifies frozen files. Status: implemented and independently reviewed with no actionable findings; commit/push/Pages delivery follows this reviewed source checkpoint. See `../agent-team/TASKS.md` for current evidence.
+TEAM-009 creates v0.1.7 from v0.1.6 and adds source-backed game status, a PoE 2 1.0 release banner/countdown and an Army/Strongholds/Commanders hub. Coordinator owns records and delivery; named Builder implements; named Reviewer independently verifies frozen files. Status: complete for implementation, independent review, push and verified Pages publication; see the TEAM-009 delivery receipt below. See `../agent-team/TASKS.md` for current evidence.
 
 ## Resume efficiently
 
@@ -29,4 +29,9 @@ On this Windows host Node is absent from PATH; use installed VS Code Code.exe wi
 
 v0.1.6 is the historical source copy. The current session's source-policy note in its PROJECT_MAP was already dirty before migration. Unrelated root legacy deletions, v0.1.5 recovery edits and untracked archives remain outside release scope; never stage, restore or delete them implicitly. Stage only explicitly intended paths.
 
-Next owner: Coordinator delivers the reviewed release and verifies actual Pages/public source state; then future requested maintenance uses PROJECT_MAP and tasks/UPDATE_GAME_INFO.md. Final delivery receipt belongs in agent-team/TASKS.md TEAM-009 and the current team handoff. Remaining owner content includes actual PoE 2 roadmap/Copium, Ravage Bomb crafting and avatar/WIP. Historical three Shorts browser expectations and Cloudflare cleanup-trigger confirmation remain open. No recurring runner, schedule, continuous scraping or new host was added.
+Next owner: Coordinator resumes future requested maintenance using PROJECT_MAP and tasks/UPDATE_GAME_INFO.md. Final delivery receipt belongs in agent-team/TASKS.md TEAM-009 and the current team handoff. Remaining owner content includes actual PoE 2 roadmap/Copium, Ravage Bomb crafting and avatar/WIP. Historical three Shorts browser expectations and Cloudflare cleanup-trigger confirmation remain open. No recurring runner, schedule, continuous scraping or new host was added.
+## TEAM-009 delivery receipt - 2026-12-01
+
+Application commit: a28efc1ad492afec304c850840a07446cfef6621. Push to origin/main succeeded and fresh ls-remote matched. Pages run https://github.com/mphCat/MistDory-PoE/actions/runs/46621110726 completed success for this exact SHA. Public Home and poe2.html showed v0.1.7; game-info.json returned patches 3.30/0.5.5, release date2026-12-11 with date precision and army/strongholds/commanders. The new renderer, utilities and CSS returned HTTP200. This verifies HTTP publication, not production browser execution, gameplay, video playback or an exact server launch hour. A documentation-only receipt checkpoint follows this application commit.
+
+Implementation/review/release is complete. Next owner: Coordinator for future requested content maintenance using /resume and tasks/UPDATE_GAME_INFO.md. Existing owner roadmap/Copium gaps and unrelated dirty historical work remain as recorded above.
