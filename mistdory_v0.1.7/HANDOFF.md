@@ -6,7 +6,7 @@ Home and Videos now show only the selected game's status. Home places it after t
 
 Independent review: no actionable findings; 85/85 offline, 90/90 Chrome, seven-page packaging and 15/15 frozen file hashes passed. Owner saw preview at http://127.0.0.1:8017/?game=poe2&lang=vi#game-status. Preview listener PID46344 was the owned server; verify identity/source before reuse. See agent-team/TASKS.md TEAM-010 for final commit/push/Pages receipt and temporary screenshots. No new source refresh, playback or production-browser audit is claimed.
 
-Next owner: Coordinator completes the authorized delivery, then future requested work resumes through /resume. Older TEAM-009 release details below are historical; TEAM-010 delivery is recorded separately.
+TEAM-010 delivery complete: application fa85eb2ba325c3e4bbbebb310aff915b60a5c05f committed/pushed and deployed in successful Pages run46788077197. Public Home has v0.1.7, no separate hub nav and the selected-game host; public game-info.js, poe2-redirect.js and game-info.css match reviewed source bytes. HTTP/source publication is verified; no new production-browser/playback audit is claimed. A documentation receipt follows. Next owner: Coordinator for future requested work through /resume. Older TEAM-009 release details below are historical.
 # MistDory v0.1.7 - resume pack
 
 Updated: 2026-12-01 (Asia/Saigon). Active source: `mistdory_v0.1.7/`.
