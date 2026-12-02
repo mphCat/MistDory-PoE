@@ -1,3 +1,32 @@
+# Current handoff - owner-approved session wrap / 2026-12-02
+
+Owner approved final TEAM-011/012/013 preview and invoked $wrap: previous local-only HOLD satisfied for session-scoped delivery. Coordinator freshly verified15/15 combined reviewed product hashes unchanged. Source refresh, per-game Guides/Crafting, persistent realm rail and separate two-chevron top control are ready for scoped commit/push/Pages verification. Independent86/86 offline,108/108 game-info Chrome,239/239 final shared-controls Chrome and seven-page package remain applicable. Actual delivery receipt follows in TASKS.md.
+
+Owner preference persisted in root AGENTS.md and .agents/skills/resume/SKILL.md: every resume asks whether to create a new version before product edits unless the invocation already decides. Active source remains v0.1.7; this wrap creates no version. Preserve unrelated dirty historical work. Next owner Coordinator delivers authorized session and records actual status.
+
+# Current handoff - TEAM-013 / separated controls reviewed locally / 2026-12-02
+
+Owner approved vertical PoE1/PoE2 mid-right rail and separate two-chevron back-to-top above footer. Scoped shared controls/CSS implemented with EN/VI tooltip/title/aria, static icon/hover and keyboard/reduced-motion handling. Mobile reserves narrow right content gutter; existing switching/history/content unchanged. Independent review no actionable findings:239/239 Chrome across six pages1440/390/320, seven-page package,4/4current/baseline and15/15combined freeze plus whitespace passed. See TASKS TEAM-013 for temporary manifests/screenshots/evidence; source reviewed against fresh013baseline, preserving011/012.
+
+Preview http://127.0.0.1:8017/videos.html?game=poe2&lang=vi retained, verified listener46344; verify identity/source before reuse. Status reviewed locally awaiting owner visual decision. No staging, commit, push or deploy. Next owner user reviews; Coordinator handles feedback or separately authorized delivery. Earlier controls grouping is superseded by this separated layout.
+
+# Current handoff - TEAM-012 / reviewed local realm navigation / 2026-12-02
+
+User requested separate PoE1/PoE2 Guides and Crafting, game switching anywhere and floating back-to-top above footer. Builder implemented per-game titles/sources/content states plus persistent responsive realm/top controls across six normal pages. PoE1 content preserved; PoE2 links existing workbook and truthfully marks uncurated local content. Page/language/history, accessibility and measured footer clearance verified. TEAM-011 source refresh remains intact and uncommitted.
+
+Independent review complete, no actionable findings:86/86 offline,184/184 Guides/shared Chrome,108/108 game-info Chrome, seven-page package, combined15/15 freeze/eight task baseline hashes/nine preserved bytes and whitespace passed. Temporary Chrome memory startup issue resolved on retry. Evidence %TEMP%/mist-guides-browser-9VkCyI, mist-inline-game-browser-OkBKPq; Builder screenshots mist-guides-browser-IRNQxD. See TASKS.md TEAM-012 for manifests/package. Preview http://127.0.0.1:8017/guides.html?game=poe2&lang=vi (Crafting uses same query), verified listener46344 retained; verify identity/source before reuse.
+
+Status: reviewed locally, awaiting owner visual decision. No staging, commit, push or deployment. Next owner: user reviews preview; Coordinator handles feedback or separately authorized delivery. Existing unrelated dirty historical files preserved. Earlier records below are historical.
+
+# Current handoff - TEAM-011 / official fullrelease refresh / 2026-12-02
+
+User requested latest resume, new official PoE2 fullrelease information integrated into active v0.1.7, and a preview after Builder implementation and independent Reviewer verification. Local work only: no staging, commit, push or deployment authorized. Coordinator owns records; named Builder owns product changes; independent Reviewer follows frozen handoff. See TASKS.md TEAM-011.
+
+Baseline main e1859e47033174f53de3435fefc47fa83e2e1604 matches fresh origin/main. GitHub API latest Pages run46788257144 completed success for that exact baseline SHA. Active v0.1.7 initially clean; unrelated historical dirty files preserved. Official fullrelease requires JavaScript; Builder successfully rendered it in Chrome and captured temporary source evidence. New source-backed subjects include campaign Acts5/6, Shadow/Duelist, reforge and expanded league details; launch remains date-only with no newly verified hour. Current game state and broad snapshot inspection date are preserved during this partial source refresh.
+
+Status: reviewed locally, awaiting owner visual decision. Independent Reviewer found no actionable issues: focused7/7, Chrome110/110 including final-topic footer clearance at1440/390, seven-page package,9/9 frozen hashes and5/5 preserved catalog/guide/counter bytes passed. Preview http://127.0.0.1:8017/?game=poe2&lang=vi#campaign serves active source on verified listener46344; verify identity before future reuse. Builder screenshots %TEMP%/mist-inline-game-browser-K4dCDJ/fullrelease-{en,vi}-{1440,390}.png; Reviewer artifacts %TEMP%/mist-inline-game-browser-8aIWWK. Temporary evidence may expire. No staging/commit/push/deployment. Next owner: user reviews preview; Coordinator handles feedback or separately authorized delivery. Review completion does not authorize release.
+
+Earlier records below are historical.
 # Current handoff - TEAM-010 / delivered owner-approved layout / 2026-12-02
 
 Owner viewed the inline-game preview, approved it and explicitly invoked $wrap. Prior owner-review HOLD is satisfied; scoped commit/push and Pages verification are now authorized. Active v0.1.7 shows only selected-game status; PoE2 release/countdown/topics are inline within its card, without a separate topnav destination. Legacy hub URLs safely resolve to inline sections. No game/catalog/guide/clock/counter data changes.

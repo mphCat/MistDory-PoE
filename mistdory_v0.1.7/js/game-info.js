@@ -8,6 +8,8 @@
   const copy = (en, vn) => vi() ? vn : en;
   I.addTranslations({ 'MistDory — PoE 2 1.0': 'MistDory — PoE 2 1.0', 'Game status': 'Trạng thái game', 'PoE 2 · 1.0': 'PoE 2 · 1.0', 'PoE 2 launch hub': 'Trung tâm ra mắt PoE 2', 'PoE 2 · The road to 1.0': 'PoE 2 · Hướng tới 1.0', 'Armies. Strongholds. A new Atlas story.': 'Đội quân. Thành trì. Cốt truyện Atlas mới.', 'A sourced overview of what GGG announced for Conquerors of Wraeclast.': 'Tổng quan có dẫn nguồn về nội dung GGG công bố cho Conquerors of Wraeclast.', 'Launch overview': 'Tổng quan ra mắt', 'Army': 'Army · Đội quân', 'Strongholds': 'Strongholds · Thành trì', 'Commanders': 'Commanders · Chỉ huy' });
   let snapshot, timer, loading = false, initialAnchorPending = true, launchDetailsOpen = false, renderSequence = 0, selectedRealm = window.MistSite.getRealm();
+  const topicAnchors = ['army','strongholds','commanders','campaign','classes','reforging','release-updates','sources'];
+  I.addTranslations({ 'Complete Campaign': 'Chiến dịch hoàn chỉnh', 'Shadow & Duelist': 'Shadow và Duelist', 'Reforging': 'Reforging · Tái rèn', 'More in 1.0': 'Các cập nhật khác trong 1.0' });
   function el(tag, text, className) {
     const node = document.createElement(tag);
     if (text != null) node.textContent = text;
@@ -42,7 +44,7 @@
         const release = el('section', null, 'release-banner'); release.dataset.releaseBanner = ''; release.id = 'launch';
         card.append(release);
         const details = el('details', null, 'game-launch-details'); details.id = 'poe2-details'; details.open = launchDetailsOpen;
-        details.append(el('summary', copy('1.0 · Army, Strongholds & Commanders', '1.0 · Army, Strongholds và Commanders')));
+        details.append(el('summary', copy('1.0 · Campaign, new classes & Conquerors of Wraeclast', '1.0 · Chiến dịch, class mới và Conquerors of Wraeclast')));
         const topics = el('div'); topics.dataset.poe2Topics = ''; details.append(topics); card.append(details);
         details.addEventListener('toggle', () => { launchDetailsOpen = details.open; });
       }
@@ -89,14 +91,16 @@
   function renderTopics() {
     document.querySelectorAll('[data-poe2-topics]').forEach(host => {
       host.replaceChildren();
-      host.append(el('p', copy('Announced for 1.0 · not a tested strategy. Source snapshot: ', 'Được công bố cho 1.0 · chưa phải chiến thuật đã thử nghiệm. Nguồn được kiểm tra ngày: ') + snapshot.inspectedAt, 'game-info-notice'));
+      host.append(el('p', copy('Announced for 1.0 · not a tested strategy. Earlier source snapshot: ', 'Được công bố cho 1.0 · chưa phải chiến thuật đã thử nghiệm. Bản nguồn trước đó: ') + snapshot.inspectedAt, 'game-info-notice'));
+      const official = snapshot.sources.fullrelease;
+      if (official) host.append(el('p', copy('Full Release page checked: ', 'Đối chiếu trang Full Release: ') + official.inspectedAt + ' · GMT+7', 'game-info-notice'));
       for (const topic of snapshot.topics) {
         const card = el('section', null, 'game-topic'); card.id = topic.id;
         card.append(el('p', copy('GGG announcement · patch ', 'GGG công bố · patch ') + topic.patch, 'game-kicker'), el('h4', I.t(topic.title)), el('p', topic.summary[I.getLanguage()], 'game-topic-summary'), el('p', topic.details[I.getLanguage()]), sourceLinks(topic.sources));
         host.append(card);
       }
       const notes = el('section', null, 'game-topic game-source-notes'); notes.id = 'sources';
-      notes.append(el('h4', copy('Follow the reveal', 'Theo dõi bản công bố')), el('p', copy('GGG is the source for the announcement; PoE2DB provides a reference overview. Its interview page includes automatic transcripts and secondhand recaps, not final patch notes. No video timestamps or unreleased numerical values are asserted here.', 'GGG là nguồn công bố; PoE2DB cung cấp tổng quan tra cứu. Trang phỏng vấn có bản chép tự động và nội dung thuật lại gián tiếp, chưa phải patch notes cuối cùng. Trang này không khẳng định timestamp video hay thông số chưa ra mắt.')), sourceLinks(['keynote', 'conquerors', 'interviews'])); host.append(notes);
+      notes.append(el('h4', copy('Follow the reveal', 'Theo dõi bản công bố')), el('p', copy('GGG is the source for the announcement; PoE2DB provides a reference overview. Its interview page includes automatic transcripts and secondhand recaps, not final patch notes. The summaries describe announced content, not live or tested behavior.', 'GGG là nguồn công bố; PoE2DB cung cấp tổng quan tra cứu. Trang phỏng vấn có bản chép tự động và nội dung thuật lại gián tiếp, chưa phải patch notes cuối cùng. Các tóm tắt mô tả nội dung được công bố, chưa phải cơ chế đang live hay đã thử nghiệm.')), sourceLinks(['fullrelease', 'keynote', 'conquerors', 'interviews'])); host.append(notes);
     });
   }
   function render(preserveScroll = false) {
@@ -119,8 +123,8 @@
   }
   function scrollToTopic() {
     const id = window.location.hash.slice(1);
-    if (!['game-status','launch','army','strongholds','commanders','sources'].includes(id)) return;
-    if (['army','strongholds','commanders','sources'].includes(id)) {
+    if (!['game-status','launch',...topicAnchors].includes(id)) return;
+    if (topicAnchors.includes(id)) {
       const details = document.getElementById('poe2-details');
       if (details) { details.open = true; launchDetailsOpen = true; }
     }

@@ -24,6 +24,22 @@ test('date-only countdown uses announced timezone calendar dates, not elapsed 24
   assert.equal(releaseClock(release, Date.parse('2026-12-12T08:00:00Z')).state, 'date-passed');
   assert.equal(releaseClock(release, Date.parse('2026-12-15T08:00:00Z')).days, 0);
 });
+test('partial official full-release refresh preserves broader snapshot and provenance', () => {
+  assert.equal(snapshot.inspectedAt, '2026-12-01');
+  assert.equal(snapshot.sources.fullrelease.url, 'https://pathofexile2.com/fullrelease');
+  assert.equal(snapshot.sources.fullrelease.kind, 'official');
+  assert.equal(snapshot.sources.fullrelease.patch, '1.0');
+  assert.equal(snapshot.sources.fullrelease.inspectedAt, '2026-12-02');
+  assert.equal(snapshot.sources.fullrelease.inspectionTimeZone, 'Asia/Ho_Chi_Minh');
+  for (const id of ['campaign','classes','reforging','release-updates']) {
+    const topic = snapshot.topics.find(value => value.id === id);
+    assert.equal(topic.status, 'announced');
+    assert.deepEqual(topic.sources, ['fullrelease']);
+    assert.ok(topic.summary.en && topic.summary.vi && topic.details.en && topic.details.vi);
+  }
+  let value=copy(); value.sources.fullrelease.inspectedAt='2026-02-30'; assert.throws(()=>validateSnapshot(value));
+  value=copy(); value.sources.fullrelease.inspectionTimeZone='Bad/Zone'; assert.throws(()=>validateSnapshot(value));
+});
 test('exact countdown derives remaining time from current clock and never says servers are live', () => {
   const release = { ...snapshot.release, precision:'instant', instant:'2026-12-11T19:00:00Z' }; // Synthetic fixture, not an official hour.
   assert.deepEqual(releaseClock(release, Date.parse('2026-12-10T17:57:57Z')), { mode:'instant', state:'upcoming', days:1, hours:1, minutes:2, seconds:3 });
@@ -58,4 +74,9 @@ test('legacy hub redirect preserves allowed topic and language while fixing same
   let result=destination('https://example.com/site/poe2.html?game=poe1&next=https://evil.test/#commanders','vi');
   assert.equal(result.href,'https://example.com/site/index.html?game=poe2&lang=vi#commanders');
   result=destination('https://example.com/site/poe2.html#unknown','en');assert.equal(result.hash,'#launch');
+  for (const id of ['campaign','classes','reforging','release-updates']) {
+    result=destination('https://example.com/site/poe2.html#'+id,'vi');
+    assert.equal(result.hash,'#'+id);
+    assert.equal(result.searchParams.get('game'),'poe2');
+  }
 });

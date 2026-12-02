@@ -127,5 +127,65 @@ await evalCode("document.querySelector('[data-poe1-guide]').click()");await paus
 ok(await evalCode("MistSite.getRealm()==='poe1' && document.querySelectorAll('.build-snapshots article').length===1"),'realm return opens correct leaf');
 await evalCode("history.back()");await pause(450);
 ok(await evalCode("MistSite.getRealm()==='poe2' && !document.querySelector('#poe2Notice').hidden && new URL(location.href).searchParams.get('build')==='cws-chieftain'"),'Back restores scoped leaf URL');
+// Shared navigation must retain the current page and library scope.
+await page.send('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
+for(const width of [1440,390,320]) for(const route of ['index.html','videos.html','guides.html','crafting.html','about.html','font-preview.html']) {
+  await page.send('Emulation.setDeviceMetricsOverride',{width,height:950,deviceScaleFactor:1,mobile:width===390});
+  await page.send('Page.navigate',{url:BASE+'/'+route+'?game=poe2&lang=vi'});
+  for(let i=0;i<80;i++){if(await evalCode("document.readyState==='complete' && !!document.querySelector('.quick-top') && (!document.querySelector('#guideContent') || !document.querySelector('#poe2Notice').hidden)"))break;await pause(80);}
+  await pause(100);
+  ok(await evalCode("document.querySelectorAll('[data-quick-realm]').length===2 && document.querySelector('[data-quick-realm=poe2]').getAttribute('aria-pressed')==='true' && document.querySelector('.quick-top').getAttribute('aria-label')==='Về đầu trang' && document.querySelector('.quick-top').title==='Về đầu trang' && !document.querySelector('.quick-controls .quick-top') && !!document.querySelector('.quick-top svg[aria-hidden=true]')"),'independent icon and game rail selected/localized '+route+' '+width);
+  const pathBefore=await evalCode('location.pathname');
+  await evalCode("window.scrollTo(0,document.documentElement.scrollHeight)");await pause(80);
+  ok(await evalCode("(()=>{const rail=document.querySelector('.quick-controls').getBoundingClientRect(),top=document.querySelector('.quick-top').getBoundingClientRect(),dock=document.querySelector('.resource-dock')?.getBoundingClientRect();return Math.abs((rail.top+rail.bottom)/2-innerHeight/2)<2 && rail.bottom<top.top && top.bottom<=(dock?.top ?? innerHeight) && rail.right<=innerWidth && document.documentElement.scrollWidth<=innerWidth && [...document.querySelectorAll('[data-quick-realm],.quick-top')].every(b=>b.getBoundingClientRect().width>=44 && b.getBoundingClientRect().height>=44)})()"),'middle rail and separate top clear dock with touch targets '+route+' '+width);
+  if(width<1360) ok(await evalCode("(()=>{const rail=document.querySelector('.quick-controls').getBoundingClientRect(),main=document.querySelector('main'),contentRight=main.getBoundingClientRect().right-parseFloat(getComputedStyle(main).paddingRight);return contentRight<rail.left && [...main.querySelectorAll('.guide-sidebar:not([hidden]),.guide-notice:not([hidden]),.game-status-card,.guide-card,.card')].every(n=>n.getBoundingClientRect().right<rail.left)})()"),'reserved mobile gutter clears text/cards/sidebar '+route+' '+width);
+  await evalCode("document.querySelector('[data-quick-realm=poe1]').click()");await pause(180);
+  ok(await evalCode("location.pathname==="+JSON.stringify(pathBefore)+" && new URL(location.href).searchParams.get('game')==='poe1' && MistSite.getRealm()==='poe1' && document.documentElement.dataset.realm==='poe1' && new URL(location.href).searchParams.get('lang')==='vi' && document.querySelector('[data-quick-realm=poe1]').getAttribute('aria-pressed')==='true'"),'floating switch keeps page and language '+route+' '+width);
+  if(route==='guides.html'||route==='crafting.html') {
+    ok(await evalCode("document.querySelector('#poe2Notice').hidden && !!document.querySelector('#atlas,#crafting') && document.querySelector('[data-guide-workbook]').href.includes('1nMhuegf') && document.title.includes('PoE 1')"),'PoE1 library and source restored '+route+' '+width);
+  }
+  await evalCode('history.back()');await pause(180);
+  ok(await evalCode("MistSite.getRealm()==='poe2' && document.querySelector('[data-quick-realm=poe2]').getAttribute('aria-pressed')==='true'"),'Back restores game '+route+' '+width);
+  if(route==='guides.html'||route==='crafting.html') {
+    ok(await evalCode("!document.querySelector('#poe2Notice').hidden && !document.querySelector('#atlas,#crafting') && document.querySelector('[data-guide-workbook]').href.includes('1aGhWarz') && document.querySelector('[data-guide-kicker]').textContent.includes('PoE 2') && document.title.includes('PoE 2')"),'PoE2 library separate with correct source/title '+route+' '+width);
+  }
+  await evalCode('history.forward()');await pause(150);
+  ok(await evalCode("MistSite.getRealm()==='poe1'"),'Forward restores game '+route+' '+width);
+  await evalCode("window.scrollTo(0,document.documentElement.scrollHeight);document.querySelector('.quick-top').click()");await pause(60);
+  ok(await evalCode('scrollY<2'),'back to top works '+route+' '+width);
+  if(['guides.html','crafting.html','videos.html'].includes(route)) {
+    await evalCode("document.querySelector('[data-quick-realm=poe2]').click();window.scrollTo(0,0);document.activeElement?.blur()");await pause(100);
+    if(route==='videos.html') { await evalCode("document.querySelector('#videosTitle').scrollIntoView()");await pause(100); }
+    const shot=await page.send('Page.captureScreenshot',{format:'png'});fs.writeFileSync(path.join(dir,'realm-'+route.replace('.html','')+'-vi-'+width+'.png'),Buffer.from(shot.data,'base64'));
+  }
+}
+await page.send('Page.navigate',{url:BASE+'/index.html?game=poe2&lang=en'});await pause(250);
+for(const target of ['guide','crafting']) {
+  await evalCode("document.querySelector('[data-"+target+"-link]').click()");await pause(250);
+  ok(await evalCode("MistSite.getRealm()==='poe2' && !document.querySelector('#poe2Notice').hidden && document.documentElement.lang==='en'"),'PoE2 header '+target+' link keeps actual game');
+  await page.send('Page.navigate',{url:BASE+'/index.html?game=poe2&lang=en'});await pause(180);
+}
+await go(BASE+'/guides.html?game=poe1&lang=en&build=cws-gladiator#builds');
+await evalCode("document.querySelector('[data-quick-realm=poe2]').focus()");
+await page.send('Input.dispatchKeyEvent',{type:'keyDown',key:'ArrowRight',code:'ArrowRight',windowsVirtualKeyCode:39});await pause(80);
+ok(await evalCode("MistSite.getRealm()==='poe2' && new URL(location.href).searchParams.get('build')==='cws-gladiator' && location.hash==='#builds'"),'keyboard switch retains guide selection');
+await evalCode("MistI18n.setLanguage('vi')");
+ok(await evalCode("document.title.includes('Hướng dẫn PoE 2') && document.querySelector('#poe2Notice').innerText.includes('Chưa có hướng dẫn PoE 2') && document.querySelector('.quick-top').title==='Về đầu trang' && !!document.querySelector('.quick-top svg')"),'PoE2 library title, empty state and icon relocalize');
+await page.send('Network.setBlockedURLs',{urls:['*guides-poe1.json*']});await go(BASE+'/crafting.html?game=poe2&lang=vi');
+ok(await evalCode("!document.querySelector('#poe2Notice').hidden && !document.querySelector('#guideContent button') && !document.querySelector('#crafting')"),'PoE2 crafting independent of PoE1 data availability');
+await page.send('Network.setBlockedURLs',{urls:[]});
+await evalCode("MistI18n.setLanguage('en')");
+ok(await evalCode("document.querySelector('.quick-top').title==='Return to top' && document.querySelector('.quick-top').getAttribute('aria-label')==='Return to top' && document.querySelector('.quick-top-tooltip').textContent==='Return to top' && document.querySelector('.quick-top path').getAttribute('d').match(/[mM]/g).length===2"),'English tooltip and accessible icon retain two upward chevrons');
+const beforeHover=await evalCode("(()=>{const b=document.querySelector('.quick-top');return {color:getComputedStyle(b).color,rect:b.getBoundingClientRect().toJSON()}})()");
+await page.send('Input.dispatchMouseEvent',{type:'mouseMoved',x:beforeHover.rect.x+22,y:beforeHover.rect.y+22});await pause(80);
+ok(await evalCode("getComputedStyle(document.querySelector('.quick-top-tooltip')).visibility==='visible' && getComputedStyle(document.querySelector('.quick-top')).color!=="+JSON.stringify(beforeHover.color)+" && getComputedStyle(document.querySelector('.quick-top svg')).animationName==='none'"),'hover reveals tooltip and color without icon animation');
+await go(BASE+'/guides.html?game=poe1&lang=vi');
+await evalCode('document.fonts.ready');await pause(100);
+await evalCode("window.scrollTo(0,document.documentElement.scrollHeight);document.querySelector('.quick-top').focus()");
+await page.send('Input.dispatchKeyEvent',{type:'keyDown',key:'Enter',code:'Enter',windowsVirtualKeyCode:13});
+await page.send('Input.dispatchKeyEvent',{type:'char',key:'Enter',code:'Enter',text:'\r',unmodifiedText:'\r',windowsVirtualKeyCode:13});
+await page.send('Input.dispatchKeyEvent',{type:'keyUp',key:'Enter',code:'Enter',windowsVirtualKeyCode:13});await pause(80);
+const keyboardTopState=await evalCode("({scroll:scrollY,icon:!!document.querySelector('.quick-top svg'),focus:document.activeElement?.tagName,reduced:matchMedia('(prefers-reduced-motion: reduce)').matches})");
+ok(keyboardTopState.scroll<2&&keyboardTopState.icon,'icon supports keyboard top action '+JSON.stringify(keyboardTopState));
 ok(errors.length===0,'no JS exceptions');console.log(JSON.stringify({checks,dir,errors}));
 })().catch(e=>{console.error(e);process.exitCode=1;}).finally(async()=>{try{page?.close();await browser?.send('Browser.close');browser?.close();}catch{}chrome?.kill();});

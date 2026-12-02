@@ -68,7 +68,7 @@ async function go(route){await page.send('Page.navigate',{url:BASE+route});await
   await evaluate('history.forward()');await waitFor("document.querySelector('[data-status-game]').dataset.statusGame==='poe1'");ok(true,'Forward restores selected PoE1 card');
   await evaluate("localStorage.setItem('mistdory.realm','poe1')");await go('/index.html?lang=vi#commanders');await waitFor("document.querySelector('#poe2-details')?.open");ok(await evaluate("document.querySelector('[data-status-game]').dataset.statusGame==='poe2'"),'Implicit topic deep link chooses PoE2 over saved PoE1');
   await go('/index.html?game=poe1&lang=vi');ok(await evaluate("document.querySelector('[data-status-game]').dataset.statusGame==='poe1'"),'Explicit realm wins over saved PoE2');
-  for(const anchor of ['launch','army','strongholds','commanders','sources','unknown']){
+  for(const anchor of ['launch','army','strongholds','commanders','campaign','classes','reforging','release-updates','sources','unknown']){
     await go('/poe2.html?lang=vi&game=poe1&next=https://evil.test/#'+anchor);const expected=anchor==='unknown'?'launch':anchor;await waitFor("location.pathname.endsWith('/index.html') && location.hash==='#"+expected+"'");ok(await evaluate("new URL(location.href).searchParams.get('game')==='poe2' && new URL(location.href).searchParams.get('lang')==='vi' && !new URL(location.href).searchParams.has('next')"),'Legacy safe inline redirect '+anchor);
   }
   await evaluate("window.realNow=Date.now;Date.now=()=>Date.parse('2026-12-12T09:00:00Z');document.dispatchEvent(new Event('visibilitychange'));window.dispatchEvent(new Event('pageshow'))");ok(await evaluate("document.querySelector('[data-release-clock]').textContent.includes('Đã qua ngày')"),'Resumed inline clock does not assert live');await evaluate('Date.now=window.realNow');
@@ -78,5 +78,24 @@ async function go(route){await page.send('Page.navigate',{url:BASE+route});await
   }
   await page.send('Fetch.enable',{patterns:[{urlPattern:'*data/game-info.json*',requestStage:'Request'}]});page.on('Fetch.requestPaused',event=>{page.send('Fetch.fulfillRequest',{requestId:event.requestId,responseCode:503,body:''}).catch(()=>{});});await page.send('Page.navigate',{url:BASE+'/index.html?game=poe2&lang=vi'});await waitFor("!!document.querySelector('.game-info-retry')");ok(await evaluate("document.querySelector('#game-status').textContent.includes('Không tải được') && !document.querySelector('[data-release-clock]')"),'Translated failure clears inline data');
   await evaluate("switchRealm('poe1')");await page.send('Fetch.disable');await evaluate("document.querySelector('.game-info-retry').click()");await waitFor("document.querySelector('[data-status-game]')?.dataset.statusGame==='poe1'");ok(await evaluate("!document.querySelector('[data-release-banner]')"),'Retry uses latest selected game');await evaluate("switchRealm('poe2')");ok(await evaluate("document.querySelectorAll('[data-release-clock]').length===1"),'Recovered PoE2 has exactly one clock');
+  for(const lang of ['en','vi']) {
+    await go('/index.html?game=poe2&lang='+lang+'#classes');
+    await waitFor("document.querySelector('#poe2-details')?.open");
+    ok(await evaluate("document.querySelectorAll('[data-poe2-topics] .game-topic:not(.game-source-notes)').length===7 && document.querySelector('#classes').textContent.includes('Shadow')"),'Seven sourced bilingual release topics '+lang);
+    ok(await evaluate("document.querySelector('#commanders').textContent.includes('Waystones') && document.querySelector('#reforging').textContent.includes('fractured')"),'Official commander and reforging details '+lang);
+    ok(await evaluate("document.querySelector('[data-poe2-topics]').textContent.includes('2026-12-02') && document.querySelector('[data-status-game] .game-inspected').textContent.includes('2026-12-01') && document.querySelector('#classes a').href==='https://pathofexile2.com/fullrelease'"),'Partial source inspection and official links '+lang);
+    for(const width of [1440,390]) {
+      await page.send('Emulation.setDeviceMetricsOverride',{width,height:950,deviceScaleFactor:1,mobile:width===390});
+      await pause(120);
+      await evaluate("document.querySelector('#campaign').scrollIntoView()");await pause(120);
+      ok(await evaluate("document.documentElement.scrollWidth<=innerWidth+1"),'Expanded new topics fit '+lang+' '+width);
+      const shot=await page.send('Page.captureScreenshot',{format:'png',captureBeyondViewport:false});fs.writeFileSync(path.join(dir,'fullrelease-'+lang+'-'+width+'.png'),Buffer.from(shot.data,'base64'));
+    }
+  }
+  for(const anchor of ['campaign','classes','reforging','release-updates']) {
+    await evaluate("localStorage.setItem('mistdory.realm','poe1')");await go('/index.html?lang=vi#'+anchor);
+    await waitFor("document.querySelector('#poe2-details')?.open");
+    ok(await evaluate("document.querySelector('[data-status-game]').dataset.statusGame==='poe2' && document.querySelector('#"+anchor+"').getBoundingClientRect().top>=document.querySelector('.nav').getBoundingClientRect().bottom-1"),'New implicit deep link selects PoE2 and clears header '+anchor);
+  }
   ok(errors.length===0,'No uncaught JavaScript exceptions');console.log(JSON.stringify({checks,artifacts:dir},null,2));
 })().catch(error=>{console.error(error.stack);process.exitCode=1;}).finally(async()=>{if(browser){try{await browser.send('Browser.close');}catch{}browser.close();}if(page)page.close();if(chrome)chrome.kill();});

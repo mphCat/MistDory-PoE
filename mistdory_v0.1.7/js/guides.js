@@ -56,8 +56,20 @@
     'No source note recorded.': 'Nguồn chưa ghi chú.', 'Current source patch': 'Patch mới nhất trong tài liệu'
   };
   I.addTranslations(translations);
+  I.addTranslations({
+    'PoE 2 field notes': 'Ghi chép PoE 2',
+    'MistDory — PoE 2 Guides': 'MistDory — Hướng dẫn PoE 2',
+    'MistDory — PoE 1 Crafting': 'MistDory — Crafting PoE 1',
+    'MistDory — PoE 2 Crafting': 'MistDory — Crafting PoE 2',
+    'PoE 2 guides': 'Hướng dẫn PoE 2',
+    'PoE 2 crafting walkthroughs': 'Hướng dẫn Crafting PoE 2',
+    'PoE 2 source workbook by Mist.': 'Tài liệu nguồn PoE 2 của Mist.',
+    'No curated PoE 2 guides are available yet. Browse the linked workbook for Mist’s source notes.': 'Chưa có hướng dẫn PoE 2 được biên soạn tại đây. Xem tài liệu liên kết để đọc ghi chép nguồn của Mist.',
+    'No curated PoE 2 crafting walkthroughs are available yet. No verified recipe is available here yet.': 'Chưa có video hướng dẫn Crafting PoE 2 được biên soạn tại đây. Chưa có công thức đã xác minh để trình bày tại đây.',
+    'Browse PoE 1 crafting': 'Xem Crafting PoE 1'
+  });
   const root = document.getElementById('guideContent');
-  let data;
+  let data, loading = false;
   const el = (tag, text, className) => {
     const node = document.createElement(tag);
     if (text != null) node.textContent = text;
@@ -180,9 +192,24 @@
   function render() {
     root.replaceChildren();
     const isPoe2 = window.MistSite.getRealm() === 'poe2';
+    const crafting = document.body.dataset.page === 'crafting';
+    const translate = (node, key) => { if (node) { node.dataset.i18n = key; node.textContent = I.t(key); } };
+    translate(document.querySelector('title'), crafting ? (isPoe2 ? 'MistDory — PoE 2 Crafting' : 'MistDory — PoE 1 Crafting') : (isPoe2 ? 'MistDory — PoE 2 Guides' : 'MistDory — PoE 1 Guides'));
+    translate(document.querySelector('[data-guide-kicker]'), crafting ? (isPoe2 ? 'PoE 2 · Crafting' : 'PoE 1 · Crafting') : (isPoe2 ? 'PoE 2 field notes' : 'PoE 1 field notes'));
+    translate(document.querySelector('[data-guide-intro]'), isPoe2 ? 'PoE 2 source workbook by Mist.' : (crafting ? 'PoE 1 crafting walkthroughs by Mist.' : 'Workbook inspected: 1 December 2026. Patch labels describe the source, not a current-patch recommendation.'));
+    const workbook = document.querySelector('[data-guide-workbook]');
+    if (workbook) workbook.href = isPoe2 ? 'https://docs.google.com/spreadsheets/d/1aGhWarz7gICqplYfhh7JxqnGgUu7kUDhYwDtnMv2AGk/edit?gid=1478233064#gid=1478233064' : 'https://docs.google.com/spreadsheets/d/1nMhuegfqKisuEikG2I4FI14MhHIpsAQUVjU3y09OTCQ/edit#gid=17157168';
     document.getElementById('poe2Notice').hidden = !isPoe2;
+    const notice = document.getElementById('poe2Notice');
+    translate(notice.querySelector('p'), crafting ? 'No curated PoE 2 crafting walkthroughs are available yet. No verified recipe is available here yet.' : 'No curated PoE 2 guides are available yet. Browse the linked workbook for Mist’s source notes.');
+    translate(notice.querySelector('[data-poe1-guide]'), crafting ? 'Browse PoE 1 crafting' : 'Browse PoE 1 guides');
     const sidebar=document.querySelector('.guide-sidebar');if(sidebar)sidebar.hidden=isPoe2;
-    if (isPoe2) { I.apply();queueSectionNavigation();return; }
+    if (isPoe2) {
+      const heading = tr('h2', crafting ? 'PoE 2 crafting walkthroughs' : 'PoE 2 guides');
+      notice.querySelector('h2')?.remove(); notice.prepend(heading);
+      I.apply();queueSectionNavigation();return;
+    }
+    if (!data) { root.append(tr('p','Loading guides…')); I.apply();queueSectionNavigation();return; }
     if(document.body.dataset.page==='crafting'){renderCrafting();I.apply();queueSectionNavigation();return;}
     const atlas = section('atlas', 'Atlas library');
     const filter = el('div', null, 'guide-filter'); const label = tr('label', 'Patch'); label.htmlFor = 'atlasPatch';
@@ -205,13 +232,16 @@
     if(location.hash){let id=location.hash.slice(1);try{id=decodeURIComponent(id);}catch{}document.getElementById(id)?.scrollIntoView();}
   }
   async function load() {
-    root.replaceChildren(tr('p','Loading guides…'));
+    if (window.MistSite.getRealm() === 'poe2') { render(); return; }
+    if (loading) return;
+    loading = true; render();
     const controller=new AbortController(); const timer=setTimeout(()=>controller.abort(),15000);
     try { const response=await fetch('data/guides-poe1.json',{signal:controller.signal});if(!response.ok)throw new Error('HTTP '+response.status);const loaded=await response.json();if(loaded.schemaVersion!==1||loaded.game!=='poe1'||!['atlas','builds','regex','crafting','farms','patches'].every(key=>Array.isArray(loaded[key])))throw new Error('Invalid guide data');data=loaded;render(); }
-    catch {root.replaceChildren(tr('p','Guides could not be loaded. Please try again.'));const retry=tr('button','Try again');retry.type='button';retry.addEventListener('click',load);root.append(retry);}
-    finally {clearTimeout(timer);}
+    catch {if(window.MistSite.getRealm()==='poe2')render();else{root.replaceChildren(tr('p','Guides could not be loaded. Please try again.'));const retry=tr('button','Try again');retry.type='button';retry.addEventListener('click',load);root.append(retry);}}
+    finally {clearTimeout(timer);loading=false;}
   }
-  window.addEventListener('mistdory:languagechange',()=>{if(data)render();else I.apply(root);});
+  window.addEventListener('mistdory:languagechange',()=>{if(data||window.MistSite.getRealm()==='poe2')render();else I.apply();});
+  window.addEventListener('mistdory:realmchange',()=>{render();if(!data&&window.MistSite.getRealm()==='poe1')load();});
   if(document.body.dataset.page!=='crafting'&&location.hash==='#crafting'){location.replace(window.MistSite.url('crafting.html',{game:window.MistSite.getRealm()}));return;}
   I.apply();load();
 })();

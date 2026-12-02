@@ -1,7 +1,7 @@
 /* Shared layout, local game preference and build-sheet picker. No backend required. */
 function updateDockHeight() {
   const dock = document.querySelector('.resource-dock');
-  if (dock) document.documentElement.style.setProperty('--dock-height', Math.ceil(dock.getBoundingClientRect().height) + 'px');
+  document.documentElement.style.setProperty('--dock-height', (dock ? Math.ceil(dock.getBoundingClientRect().height) : 0) + 'px');
 }
 
 updateDockHeight();
@@ -19,7 +19,7 @@ function getPreferredRealm() {
 
   const fromUrl = new URL(window.location.href).searchParams.get('game');
   if (VALID_REALMS.includes(fromUrl)) return fromUrl;
-  if (['launch','army','strongholds','commanders','sources'].includes(window.location.hash.slice(1)) && /(?:\/|\/index\.html|\/videos\.html)$/.test(window.location.pathname)) return 'poe2';
+  if (['launch','army','strongholds','commanders','campaign','classes','reforging','release-updates','sources'].includes(window.location.hash.slice(1)) && /(?:\/|\/index\.html|\/videos\.html)$/.test(window.location.pathname)) return 'poe2';
   try {
     const saved = localStorage.getItem(REALM_STORAGE_KEY);
     if (VALID_REALMS.includes(saved)) return saved;
@@ -63,13 +63,68 @@ function syncRealmLinks(game) {
 
 function rememberRealm(game) {
   if (!VALID_REALMS.includes(game)) return;
+  const p2 = game === 'poe2';
+  document.documentElement.dataset.realm = game;
+  document.documentElement.style.setProperty('--accent', p2 ? 'var(--purple)' : 'var(--red)');
+  document.documentElement.style.setProperty('--accent-hover', p2 ? 'var(--purple-hover)' : 'var(--red-hover)');
+  document.documentElement.style.setProperty('--accent-text', p2 ? '#c4b5fd' : '#fca5a5');
   try { localStorage.setItem(REALM_STORAGE_KEY, game); } catch { /* Optional preference storage. */ }
   syncRealmLinks(game);
+  document.querySelectorAll('[data-quick-realm]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.quickRealm === game)));
   window.dispatchEvent(new CustomEvent('mistdory:realmchange', { detail: { game } }));
 }
 
-window.MistSite = { getRealm: getPreferredRealm, rememberRealm, url: siteUrl };
+function selectRealm(game) {
+  if (!VALID_REALMS.includes(game) || game === getPreferredRealm()) return;
+  if (document.getElementById('cardGrid') && typeof window.switchRealm === 'function') {
+    window.switchRealm(game);
+    return;
+  }
+  const url = new URL(window.location.href);
+  url.searchParams.set('game', game);
+  history.pushState(null, '', url.pathname + url.search + url.hash);
+  rememberRealm(game);
+}
+
+window.MistSite = { getRealm: getPreferredRealm, rememberRealm, selectRealm, url: siteUrl };
 rememberRealm(getPreferredRealm());
+window.addEventListener('popstate', () => {
+  if (!document.getElementById('cardGrid')) rememberRealm(getPreferredRealm());
+});
+
+/* Available without scrolling back to the page's main realm picker. */
+window.MistI18n.addTranslations({ 'Switch game': 'Chuyển game', 'Return to top': 'Về đầu trang' });
+const quickControls = document.createElement('nav');
+quickControls.className = 'quick-controls';
+quickControls.setAttribute('aria-label', 'Switch game');
+quickControls.dataset.i18nAriaLabel = 'Switch game';
+for (const game of VALID_REALMS) {
+  const button = document.createElement('button');
+  button.type = 'button'; button.dataset.quickRealm = game;
+  button.textContent = game === 'poe1' ? 'PoE 1' : 'PoE 2';
+  button.setAttribute('aria-label', game === 'poe1' ? 'Path of Exile 1' : 'Path of Exile 2');
+  button.setAttribute('aria-pressed', String(game === getPreferredRealm()));
+  button.addEventListener('click', () => selectRealm(game));
+  button.addEventListener('keydown', event => {
+    if (!['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Home','End'].includes(event.key)) return;
+    event.preventDefault();
+    const next = ['ArrowUp','ArrowLeft','Home'].includes(event.key) ? 'poe1' : 'poe2';
+    selectRealm(next);
+    quickControls.querySelector('[data-quick-realm="' + next + '"]').focus();
+  });
+  quickControls.append(button);
+}
+const topButton = document.createElement('button');
+topButton.type = 'button'; topButton.className = 'quick-top';
+topButton.dataset.i18nAriaLabel = 'Return to top';
+topButton.dataset.i18nTitle = 'Return to top';
+topButton.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 11 6-6 6 6M6 19l6-6 6 6"/></svg><span class="quick-top-tooltip" data-i18n="Return to top"></span>';
+topButton.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+  const heading = document.querySelector('main h1, #heroSection h1') || document.querySelector('.nav-logo');
+  if (heading) { if (!heading.hasAttribute('tabindex')) heading.tabIndex = -1; heading.focus({ preventScroll: true }); }
+});
+document.body.append(quickControls, topButton);
 
 const buildTriggers = document.querySelectorAll('.builds-trigger');
 if (buildTriggers.length) {

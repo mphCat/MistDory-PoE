@@ -12,11 +12,11 @@ Entry: an explicit request to update game status, the release banner, or Army/St
 ## Source and time rules
 
 1. Save exact current bytes before editing and preserve unrelated local changes. Verify selected claims against current linked sources. Keep summaries original and brief; retain original game/item names. Do not invent owner strategies, profits, costs, troop statistics or video timestamps.
-2. `inspectedAt` describes this whole snapshot: check all represented sections before advancing it. For a partial check, retain the broader date and record actual scope/time in task notes; do not suggest the unchecked snapshot was reverified.
+2. `inspectedAt` describes this whole snapshot: check all represented sections before advancing it. For a partial check, retain the broader date and record actual scope/time in task notes; do not suggest the unchecked snapshot was reverified. A partially refreshed source may carry its own date-only `inspectedAt`, `inspectionTimeZone` and applicable `patch`. The inline topics display the official Full Release source's separate inspection date.
 3. A date-only release uses `precision: "date"`, `instant: null`, an ISO calendar `date`, IANA `timeZone` and visible `zoneLabel`. The browser counts calendar days in the announcement's timezone. This is not an exact remaining duration or an inferred server-open time.
 4. Set `precision: "instant"` only after original GGG evidence confirms an exact hour. Store ISO `instant` with explicit offset/Z, keep date consistent in the announcement timezone and update the source. The browser then shows a day/hour/minute/second clock plus Vietnam/UTC times.
 5. Clock expiry only says the announced date/time arrived; it never confirms server availability or automatically promotes the current game patch/league. Update those fields through a fresh source check.
-6. Keep both EN and VI topic text populated and source status clear. Add new topics/renderer features only when requested; a newly appearing database record alone does not authorize a new guide.
+6. Keep both EN and VI topic text populated and source status clear. Current official Full Release topics extend Army/Strongholds/Commanders with `campaign`, `classes`, `reforging` and `release-updates`; the new IDs are also in the realm resolver, topic-scroll and legacy redirect allowlists. Add new topics/renderer features only when requested; a newly appearing database record alone does not authorize a new guide. `https://pathofexile2.com/fullrelease` requires JavaScript; use the established Chrome workflow when the text reader returns only its shell, and retain rendered evidence. A date without a timezone on that page does not replace previously sourced timezone precision.
 
 ## Checks and report
 

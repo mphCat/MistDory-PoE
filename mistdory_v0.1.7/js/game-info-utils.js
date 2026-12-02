@@ -33,6 +33,10 @@
     const source = id => {
       const value = data.sources?.[id];
       if (!value || !['official','official-video','database','interview-summary','prediction'].includes(value.kind) || !value.label) throw new Error('Unknown source: ' + id);
+      if (value.inspectedAt != null) {
+        if (!validDate(value.inspectedAt) || !value.patch || !value.inspectionTimeZone) throw new Error('Invalid source inspection');
+        calendarDay(Date.now(), value.inspectionTimeZone);
+      }
       const url = new URL(value.url);
       if (url.protocol !== 'https:' || url.username || url.password) throw new Error('Unsafe source URL');
     };

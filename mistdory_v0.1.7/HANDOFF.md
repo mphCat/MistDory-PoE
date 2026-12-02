@@ -1,3 +1,33 @@
+# Session wrap - owner approved TEAM-011/012/013 (2026-12-02)
+
+Owner approved the final preview and invoked $wrap. Review HOLD for this session is satisfied; Coordinator proceeds with scoped commit/push and actual Pages verification. Active version remains v0.1.7. The fifteen reviewed product hashes were freshly verified unchanged before delivery. Existing independent checks remain applicable:86/86 offline,108/108 game-info Chrome,239/239 final Guides/shared-controls Chrome and seven-page package. No redundant source refresh or playback/gameplay claim.
+
+New persistent owner preference: every /resume or $resume reports verified status and asks whether to create a new version before product changes. An explicit version decision in that request already answers the question. Root AGENTS.md and the resume skill carry this rule. Current wrap does not create a version. Delivery receipt follows in team records; preserve unrelated historical dirty work.
+
+# TEAM-013 - separate side rail and icon top control / reviewed local preview (2026-12-02)
+
+Owner approved separating PoE1/PoE2 into a vertical mid-right rail, with a standalone back-to-top button above the footer using two stacked upward chevrons. Implemented in scoped shared controls/CSS; static icon, EN/VI tooltip/title/aria, keyboard/reduced-motion behavior retained. Narrow screens reserve a right content gutter so rail avoids text and Guides navigation. No data/content changes; TEAM-011/012 remain intact and uncommitted.
+
+Independent Reviewer: no actionable findings;239/239 Chrome checks across six normal pages at1440/390/320, seven-page package, four current/baseline hashes and15/15 combined011-013 hashes, whitespace passed. Verified44px targets, gutter/footer clearance, tooltip/hover/staticSVG, native Enter scroll0/focusH1, game/language/history. Exact TEAM-013 baseline %TEMP%/mist-team013-before; manifests mist-team013-freeze.json and mist-team011-013-freeze.json. Reviewer artifacts %TEMP%/mist-guides-browser-3VYEia; package %TEMP%/mist-team013-review-package-1796202955318. Builder screenshots %TEMP%/mist-guides-browser-EAUIQz/realm-{guides,crafting,videos}-vi-{1440,390,320}.png. Temporary evidence may expire.
+
+Preview http://127.0.0.1:8017/videos.html?game=poe2&lang=vi retained on verified listener46344; verify source/identity before future reuse. Status reviewed locally, awaiting owner visual decision; no staging, commit, push or deploy. Next owner user reviews, Coordinator handles feedback or separately authorized delivery. Prior controls grouping described below is superseded by this separated layout.
+
+# TEAM-012 - separate game libraries and persistent controls / reviewed local preview (2026-12-02)
+
+Guides and Crafting now keep the selected game, with game-specific headings, browser titles, source workbooks and content. PoE1 curated content is retained; PoE2 shows a separate truthful pending-content state with its existing source link. Shared floating PoE1/PoE2 controls support all six normal pages, preserving page/language and history. Localized back-to-top honors reduced motion and focuses the heading; desktop side rail becomes a compact row above the measured resource footer on narrow screens.
+
+Independent Reviewer found no actionable findings: full86/86 offline,184/184 Guides/shared-controls Chrome,108/108 game-info Chrome and seven-page package passed. Combined011+012 freeze15/15 stable; eight task paths match frozen/current and fresh baseline hashes, nine preserved source/catalog/guide/counter bytes unchanged. An initial Chrome paging-file startup error resolved on retry; final browser checks succeeded. Reviewer evidence: %TEMP%/mist-guides-browser-9VkCyI, %TEMP%/mist-inline-game-browser-OkBKPq; package %TEMP%/mist-team012-review-package-1796197082929. Builder screenshots %TEMP%/mist-guides-browser-IRNQxD/realm-{guides,crafting}-vi-{1440,390}.png. Temporary evidence may expire.
+
+Preview http://127.0.0.1:8017/guides.html?game=poe2&lang=vi and crafting.html with the same query; verified listener46344 retained. Verify identity/source before future reuse. Status: reviewed locally, awaiting owner visual decision. TEAM-011 remains included and uncommitted. No staging, commit, push or deployment. Next owner: user reviews; Coordinator handles feedback or separately authorized delivery. Unrelated historical work remains untouched.
+
+# TEAM-011 - official fullrelease refresh / reviewed local preview (2026-12-02)
+
+User requested new official PoE2 fullrelease information integrated into the existing v0.1.7 inline card, with Builder implementation and independent Reviewer verification before preview. Four concise EN/VI topics added: campaign, classes, reforging and release-updates; three existing topics retained and Commanders supplemented. Official source inspection is dated separately from the broader snapshot. Current patch0.5.5 and date-only launch semantics retained; no new official launch hour inferred.
+
+Independent review: no actionable findings; focused7/7, Chrome110/110 including final-topic footer clearance at1440/390, seven-page package,9/9 frozen hashes and5/5 catalog/guide/counter preservation passed. Source evidence and limitations are in agent-team/TASKS.md TEAM-011. Preview http://127.0.0.1:8017/?game=poe2&lang=vi#campaign serves active source via verified listener46344; verify identity before future reuse. Screenshots: %TEMP%/mist-inline-game-browser-K4dCDJ/fullrelease-{en,vi}-{1440,390}.png. Temporary evidence can expire.
+
+Status: reviewed locally, awaiting owner visual decision. No staging, commit, push or deployment for TEAM-011. Baseline main e1859e4 matches freshly checked origin/main; existing Pages run46788257144 succeeded for that baseline, not these new local changes. Next owner: user reviews preview; Coordinator handles feedback or separately authorized delivery. Existing unrelated historical changes preserved. Earlier records below describe delivered work.
+
 # TEAM-010 - approved inline game layout (2026-12-02)
 
 Owner reviewed the local preview, approved the result and invoked $wrap on 2026-12-02. The earlier preview HOLD is satisfied; this request authorizes scoped commit/push and actual Pages verification. Active version remains v0.1.7.

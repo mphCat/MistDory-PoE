@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "inspectedAt": "2026-12-01",
   "sources": {
+    "fullrelease": {"label": "GGG · Full Release", "kind": "official", "url": "https://pathofexile2.com/fullrelease", "patch": "1.0", "inspectedAt": "2026-12-02", "inspectionTimeZone": "Asia/Ho_Chi_Minh", "note": "The page announces December 11 without a timezone or launch hour. The existing year and PST timezone remain attributed to earlier official announcements; no launch instant is inferred."},
     "poedb": {"label": "PoEDB", "kind": "database", "url": "https://poedb.tw/us/"},
     "poe2db": {"label": "PoE2DB", "kind": "database", "url": "https://poe2db.tw/us/"},
     "poe2event": {"label": "PoE2DB · 0.5.5", "kind": "database", "url": "https://poe2db.tw/us/Version_0.5.5"},
@@ -46,7 +47,7 @@
       "status": "announced",
       "summary": {"en": "Recruit warriors, deploy troops and fight alongside your army in Conquerors of Wraeclast.", "vi": "Chiêu mộ chiến binh, bố trí quân và cùng đội quân chiến đấu trong Conquerors of Wraeclast."},
       "details": {"en": "The reveal describes recruitment opportunities and missions throughout the campaign, followed by castle sieges and a new endgame story.", "vi": "Bản công bố giới thiệu cơ hội tuyển quân và nhiệm vụ trong chiến dịch, tiếp nối bằng công thành và cốt truyện endgame mới."},
-      "sources": ["announcement", "conquerors"]
+      "sources": ["announcement", "conquerors", "fullrelease"]
     },
     {
       "id": "strongholds",
@@ -55,7 +56,7 @@
       "status": "announced",
       "summary": {"en": "Establish an endgame stronghold. Three factions offer their own fortress styles and troops.", "vi": "Xây thành trì ở endgame. Ba phe có phong cách thành trì và lực lượng quân riêng."},
       "details": {"en": "GGG also announced faction cooperation to capture castles. This overview is not a tested building order or farming recommendation.", "vi": "GGG cũng công bố việc hợp tác trong phe để chiếm thành. Tổng quan này chưa phải thứ tự xây dựng hay chiến thuật farm đã thử nghiệm."},
-      "sources": ["announcement", "conquerors"]
+      "sources": ["announcement", "conquerors", "fullrelease"]
     },
     {
       "id": "commanders",
@@ -63,8 +64,44 @@
       "patch": "1.0",
       "status": "announced",
       "summary": {"en": "Delegate Atlas progression to commanders through a new real-time endgame system.", "vi": "Giao tiến trình Atlas cho các chỉ huy qua hệ thống endgame mới hoạt động theo thời gian thực."},
-      "details": {"en": "Detailed costs, timing, offline behavior and optimal setups are not verified here. Follow the linked sources as release details develop.", "vi": "Chi phí, thời gian, hoạt động khi offline và setup tối ưu chưa được kiểm chứng tại đây. Theo dõi nguồn bên dưới khi có thêm thông tin ra mắt."},
-      "sources": ["announcement", "conquerors"]
+      "details": {"en": "GGG's Full Release page specifies troops and Waystones, up to three commanders, and support for Towers and Tablets. Costs, timing, offline behavior and optimal setups are not verified here.", "vi": "Trang Full Release của GGG nêu việc cấp quân và Waystones, tối đa ba chỉ huy, cùng hỗ trợ Towers và Tablets. Chi phí, thời gian, hoạt động offline và setup tối ưu chưa được kiểm chứng tại đây."},
+      "sources": ["announcement", "conquerors", "fullrelease"]
+    },
+    {
+      "id": "campaign",
+      "title": "Complete Campaign",
+      "patch": "1.0",
+      "status": "announced",
+      "summary": {"en": "Acts 5 and 6 complete the six-Act campaign.", "vi": "Act 5 và 6 hoàn thiện chiến dịch sáu Act."},
+      "details": {"en": "Return to Oriath and confront the Twilight Order and the Beast.", "vi": "Trở lại Oriath, đối đầu Twilight Order và Beast."},
+      "sources": ["fullrelease"]
+    },
+    {
+      "id": "classes",
+      "title": "Shadow & Duelist",
+      "patch": "1.0",
+      "status": "announced",
+      "summary": {"en": "Shadow brings daggers, traps and Stealth; Duelist brings swords and stances.", "vi": "Shadow dùng daggers, traps và Stealth; Duelist dùng swords và các stance."},
+      "details": {"en": "GGG announces two Ascendancies for each new class.", "vi": "GGG công bố hai Ascendancy cho mỗi class mới."},
+      "sources": ["fullrelease"]
+    },
+    {
+      "id": "reforging",
+      "title": "Reforging",
+      "patch": "1.0",
+      "status": "announced",
+      "summary": {"en": "Castle treasuries can contain a new crafting material.", "vi": "Kho báu trong thành có thể chứa nguyên liệu craft mới."},
+      "details": {"en": "It replaces unwanted modifiers with random fractured modifiers. This is an announced mechanic, not a tested crafting recipe.", "vi": "Nguyên liệu thay modifier không mong muốn bằng modifier fractured ngẫu nhiên. Đây là cơ chế được công bố, chưa phải công thức craft đã thử nghiệm."},
+      "sources": ["fullrelease"]
+    },
+    {
+      "id": "release-updates",
+      "title": "More in 1.0",
+      "patch": "1.0",
+      "status": "announced",
+      "summary": {"en": "Full release is free to play; Uniques, Support Gems and the Passive Skill Tree receive updates.", "vi": "Bản đầy đủ miễn phí; Uniques, Support Gems và Passive Skill Tree được cập nhật."},
+      "details": {"en": "Mercenary ammunition can reload in the background while other ammo is used. Final balance details require patch notes.", "vi": "Đạn Mercenary có thể nạp nền khi dùng loại đạn khác. Chi tiết cân bằng cuối cùng cần đối chiếu patch notes."},
+      "sources": ["fullrelease"]
     }
   ]
 }
