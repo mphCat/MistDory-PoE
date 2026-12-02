@@ -1,13 +1,13 @@
 /* Snapshot-driven game status and PoE 2 launch overview. No live scraping. */
 (() => {
   'use strict';
-  const hosts = document.querySelectorAll('[data-game-status], [data-release-banner], [data-poe2-topics]');
+  const hosts = document.querySelectorAll('[data-game-status]');
   if (!hosts.length) return;
   const I = window.MistI18n, U = window.MistGameInfoUtils;
   const vi = () => I.getLanguage() === 'vi';
   const copy = (en, vn) => vi() ? vn : en;
   I.addTranslations({ 'MistDory — PoE 2 1.0': 'MistDory — PoE 2 1.0', 'Game status': 'Trạng thái game', 'PoE 2 · 1.0': 'PoE 2 · 1.0', 'PoE 2 launch hub': 'Trung tâm ra mắt PoE 2', 'PoE 2 · The road to 1.0': 'PoE 2 · Hướng tới 1.0', 'Armies. Strongholds. A new Atlas story.': 'Đội quân. Thành trì. Cốt truyện Atlas mới.', 'A sourced overview of what GGG announced for Conquerors of Wraeclast.': 'Tổng quan có dẫn nguồn về nội dung GGG công bố cho Conquerors of Wraeclast.', 'Launch overview': 'Tổng quan ra mắt', 'Army': 'Army · Đội quân', 'Strongholds': 'Strongholds · Thành trì', 'Commanders': 'Commanders · Chỉ huy' });
-  let snapshot, timer, loading = false, initialAnchorPending = true, selectedRealm = window.MistSite.getRealm();
+  let snapshot, timer, loading = false, initialAnchorPending = true, launchDetailsOpen = false, renderSequence = 0, selectedRealm = window.MistSite.getRealm();
   function el(tag, text, className) {
     const node = document.createElement(tag);
     if (text != null) node.textContent = text;
@@ -24,27 +24,31 @@
     }
     return row;
   }
-  function hubLink(text) {
-    const a = el('a', text, 'game-hub-action');
-    a.href = window.MistSite.url('poe2.html', { game: 'poe2' });
-    return a;
-  }
   function renderStatus() {
+    const existingDetails = document.getElementById('poe2-details');
+    if (existingDetails) launchDetailsOpen = existingDetails.open;
+    clearInterval(timer);
     document.querySelectorAll('[data-game-status]').forEach(host => {
       host.replaceChildren();
-      host.append(el('h2', copy('Around Wraeclast', 'Wraeclast hiện tại'), 'game-section-title'));
-      const grid = el('div', null, 'game-status-grid');
-      for (const [id, game] of Object.entries(snapshot.games)) {
-        const card = el('article', null, 'game-status-card');
-        card.dataset.statusGame = id;
-        if (selectedRealm === id) card.classList.add('is-selected');
-        card.append(el('h3', game.name), el('p', copy('Current patch', 'Patch hiện hành') + ' · ' + game.patch, 'game-patch'), el('p', copy('Expansion', 'Bản mở rộng') + ' · ' + game.expansion, 'game-status-detail'));
-        const list = el('ul', null, 'game-league-list');
-        for (const league of game.leagues) list.append(el('li', (league.kind === 'event' ? copy('Event', 'Sự kiện') : 'League') + ' · ' + league.name + ' · ' + league.patch));
-        card.append(list, sourceLinks(game.sources)); grid.append(card);
+      const game = snapshot.games[selectedRealm];
+      const card = el('article', null, 'game-status-card'); card.dataset.statusGame = selectedRealm;
+      const heading = el('div', null, 'game-status-heading');
+      heading.append(el('h2', game.name), el('p', copy('Current patch', 'Patch hiện hành') + ' · ' + game.patch, 'game-patch'));
+      card.append(heading, el('p', copy('Expansion', 'Bản mở rộng') + ' · ' + game.expansion, 'game-status-detail'));
+      const list = el('ul', null, 'game-league-list');
+      for (const league of game.leagues) list.append(el('li', (league.kind === 'event' ? copy('Event', 'Sự kiện') : 'League') + ' · ' + league.name + ' · ' + league.patch));
+      card.append(list, sourceLinks(game.sources), el('p', copy('Source snapshot checked', 'Đối chiếu nguồn ngày') + ' · ' + snapshot.inspectedAt, 'game-inspected'));
+      if (selectedRealm === 'poe2') {
+        const release = el('section', null, 'release-banner'); release.dataset.releaseBanner = ''; release.id = 'launch';
+        card.append(release);
+        const details = el('details', null, 'game-launch-details'); details.id = 'poe2-details'; details.open = launchDetailsOpen;
+        details.append(el('summary', copy('1.0 · Army, Strongholds & Commanders', '1.0 · Army, Strongholds và Commanders')));
+        const topics = el('div'); topics.dataset.poe2Topics = ''; details.append(topics); card.append(details);
+        details.addEventListener('toggle', () => { launchDetailsOpen = details.open; });
       }
-      host.append(grid, el('p', copy('Source snapshot checked', 'Đối chiếu nguồn ngày') + ' · ' + snapshot.inspectedAt, 'game-inspected'));
+      host.append(card);
     });
+    if (selectedRealm === 'poe2') { renderRelease(); renderTopics(); }
   }
   function clockText(release) {
     const value = U.releaseClock(release);
@@ -65,7 +69,7 @@
     const release = snapshot.release;
     document.querySelectorAll('[data-release-banner]').forEach(host => {
       host.replaceChildren();
-      host.append(el('p', copy('UP NEXT · PATH OF EXILE 2', 'SẮP TỚI · PATH OF EXILE 2'), 'game-kicker'), el('h2', '1.0 · ' + release.league));
+      host.append(el('p', copy('UP NEXT · PATH OF EXILE 2', 'SẮP TỚI · PATH OF EXILE 2'), 'game-kicker'), el('h3', '1.0 · ' + release.league));
       const body = el('div', null, 'release-details');
       const date = el('time', new Intl.DateTimeFormat(I.getLocale(), { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(release.date + 'T12:00:00Z')) + ' · ' + release.zoneLabel);
       date.dateTime = release.date; body.append(date);
@@ -78,7 +82,6 @@
         }
       }
       body.append(sourceLinks(release.sources)); host.append(body);
-      if (document.body.dataset.page !== 'poe2') host.append(hubLink(copy('Explore Army, Strongholds & Commanders', 'Khám phá Army, Strongholds và Commanders')));
     });
     updateClocks(); clearInterval(timer);
     timer = setInterval(updateClocks, release.precision === 'instant' ? 1000 : 60000);
@@ -89,21 +92,39 @@
       host.append(el('p', copy('Announced for 1.0 · not a tested strategy. Source snapshot: ', 'Được công bố cho 1.0 · chưa phải chiến thuật đã thử nghiệm. Nguồn được kiểm tra ngày: ') + snapshot.inspectedAt, 'game-info-notice'));
       for (const topic of snapshot.topics) {
         const card = el('section', null, 'game-topic'); card.id = topic.id;
-        card.append(el('p', copy('GGG announcement · patch ', 'GGG công bố · patch ') + topic.patch, 'game-kicker'), el('h2', I.t(topic.title)), el('p', topic.summary[I.getLanguage()], 'game-topic-summary'), el('p', topic.details[I.getLanguage()]), sourceLinks(topic.sources));
+        card.append(el('p', copy('GGG announcement · patch ', 'GGG công bố · patch ') + topic.patch, 'game-kicker'), el('h4', I.t(topic.title)), el('p', topic.summary[I.getLanguage()], 'game-topic-summary'), el('p', topic.details[I.getLanguage()]), sourceLinks(topic.sources));
         host.append(card);
       }
       const notes = el('section', null, 'game-topic game-source-notes'); notes.id = 'sources';
-      notes.append(el('h2', copy('Follow the reveal', 'Theo dõi bản công bố')), el('p', copy('GGG is the source for the announcement; PoE2DB provides a reference overview. Its interview page includes automatic transcripts and secondhand recaps, not final patch notes. No video timestamps or unreleased numerical values are asserted here.', 'GGG là nguồn công bố; PoE2DB cung cấp tổng quan tra cứu. Trang phỏng vấn có bản chép tự động và nội dung thuật lại gián tiếp, chưa phải patch notes cuối cùng. Trang này không khẳng định timestamp video hay thông số chưa ra mắt.')), sourceLinks(['keynote', 'conquerors', 'interviews'])); host.append(notes);
+      notes.append(el('h4', copy('Follow the reveal', 'Theo dõi bản công bố')), el('p', copy('GGG is the source for the announcement; PoE2DB provides a reference overview. Its interview page includes automatic transcripts and secondhand recaps, not final patch notes. No video timestamps or unreleased numerical values are asserted here.', 'GGG là nguồn công bố; PoE2DB cung cấp tổng quan tra cứu. Trang phỏng vấn có bản chép tự động và nội dung thuật lại gián tiếp, chưa phải patch notes cuối cùng. Trang này không khẳng định timestamp video hay thông số chưa ra mắt.')), sourceLinks(['keynote', 'conquerors', 'interviews'])); host.append(notes);
     });
   }
-  function render() {
+  function render(preserveScroll = false) {
     if (!snapshot) return;
-    renderStatus(); renderRelease(); renderTopics(); I.apply();
+    const sequence = ++renderSequence;
+    const scrollY = window.scrollY;
+    const headerBottom = document.querySelector('.nav').getBoundingClientRect().bottom;
+    const visibleTopic = preserveScroll ? Array.from(document.querySelectorAll('.game-topic')).filter(topic => topic.getBoundingClientRect().bottom > headerBottom && topic.getBoundingClientRect().top < innerHeight).sort((a,b) => Math.abs(a.getBoundingClientRect().top - headerBottom) - Math.abs(b.getBoundingClientRect().top - headerBottom))[0] : null;
+    const previousTop = visibleTopic?.getBoundingClientRect().top;
+    renderStatus(); I.apply();
     if (initialAnchorPending) { initialAnchorPending = false; requestAnimationFrame(scrollToTopic); }
+    else if (preserveScroll) document.fonts.ready.then(() => requestAnimationFrame(() => {
+      if (sequence !== renderSequence) return;
+      measureHeader();
+      const replacement = visibleTopic && document.getElementById(visibleTopic.id);
+      const nextTop = document.querySelector('.nav').getBoundingClientRect().bottom + Math.max(20, previousTop - headerBottom);
+      if (replacement && previousTop < innerHeight) window.scrollBy(0, replacement.getBoundingClientRect().top - nextTop);
+      else window.scrollTo(0, scrollY);
+    }));
   }
   function scrollToTopic() {
     const id = window.location.hash.slice(1);
-    if (['launch','army','strongholds','commanders','sources'].includes(id)) document.getElementById(id)?.scrollIntoView();
+    if (!['game-status','launch','army','strongholds','commanders','sources'].includes(id)) return;
+    if (['army','strongholds','commanders','sources'].includes(id)) {
+      const details = document.getElementById('poe2-details');
+      if (details) { details.open = true; launchDetailsOpen = true; }
+    }
+    requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView());
   }
   function measureHeader() {
     const header = document.querySelector('.nav');
@@ -128,8 +149,15 @@
   function showLoading() {
     hosts.forEach(host => host.replaceChildren(el('p', copy('Loading game information…', 'Đang tải thông tin game…'))));
   }
-  window.addEventListener('mistdory:languagechange', () => { if (snapshot) render(); else if (loading) showLoading(); else load(); });
-  window.addEventListener('mistdory:realmchange', event => { selectedRealm = event.detail.game; if (snapshot) renderStatus(); });
+  window.addEventListener('mistdory:languagechange', () => { if (snapshot) render(true); else if (loading) showLoading(); else load(); });
+  window.addEventListener('mistdory:realmchange', event => {
+    const changed = selectedRealm !== event.detail.game;
+    selectedRealm = event.detail.game;
+    if (snapshot && changed) {
+      renderSequence++; renderStatus();
+      if (initialAnchorPending) { initialAnchorPending = false; scrollToTopic(); }
+    }
+  });
   document.addEventListener('visibilitychange', () => { if (!document.hidden) updateClocks(); });
   window.addEventListener('pageshow', updateClocks);
   window.addEventListener('hashchange', scrollToTopic);

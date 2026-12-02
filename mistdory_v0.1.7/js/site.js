@@ -16,9 +16,10 @@ const REALM_STORAGE_KEY = 'mistdory.realm';
 const VALID_REALMS = ['poe1', 'poe2'];
 
 function getPreferredRealm() {
-  if (document.body.dataset.page === 'poe2') return 'poe2';
+
   const fromUrl = new URL(window.location.href).searchParams.get('game');
   if (VALID_REALMS.includes(fromUrl)) return fromUrl;
+  if (['launch','army','strongholds','commanders','sources'].includes(window.location.hash.slice(1)) && /(?:\/|\/index\.html|\/videos\.html)$/.test(window.location.pathname)) return 'poe2';
   try {
     const saved = localStorage.getItem(REALM_STORAGE_KEY);
     if (VALID_REALMS.includes(saved)) return saved;
@@ -36,7 +37,7 @@ function siteUrl(path, values = {}) {
 }
 
 function syncRealmLinks(game) {
-  document.querySelectorAll('[data-poe2-hub-link]').forEach(link => { link.href = siteUrl('poe2.html', { game: 'poe2' }); });
+  document.querySelectorAll('[data-poe2-inline-link]').forEach(link => { link.href = siteUrl('index.html#launch', { game: 'poe2' }); });
   document.querySelectorAll('[data-crafting-link]').forEach(link=>{link.href=siteUrl('crafting.html',{game});});
   document.querySelectorAll('[data-guide-link]').forEach(link => {
     const hash = new URL(link.href).hash;

@@ -41,10 +41,21 @@ test('invalid precision, timezone, dates, provenance and unsafe sources fail clo
   value=copy(); value.sources.reveal.url='javascript:alert(1)'; assert.throws(()=>validateSnapshot(value));
   value=copy(); value.sources.reveal.url='https://user:password@example.com/'; assert.throws(()=>validateSnapshot(value));
 });
-test('launch hub is packaged and uses local scripts with production CSP', () => {
+test('compatibility route stays packaged while launch information belongs to selected-game content', () => {
   const root=path.join(__dirname,'..');
   for(const filename of ['scripts/prepare-pages.cjs','scripts/preview-live.cjs']) assert.match(fs.readFileSync(path.join(root,filename),'utf8'),/poe2\.html/);
   const html=fs.readFileSync(path.join(root,'poe2.html'),'utf8');
-  assert.match(html,/data-poe2-topics/); assert.match(html,/Content-Security-Policy/);
-  assert.match(html,/js\/game-info-utils\.js/); assert.match(html,/js\/game-info\.js/);
+  assert.match(html,/Content-Security-Policy/); assert.match(html,/js\/poe2-redirect\.js/);
+  assert.doesNotMatch(html,/data-poe2-topics|data-poe2-hub-link|view-counter\.js/);
+  const home=fs.readFileSync(path.join(root,'index.html'),'utf8');
+  assert.match(home,/id="game-status" data-game-status/);
+  assert.doesNotMatch(home,/data-poe2-hub-link|class="release-banner"/);
+});
+test('legacy hub redirect preserves allowed topic and language while fixing same-origin destination', () => {
+  const vm=require('node:vm');
+  const script=fs.readFileSync(path.join(__dirname,'../js/poe2-redirect.js'),'utf8');
+  function destination(input,lang){let redirected;const fallback={};vm.runInNewContext(script,{URL,window:{location:{href:input,replace:value=>{redirected=value;}},MistI18n:{getLanguage:()=>lang}},document:{getElementById:()=>fallback}});assert.equal(fallback.href,redirected);return new URL(redirected);}
+  let result=destination('https://example.com/site/poe2.html?game=poe1&next=https://evil.test/#commanders','vi');
+  assert.equal(result.href,'https://example.com/site/index.html?game=poe2&lang=vi#commanders');
+  result=destination('https://example.com/site/poe2.html#unknown','en');assert.equal(result.hash,'#launch');
 });

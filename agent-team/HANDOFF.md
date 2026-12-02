@@ -1,3 +1,10 @@
+# Current handoff - TEAM-010 / owner approved wrap / 2026-12-02
+
+Owner viewed the inline-game preview, approved it and explicitly invoked $wrap. Prior owner-review HOLD is satisfied; scoped commit/push and Pages verification are now authorized. Active v0.1.7 shows only selected-game status; PoE2 release/countdown/topics are inline within its card, without a separate topnav destination. Legacy hub URLs safely resolve to inline sections. No game/catalog/guide/clock/counter data changes.
+
+Independent review passed85/85 offline,90/90 Chrome,seven-page packaging and15/15 freeze hashes; no actionable findings. Preview8017 ownedlistenerPID46344 was retained for owner. Final delivery receipt is appended to TASKS TEAM-010; check actual Git/Pages state before claiming publication. Next owner: Coordinator completes wrap, then future /resume. Existing unrelated root/v0.1.5 work remains outside this task.
+
+Earlier release records below are historical.
 # Current handoff - TEAM-009 / v0.1.7 / 2026-12-01
 
 Active source is now mistdory_v0.1.7/. Reviewed release adds both-game status, source-backed PoE2 1.0 date/countdown and Army/Strongholds/Commanders hub. Current patch, expansion, concurrent league/event and upcoming release are separate. Sources: PoEDB/PoE2DB plus GGG originals; no official launch hour inferred. Date-only calendar countdown uses PST and expiry never asserts servers are live. Existing47/56 catalogs, PoE1 guide data and cumulative counter bytes retained.

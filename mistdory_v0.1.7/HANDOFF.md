@@ -1,3 +1,12 @@
+# TEAM-010 - approved inline game layout (2026-12-02)
+
+Owner reviewed the local preview, approved the result and invoked $wrap on 2026-12-02. The earlier preview HOLD is satisfied; this request authorizes scoped commit/push and actual Pages verification. Active version remains v0.1.7.
+
+Home and Videos now show only the selected game's status. Home places it after the hero; the PoE2 card contains release date/countdown and expandable Army/Strongholds/Commanders. The separate header hub item is removed. Existing poe2.html URLs safely redirect to Home inline sections, retaining supported language/topic links. Source game info, catalogs, Guides data, clock semantics and counter bytes remain unchanged.
+
+Independent review: no actionable findings; 85/85 offline, 90/90 Chrome, seven-page packaging and 15/15 frozen file hashes passed. Owner saw preview at http://127.0.0.1:8017/?game=poe2&lang=vi#game-status. Preview listener PID46344 was the owned server; verify identity/source before reuse. See agent-team/TASKS.md TEAM-010 for final commit/push/Pages receipt and temporary screenshots. No new source refresh, playback or production-browser audit is claimed.
+
+Next owner: Coordinator completes the authorized delivery, then future requested work resumes through /resume. Older TEAM-009 release details below are historical; TEAM-010 delivery is recorded separately.
 # MistDory v0.1.7 - resume pack
 
 Updated: 2026-12-01 (Asia/Saigon). Active source: `mistdory_v0.1.7/`.

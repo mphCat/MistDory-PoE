@@ -1,44 +1,37 @@
-/* Game snapshots and the launch hub, isolated from catalog/PoE 1 guide layout. */
-.game-section-title { font-size: 20px; margin: 0 0 14px; }
-.game-status { margin: 8px 0 32px; }
-.game-status-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
-.game-status-card { min-width: 0; padding: 18px 22px; border: 1px solid var(--border); border-radius: 10px; background: var(--bg-card); }
-.game-status-card.is-selected { border-color: var(--accent); }
-.game-status-card h3 { font-size: 18px; margin: 0 0 8px; }
-.game-patch { color: var(--accent); font-weight: 600; margin: 0 0 7px; }
+/* Selected-game status and inline PoE 2 launch details. */
+.game-status { margin: 12px 0 30px; scroll-margin-top: calc(var(--game-header-height,100px) + 20px); }
+.game-status-card { min-width: 0; padding: 24px 28px; border: 1px solid var(--border); border-top: 2px solid var(--accent); border-radius: 10px; background: var(--bg-card); }
+.game-status-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 20px; margin-bottom: 10px; }
+.game-status-heading h2 { font-size: 23px; margin: 0; }
+.game-patch { color: var(--accent-text); font-size: 14px; font-weight: 600; margin: 0; }
 .game-status-detail, .game-league-list { font-size: 14px; color: var(--text-muted); line-height: 1.7; }
-.game-league-list { margin: 8px 0 12px; padding-left: 18px; }
+.game-status-detail { margin: 0; }
+.game-league-list { margin: 7px 0 12px; padding-left: 18px; }
 .game-source-links { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; line-height: 1.7; }
 .game-source-links a { color: var(--accent-text); text-underline-offset: 3px; }
 .game-source-links a:hover { text-decoration: underline; }
-.game-inspected { color: var(--text-muted); font-size: 13px; margin: 10px 0 0; }
-.release-banner { margin: 28px 0 36px; padding: 26px 30px; border: 1px solid var(--accent); border-radius: 12px; background: linear-gradient(120deg,rgba(210,169,96,.07),transparent); }
-.release-banner h2 { font-size: clamp(22px,3vw,30px); margin: 6px 0 18px; line-height: 1.3; }
-.game-kicker { font-size: 12px; color: var(--accent); text-transform: uppercase; letter-spacing: 1.1px; margin: 0; }
-.release-details time { font-size: 17px; font-weight: 600; }
-.release-clock { font-size: clamp(21px,3vw,29px); color: var(--accent); margin: 12px 0 8px; font-variant-numeric: tabular-nums; }
-.release-precision { max-width: 78ch; font-size: 14px; color: var(--text-muted); line-height: 1.7; margin: 0 0 14px; }
-.game-hub-action { display: inline-block; margin-top: 20px; font-size: 15px; font-weight: 600; color: var(--accent-text); text-decoration: underline; text-underline-offset: 4px; }
-.game-info-retry { color: var(--accent); background: transparent; padding: 8px 16px; border: 1px solid var(--accent); border-radius: 5px; cursor: pointer; }
-.poe2-page { padding-top: 40px; }
-body[data-page="poe2"] { --accent: var(--purple); --accent-hover: var(--purple-hover); --accent-text: #c4b5fd; }
-.poe2-page > h1 { font-size: clamp(28px,4vw,42px); line-height: 1.25; margin: 12px 0; }
-.poe2-intro { max-width: 72ch; color: var(--text-muted); line-height: 1.8; margin-bottom: 22px; }
-.poe2-section-nav { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
-.poe2-section-nav a { display: inline-block; border: 1px solid var(--border); border-radius: 6px; padding: 9px 15px; color: var(--accent-text); font-size: 14px; }
-.poe2-section-nav a:hover { border-color: var(--accent); }
+.game-inspected { color: var(--text-muted); font-size: 13px; margin: 8px 0 0; }
+.release-banner { margin: 20px 0 0; padding: 20px 0 0; border-top: 1px solid var(--border); }
+.release-banner h3 { font-size: clamp(21px,2.6vw,27px); margin: 6px 0 14px; line-height: 1.3; }
+.game-kicker { font-size: 12px; color: var(--accent-text); text-transform: uppercase; letter-spacing: 1px; margin: 0; }
+.release-details time { font-size: 16px; font-weight: 600; }
+.release-clock { font-size: clamp(20px,2.6vw,25px); color: var(--accent-text); margin: 8px 0; font-variant-numeric: tabular-nums; }
+.release-precision { max-width: 85ch; font-size: 14px; color: var(--text-muted); line-height: 1.7; margin: 0 0 12px; }
+.game-info-retry { color: var(--accent-text); background: transparent; padding: 8px 16px; border: 1px solid var(--accent); border-radius: 5px; cursor: pointer; }
+.game-launch-details { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--border); }
+.game-launch-details > summary { cursor: pointer; color: var(--accent-text); font-size: 15px; font-weight: 600; line-height: 1.7; padding: 4px 0; }
+.game-launch-details > summary:focus-visible { outline: 2px solid var(--accent-text); outline-offset: 5px; border-radius: 2px; }
+.game-launch-details[open] > summary { margin-bottom: 14px; }
 .game-info-notice { color: var(--text-muted); font-size: 14px; line-height: 1.8; }
-.game-topic { padding: 26px 0; border-bottom: 1px solid var(--border); scroll-margin-top: calc(var(--game-header-height,100px) + 20px); }
+.game-topic { padding: 22px 0; border-bottom: 1px solid var(--border); scroll-margin-top: calc(var(--game-header-height,100px) + 20px); }
 #launch { scroll-margin-top: calc(var(--game-header-height,100px) + 20px); }
-.game-topic h2 { font-size: 27px; margin: 8px 0 14px; }
-.game-topic > p { max-width: 85ch; line-height: 1.85; }
-.game-topic-summary { font-size: 18px; }
-.game-topic .game-source-links { margin-top: 16px; }
-.game-source-notes { border-bottom: 0; }
+.game-topic h4 { font-size: 22px; margin: 8px 0 12px; }
+.game-topic > p { max-width: 85ch; line-height: 1.8; }
+.game-topic-summary { font-size: 17px; }
+.game-topic .game-source-links { margin-top: 12px; }
+.game-source-notes { border-bottom: 0; padding-bottom: 0; }
 .game-source-notes > p { color: var(--text-muted); font-size: 14px; }
 @media(max-width:700px) {
-  .game-status-grid { grid-template-columns: 1fr; }
-  .game-status-card { padding: 17px; }
-  .release-banner { padding: 22px 18px; }
-  .poe2-page { padding-top: 26px; }
+  .game-status-card { padding: 20px 18px; }
+  .game-status-heading { gap: 8px; }
 }

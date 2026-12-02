@@ -12,7 +12,7 @@ A personal Path of Exile content hub featuring builds, crafting guides, and feat
 
 ## Version 0.1.7
 
-Current patch, expansion and concurrent league/event status are stored in `data/game-info.json`, independently of the video catalogs. Home and Videos show both games; Home links the upcoming PoE 2 release banner to `poe2.html`, a sourced EN/VN Army/Strongholds/Commanders overview. The release currently has date-only precision (11 December 2026 PST); calendar-day counting does not assert a server-open hour. Maintain this feature through [UPDATE_GAME_INFO.md](tasks/UPDATE_GAME_INFO.md).
+Current patch, expansion and concurrent league/event status are stored in `data/game-info.json`, independently of the video catalogs. Home and Videos show only the selected game's card. On Home it follows the hero, before the personal roadmap. The PoE2 card contains its upcoming release/countdown and an expandable sourced EN/VN Army/Strongholds/Commanders overview; PoE1 has no PoE2 launch content. Old `poe2.html` links redirect to the inline Home content, preserving language and known topic anchors. The release currently has date-only precision (11 December 2026 PST); calendar-day counting does not assert a server-open hour. Maintain this feature through [UPDATE_GAME_INFO.md](tasks/UPDATE_GAME_INFO.md).
 
 This version lives in its own `mistdory_v0.1.7` directory. Run preview, content refresh and release commands from this directory to keep its files separate from earlier versions.
 
