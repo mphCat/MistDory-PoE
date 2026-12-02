@@ -2,7 +2,9 @@
 
 Owner approved final TEAM-011/012/013 preview and invoked $wrap: previous local-only HOLD satisfied for session-scoped delivery. Coordinator freshly verified15/15 combined reviewed product hashes unchanged. Source refresh, per-game Guides/Crafting, persistent realm rail and separate two-chevron top control are ready for scoped commit/push/Pages verification. Independent86/86 offline,108/108 game-info Chrome,239/239 final shared-controls Chrome and seven-page package remain applicable. Actual delivery receipt follows in TASKS.md.
 
-Owner preference persisted in root AGENTS.md and .agents/skills/resume/SKILL.md: every resume asks whether to create a new version before product edits unless the invocation already decides. Active source remains v0.1.7; this wrap creates no version. Preserve unrelated dirty historical work. Next owner Coordinator delivers authorized session and records actual status.
+Delivery complete: application083f3b362a6c7fcf04caa8d58ef5a56bf980f921 committed/pushed, fresh origin/main matched. Pages run46850176555 verify-and-package and deploy jobs completed success for that application SHA. Public https://mphcat.github.io/MistDory-PoE/ returned v0.1.7; public site.js/style.css/guides.js/game-info.json match reviewed local bytes exactly. This verifies publication, not new production-browser/playback/gameplay execution. Documentation-only receipt follows; it does not match Pages path filters.
+
+Owner preference persisted in root AGENTS.md and .agents/skills/resume/SKILL.md: every resume asks whether to create a new version before product edits unless the invocation already decides. Active source remains v0.1.7; this wrap creates no version. Preserve unrelated dirty historical work. Status done. Next owner Coordinator on future resume; ask owner about a new version before future product changes.
 
 # Current handoff - TEAM-013 / separated controls reviewed locally / 2026-12-02
 
