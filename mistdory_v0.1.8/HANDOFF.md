@@ -1,3 +1,10 @@
+# Delivery complete - v0.1.8 (2026-12-03)
+
+Application commit ad21e7844d645245c7e327689c6ce19640c9f253 was pushed to origin/main; fresh ls-remote matched. GitHub Pages https://github.com/mphCat/MistDory-PoE/actions/runs/47070534510 completed success for this exact SHA, including verify-and-package and deploy jobs. Public https://mphcat.github.io/MistDory-PoE/ returned HTTP200 and v0.1.8. Seven public assets (both catalogs, game/guide snapshots, guide JS/CSS and original Ultimatum image) match exact committed Git bytes. Public counts48/56 and new video rGFyA5b2tbw confirmed. This is HTTP/source publication verification, not a new production-browser/gameplay/playback audit.
+
+TEAM-014/016 implementation, independent review, owner approval and requested delivery complete. Day refresh remains bounded/non-exhaustive; a full-list audit is only on explicit request. Future owner content and unrelated historical dirty work remain as recorded below. Next owner Coordinator for future requested work through resume; ask about a new version unless the request already decides. A documentation-only receipt commit follows with identical runtime. Final live evidence %TEMP%/mist018-live-803bb1ffd2df450482621164152fab03; final wrap package/tests %TEMP%/mist018-wrap-50d2faf5cd204aae83e0625e23d37585. Temporary evidence may expire.
+
+Earlier delivery authorization below is historical.
 # MistDory v0.1.8 - owner-approved session wrap
 
 Updated: 2026-12-03 (Asia/Saigon). Active source: `mistdory_v0.1.8/`. Owner approved the local preview and invoked $wrap, authorizing scoped commit/push and actual Pages verification. Baseline main7ee58a3 matched fresh origin/main before delivery. Actual delivery receipt follows in TEAM-016 and the current team handoff; do not infer deployment from this authorization.
