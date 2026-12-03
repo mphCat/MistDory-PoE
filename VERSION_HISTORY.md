@@ -1,6 +1,6 @@
 # Version naming history
 
-Normalized on **2026-11-11**. The active source is **v0.1.7** in `mistdory_v0.1.7/` (2026-12-01).
+Normalized on **2026-11-11**. The active source is **v0.1.8** in `mistdory_v0.1.8/` (2026-12-03).
 
 | Original directory | Unified directory/version |
 | --- | --- |
@@ -11,7 +11,7 @@ Normalized on **2026-11-11**. The active source is **v0.1.7** in `mistdory_v0.1.
 | `mistdory_public_v0.0.1/` (internal v5.5) | `mistdory_v0.1.5/` — v0.1.5 |
 
 - Existing local v5.2/v5.3 changes were committed separately before the directory migration.
-- v0.1.1–v0.1.4 are historical snapshots; future website work starts in v0.1.7.
+- v0.1.1–v0.1.4 are historical snapshots; future website work starts in v0.1.8.
 - Earlier legacy folders and unrelated root working-tree changes are outside this migration.
 - Documentation uses the unified names for navigation. Earlier Git commits and their messages still use the original names and paths; history was not rewritten. No tags or GitHub Releases were renamed or created.
 - GitHub shows the new directory structure after this migration is pushed. Public hosting is a separate step; the rename does not deploy GitHub Pages.
@@ -23,3 +23,6 @@ Copied the recovered v0.1.5 working source into a new active folder, preserving 
 ## v0.1.7 - 2026-12-01
 
 Copied v0.1.6 into a new active folder, preserving the prior version and unrelated local work. Adds separate source-backed game/league status, a PoE 2 1.0 release banner with date-only versus exact-time countdown support, and a sourced Army/Strongholds/Commanders hub. Catalogs and PoE 1 guide/counter data are retained. Seven-page runtime packaging and GitHub Pages target v0.1.7. Review and actual deployment evidence are recorded in mistdory_v0.1.7/HANDOFF.md and agent-team/TASKS.md TEAM-009; folder creation alone is not delivery proof.
+## v0.1.8 - 2026-12-03
+
+Copied reviewed v0.1.7 into a new active folder. Adds the owner-supplied Ultimatum modifier image with EN/VI guidance and full-size access, current official maintenance patches and repaired Sheet source anchors. Adds a bounded Vietnam-calendar-day video refresh by default and explicit full audit option, retaining precise partial versus full provenance. Catalogs now contain 48/56 videos. Pages workflow targets v0.1.8. Owner approved local preview and requested wrap; actual delivery evidence is recorded separately in the active HANDOFF and TEAM-016.

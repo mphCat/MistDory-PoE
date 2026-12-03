@@ -1,3 +1,30 @@
+
+# Current handoff - v0.1.8 owner-approved wrap (2026-12-03)
+
+Owner approved preview and invoked $wrap. TEAM-014/016 local review is satisfied. Coordinator verified30combined product hashes and source snapshot; final95/95offline, day validation48/56 and fresh seven-page package passed. Delivery authorized for v0.1.8, root active/version pointers, Pages workflow and session records only. No full YouTube rescan: day default/explicit full preference remains. Actual commit/push/Pages receipt follows. Preserve unrelated historical work. Active quick resume pack: mistdory_v0.1.8/HANDOFF.md.
+
+Earlier sections below are historical.
+
+# TEAM-016 - successful daily video update (2026-12-03)
+
+Owner chose the existing signed-out YouTube method with daily scope00:00Asia/Ho_Chi_Minh through the request cutoff, reserving full-list scans for explicit requests. Default launcher/CLI now follows this rule; explicit -Full/--full retains strict full audit. No API credentials, proxy changes or checkpoint bypass.
+
+Window2026-12-02T17:00:00Z through2026-12-03T08:09:00Z (00:00-15:09Vietnam). Added public PoE1rGFyA5b2tbw, original title "PoE - 3.30 | CWS Fire Gladiator 99% Block and Ultimatum Explaination", published10:00:25Vietnam,128observed views. Count48/56, no removals. Exactly1watch page verified at08:13:12.478Z. Bounded RSS15entries back toNov22; discovery is explicitly non-exhaustive. All103oldcards,guideRows and prior full audit timestamps preserved. Four legacy crafting verifiedAt fields now point to their matched original individual watch-proof timestamps; all other Guides values are unchanged. Partial metadata is separate and does not satisfy a full audit. Earlier full-scan anti-bot blocker remains historical; this daily attempt succeeded.
+
+Builder94/94offline and importer self-test/day validation passed. Independent review complete with no open findings:94/94offline,34/34Home/VideosChrome,11preservation/failure checks and final12/12focused guides/day after fixes;13/13frozen hashes matched. Four legacy crafting timestamps reuse original individual watch-proof dates. Exact receipt and package timing limits in TEAM-016. Freeze13paths %TEMP%/mist018-day-freeze.json; baseline %TEMP%/mist018-day-before-1bab926208ee4eddb61fa939afcb37c7. Local preview remains http://127.0.0.1:8018/ and videos.html?game=poe1&lang=vi, owned helperPID33148; verify identity/source before reuse. Existing TEAM-014 image/game/Sheet work retained. No commit/push/deploy requested/performed. Next owner Coordinator for final reviewed local handoff and requested feedback; full scan only on explicit request.
+
+Earlier sections below are historical.
+# Current handoff - TEAM-014 / v0.1.8 reviewed local update (2026-12-03)
+
+Owner explicitly chose a new version and requested comprehensive existing-information refresh and moving the supplied Ultimatum image into a beginner-friendly guide. Active source is mistdory_v0.1.8/. Product and reachable source scope implemented and independently reviewed with no actionable findings; fresh YouTube audit remains externally blocked by a Google anti-bot checkpoint. Do not report the entire refresh as complete. Catalog47/56 and old public-proof/crafting timestamps retained byte-for-byte. No commit/push/deploy requested/performed; last published version remains v0.1.7.
+
+New version contains responsive original Ultimatum image + EN/VI reading summary/full-size zoom link, maintenance patches3.30.0e/0.5.5h with official/database discrepancy provenance, Dec3 game/source inspection and five repaired Sheet row anchors. Separate leagues/events, date-only Dec11 PST release and existing source content preserved. Root active/map/handoff pointers and future Pages workflow target v0.1.8. Unrelated dirty historical work preserved.
+
+Builder87/87offline +269/269GuidesChrome; independent Reviewer87/87offline,108/108gameChrome,29/29imageChrome,seven-page package,20/20frozen hashes and data/image/counter preservation passed. Source claims independently corroborated. Exact evidence/limitations in TASKS.md TEAM-014 and active HANDOFF.md.
+
+Preview http://127.0.0.1:8018/guides.html?game=poe1&lang=vi#ultimatum, retained owned helperPID33148. Verify source/process before reuse. Next owner Coordinator handles requested owner feedback; retry fresh video verification when source access permits. No approval needed for completed local work; delivery remains separately requested /wrap. Every resume asks about a new version unless request already decides.
+
+Earlier sections below describe historical work.
 # Current handoff - owner-approved session wrap / 2026-12-02
 
 Owner approved final TEAM-011/012/013 preview and invoked $wrap: previous local-only HOLD satisfied for session-scoped delivery. Coordinator freshly verified15/15 combined reviewed product hashes unchanged. Source refresh, per-game Guides/Crafting, persistent realm rail and separate two-chevron top control are ready for scoped commit/push/Pages verification. Independent86/86 offline,108/108 game-info Chrome,239/239 final shared-controls Chrome and seven-page package remain applicable. Actual delivery receipt follows in TASKS.md.
