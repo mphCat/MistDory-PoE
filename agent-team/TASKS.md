@@ -335,3 +335,7 @@ Status: done locally. Owner requested videos skill for PoE2; shared importer tra
 ### TEAM-017/018 owner-approved wrap - 2026-12-08
 
 Owner accepted roadmap preview and invoked wrap. Scoped commit/push and resulting Pages verification authorized. Fresh origin/main equals baseline b952658835bb21db1a4732a372cba172f7746b66. Final95/95offline, day validation48/57 and eight-page package passed. Prior roadmap61Chrome/video33Chrome checks retained. Runtime frozen; wrap only updates stale documentation/delivery records. Intended stage: new v0.1.9, root AGENTS.md/VERSION_HISTORY.md, .github/workflows/pages.yml and team HANDOFF/TASKS. Exclude all unrelated dirty work. Actual delivery receipt follows.
+
+### TEAM-017/018 final delivery receipt - 2026-12-08
+
+Done: application52aca124fb9208f6c4cfc3e8fa368442d7872d62 committed/pushed, fresh origin/main matched. Pages run47985854350 verify-and-package/deploy completed success. Public Homev0.1.9 and eight exact Git-blob matches passed for Home/roadmap/roadmapJS-CSS/site/i18n/bothcatalogs. Counts48/57/newPoE2video confirmed. Live evidence %TEMP%/mist019-live-8b8c6f1244df4760bdc7724bcc25193b; final package %TEMP%/mist019-wrap-package-20261208. No production-browser/audio/gameplay/playback claim. Day discovery non-exhaustive. Runtime remains owner-approved; documentation receipt follows with identical runtime. Next owner Coordinator for future work; all unrelated historical dirty work excluded.

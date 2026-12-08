@@ -1,3 +1,8 @@
+# Delivery complete - v0.1.9 (2026-12-08)
+
+Owner-approved application commit52aca124fb9208f6c4cfc3e8fa368442d7872d62 was pushed to origin/main; fresh ls-remote matched. GitHub Pages https://github.com/mphCat/MistDory-PoE/actions/runs/47985854350 completed success for that exact SHA, including verify-and-package and deploy jobs. Public Home returned v0.1.9; eight downloaded public files match exact committed Git blobs: index.html, league-start-poe2.html, js/league-start.js, css/league-start.css, js/site.js, js/i18n.js and both catalogs. Public PoE2 count57 and newvideo DNyUfbd2R0o confirmed. Counts48/57; daily discovery remains bounded/non-exhaustive. This is HTTP/source publication verification, not production-browser/audio/gameplay/playback certification.
+
+TEAM-017/018 requested implementation, owner preview and delivery complete. Proposed build mechanics/garbled skill identities still await later confirmation as explicitly disclosed in the roadmap. Final live evidence: %TEMP%/mist019-live-8b8c6f1244df4760bdc7724bcc25193b. Final wrap package: %TEMP%/mist019-wrap-package-20261208. Documentation-only receipt commit follows with identical runtime. Next owner Coordinator for future requested work via resume. Preserve unrelated dirty work. Earlier authorization/local-only statements below are historical.
 # MistDory v0.1.9 - owner-approved session wrap
 
 Updated: 2026-12-08 (Asia/Saigon). Owner accepted the roadmap preview and invoked wrap, authorizing scoped commit/push and verification of the resulting Pages deployment. Baseline main b952658835bb21db1a4732a372cba172f7746b66 matched fresh origin/main before delivery. Delivery receipt will be recorded after actual results; authorization is not proof of publication.
