@@ -1,3 +1,18 @@
+# Current handoff - owner-approved v0.1.9 wrap (2026-12-08)
+
+Owner accepted the roadmap and invoked wrap. Scoped commit/push/Pages verification authorized. Final95/95offline, --require-day-refresh48/57 and eight-page package passed; roadmap61Chrome/video33Chrome evidence retained. Baseline b952658 matches fresh origin/main. Preserve unrelated historical work. Active HANDOFF.md records current scope, limits and next work; delivery receipt follows actual results. Earlier local-only authorization below is historical.
+
+# Latest update - TEAM-018 / PoE2 videos (2026-12-08)
+
+Default Vietnam-day update added DNyUfbd2R0o to active v0.1.9. Counts48/57, no removals, old proofs/curation retained. One watch checked;15-entryRSS non-exhaustive. Day validation,5/5Guides and33Chrome checks passed. Roadmap unchanged; local only, no commit/push/deploy. Exact window/source proof and evidence in active HANDOFF latest receipt. Preview8019/PID39784 verified. Next owner Coordinator for feedback or separately authorized wrap.
+
+# Current handoff - TEAM-017 / transcript-backed roadmap (2026-12-08)
+
+Owner supplied Vietnamese captions and requested a PoE1-style roadmap. Initial research blocker resolved. Active v0.1.9 Home card opens a separate bilingual roadmap with four stages, alternative class branch and untested combo. 95/95 offline, 61 Chrome assertions and eight-page package passed. Local only; preview8019/PID39784 retained. Source transcript/provenance and current artifact paths in active HANDOFF.md. Next owner Coordinator for owner preview; no independent/audio/gameplay certification claimed. Earlier chapter-only notes below are superseded.
+
+# Current handoff - TEAM-017 / local v0.1.9 (2026-12-08)
+
+Owner explicitly chose a new version and requested new-video League Start Plan research. Active source is mistdory_v0.1.9; see its HANDOFF.md and tasks/POE2_LEAGUE_START_SOURCE.md. Initial bilingual conditional Trap/Sekhema chapter summary replaces Soon, with exact source links. Detailed spoken-video research remains blocked: public caption responses were empty. 95/95 offline, stored catalogs, 61 focused Chrome assertions and seven-page package passed; no independent/audio/playback review claimed. Preview8019/PID39784 retained, verify identity before reuse. Historical v0.1.8 and four data snapshots preserved. Local only; no commit/push/deploy. Next owner Coordinator for owner preview and detailed evidence when available. Prior delivery receipts below describe historical v0.1.8.
 # Delivery complete - v0.1.8 (2026-12-03)
 
 Application commit ad21e7844d645245c7e327689c6ce19640c9f253 was pushed to origin/main; fresh ls-remote matched. GitHub Pages https://github.com/mphCat/MistDory-PoE/actions/runs/47070534510 completed success for this exact SHA, including verify-and-package and deploy jobs. Public https://mphcat.github.io/MistDory-PoE/ returned HTTP200 and v0.1.8. Seven public assets (both catalogs, game/guide snapshots, guide JS/CSS and original Ultimatum image) match exact committed Git bytes. Public counts48/56 and new video rGFyA5b2tbw confirmed. This is HTTP/source publication verification, not a new production-browser/gameplay/playback audit.

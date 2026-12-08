@@ -312,3 +312,26 @@ Owner approved current preview and invoked $wrap, authorizing scoped commit/push
 ### TEAM-014/016 final delivery receipt - 2026-12-03
 
 Done: owner-approved v0.1.8 application ad21e7844d645245c7e327689c6ce19640c9f253 committed/pushed; fresh origin/main matched. Pages https://github.com/mphCat/MistDory-PoE/actions/runs/47070534510 verify-and-package + deploy completed success for exactSHA. Public Home HTTP200/v0.1.8;48/56counts and newvideo confirmed. Both catalogs,game-info.json,guides-poe1.json,guides.js,guides.css and original Ultimatum image match exact committed Git bytes (git blob comparison, not ambiguous local line endings). Live evidence %TEMP%/mist018-live-803bb1ffd2df450482621164152fab03. No production-browser/gameplay/playback audit claimed. Full-scan freshness not claimed; daydefault/explicitfull contract preserved. All unrelated historical dirty work excluded. Documentation-only receipt commit follows with identical runtime; active handoff/status refreshed. Next owner Coordinator for future requested work via resume.
+
+## TEAM-017 - v0.1.9 PoE 2 league-start research and summary (2026-12-08)
+
+- Status: in_progress for detailed research; initial local chapter-based summary implemented and checked.
+- Authorization: owner chose a new version and requested research of their new video for PoE 2 League Start Plan. No commit, push or deployment requested.
+- Baseline: main b952658835bb21db1a4732a372cba172f7746b66. v0.1.8 clean; unrelated root deletions, historical v0.1.5 edits and archives preserved.
+- Ownership: current Coordinator performs scoped implementation and checks. No sub-agents started.
+- Paths: new mistdory_v0.1.9, root AGENTS.md/VERSION_HISTORY.md, future .github/workflows/pages.yml active pointer and team records. Historical v0.1.8 unchanged.
+- Source: Mist DNyUfbd2R0o, published 2026-12-08T02:08:34+07:00. RSS and public watch metadata verified; title and chapters support conditional Trap/Sekhema plan. EN/VI captions returned empty. Source provenance and unsupported details recorded in active tasks/POE2_LEAGUE_START_SOURCE.md.
+- Implementation: replace Home PoE2 Soon with bilingual conditional summary and five timestamped chapter links. Keep catalog/game/guide snapshots byte-identical; preserve PoE1 roadmap.
+- Verification: 95/95 offline, stored catalog verification, 61 focused Chrome assertions (EN/VI, both games, 1440/390/320), visually inspected mobile VI and seven-page package passed. No independent review or audio/playback verification claimed.
+- Local preview PID39784 at http://127.0.0.1:8019/index.html?game=poe2&lang=vi . Exact artifacts and test limitations in active HANDOFF.md. Local only.
+- Next owner: Coordinator. Detailed research blocked on accessible spoken-video evidence/transcript; do not infer final gems/items/Ascendancy/profit from chapter headings. Existing limited summary is usable for owner preview.
+### TEAM-017 - owner transcript and roadmap refinement (2026-12-08)
+
+Owner supplied Vietnamese captions.sbv and asked for a PoE1-style plan. Status ready_for_review by owner; earlier missing-speech blocker resolved. Single current agent implemented/checked; no independent review claimed. Home now opens league-start-poe2.html through a compact new-tab card. Four-stage bilingual roadmap, balance/class branch and explicitly untested boss combo use the transcript; uncertain skill names stay descriptive. Original captions/hash and source mapping saved under active tasks/ (excluded from runtime). New JS/CSS, site.js link sync, packager/live-preview eighth-page allowlists and preview fixtures updated. No catalog refresh/game-data change. 95/95 offline and 61 focused Chrome checks passed; desktop VI screenshot inspected; eight-page package passed. Preview8019/PID39784 retained. See active HANDOFF for artifacts/limits. Local only, no commit/push/deploy. Next owner Coordinator for owner preview/refinement.
+## TEAM-018 - PoE2 Vietnam-day video update (2026-12-08)
+
+Status: done locally. Owner requested videos skill for PoE2; shared importer transaction preserved. Added DNyUfbd2R0o, counts48/57, no removals; all old cards/featured/guideRows/full-audit times retained. One watch checked from bounded15-entry RSS; not exhaustive. Four crafting references reconciled without file edits. Day validation,5/5Guides and33ChromeHome/VideosENVI checks passed. Exact window/proof/baseline/evidence in active HANDOFF latest receipt. No commit/push/deploy, no runtime code edits. Next owner Coordinator for feedback or authorized wrap.
+
+### TEAM-017/018 owner-approved wrap - 2026-12-08
+
+Owner accepted roadmap preview and invoked wrap. Scoped commit/push and resulting Pages verification authorized. Fresh origin/main equals baseline b952658835bb21db1a4732a372cba172f7746b66. Final95/95offline, day validation48/57 and eight-page package passed. Prior roadmap61Chrome/video33Chrome checks retained. Runtime frozen; wrap only updates stale documentation/delivery records. Intended stage: new v0.1.9, root AGENTS.md/VERSION_HISTORY.md, .github/workflows/pages.yml and team HANDOFF/TASKS. Exclude all unrelated dirty work. Actual delivery receipt follows.
