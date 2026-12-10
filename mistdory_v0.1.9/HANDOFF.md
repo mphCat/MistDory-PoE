@@ -1,3 +1,13 @@
+# Current session - v0.1.9 daily videos and wrap (2026-12-11)
+
+Owner chose to continue v0.1.9 and invoked videos followed by wrap. Baseline main 2053415dd424372e8749913498538f0be5f817ab matched fresh origin/main at resume. Resume now explicitly cross-checks VERSION_HISTORY.md, version directories and the active pointer, accounting for legacy naming.
+
+Day window: 2026-12-11 00:00-06:31:40 Asia/Ho_Chi_Minh (2026-12-10T17:00:00Z through 2026-12-10T23:31:40Z). Inspection 23:31:56.886Z-23:31:57.935Z. Bounded official RSS returned 15 entries, earliest 2026-11-28T03:00:17Z, covering day start; discovery is non-exhaustive. Zero candidates and zero watch pages checked. No added/removed videos; counts remain 48/57. Only lastPartialRefresh provenance changed. All cards, meta and guideRows compare equal to the byte-backup baseline; old full-audit times retained. Four existing Crafting references match retained individual public proofs; guides JSON unchanged. No new Sheets/game-status inspection.
+
+Verification: 95/95 offline tests (including Crafting proof/title/URL checks), --require-day-refresh and eight-page package passed. Initial sandbox test spawn EPERM resolved by running the same tests with authorized process access. No browser rerun required for provenance-only changes; no new playback/gameplay certification. Baseline: %TEMP%/mist019-videos-before-d405309efcd8448db669d2714b8637f4. Package: %TEMP%/mist019-wrap-package-cd82d355df8f4217903af6d0c6b54b1e. Test log: %TEMP%/mist019-wrap-tests-20261211.out.
+
+Delivery pending actual commit/push/Pages results. Preserve unrelated root deletions, historical v0.1.5 edits and archives. Next owner Coordinator for delivery verification, then future requested maintenance. Earlier roadmap skill/mechanic uncertainties remain open.
+
 # Delivery complete - v0.1.9 (2026-12-08)
 
 Owner-approved application commit52aca124fb9208f6c4cfc3e8fa368442d7872d62 was pushed to origin/main; fresh ls-remote matched. GitHub Pages https://github.com/mphCat/MistDory-PoE/actions/runs/47985854350 completed success for that exact SHA, including verify-and-package and deploy jobs. Public Home returned v0.1.9; eight downloaded public files match exact committed Git blobs: index.html, league-start-poe2.html, js/league-start.js, css/league-start.css, js/site.js, js/i18n.js and both catalogs. Public PoE2 count57 and newvideo DNyUfbd2R0o confirmed. Counts48/57; daily discovery remains bounded/non-exhaustive. This is HTTP/source publication verification, not production-browser/audio/gameplay/playback certification.

@@ -1616,17 +1616,17 @@
       "complete": false,
       "window": {
         "timeZone": "Asia/Ho_Chi_Minh",
-        "date": "2026-12-08",
-        "start": "2026-12-07T17:00:00.000Z",
-        "until": "2026-12-08T04:00:14.000Z"
+        "date": "2026-12-11",
+        "start": "2026-12-10T17:00:00.000Z",
+        "until": "2026-12-10T23:31:40.000Z"
       },
-      "startedAt": "2026-12-08T04:00:35.736Z",
-      "completedAt": "2026-12-08T04:00:38.096Z",
+      "startedAt": "2026-12-10T23:31:56.886Z",
+      "completedAt": "2026-12-10T23:31:57.935Z",
       "discovery": {
         "method": "Official channel RSS, bounded recent entries; registered playlist membership",
         "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGoxZMQWwjm3a77wH3nz3PA",
         "entryCount": 15,
-        "earliestPublishedAt": "2026-11-26T06:50:59+00:00",
+        "earliestPublishedAt": "2026-11-28T03:00:17+00:00",
         "coversDayStart": true,
         "exhaustive": false
       },

@@ -7,6 +7,7 @@
 
 ## Active website
 
+- On every resume, verify the latest project version against `VERSION_HISTORY.md`, current version directories and the active pointer below. Distinguish legacy folder names from the unified version series; report any mismatch before product edits.
 - The active website is `mistdory_v0.1.9/`. Start implementation searches there unless the user names another version or requests a comparison.
 - Earlier version folders, archives and legacy root website files are historical references. Do not scan them for routine changes to the active website.
 - Preserve existing work outside the requested scope. When a commit is requested, stage the intended paths explicitly.
