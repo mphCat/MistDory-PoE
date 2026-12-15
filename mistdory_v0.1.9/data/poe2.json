@@ -6,7 +6,7 @@
     "stats": [
       null,
       null,
-      "57"
+      "59"
     ],
     "ytId": "moYuQWWPIXI",
     "ytHint": "Featured video — PoE 2 - 0.5.5 | Semi Temporalis Infernalist Comet Tanker Variant -  Sekhema Rush",
@@ -170,6 +170,34 @@
       "isShort": false
     },
     {
+      "type": "VIDEO",
+      "ver": "",
+      "desc": "",
+      "tags": [
+        "PoE 2"
+      ],
+      "image": "",
+      "id": "4zIhy2J-nFA",
+      "playlistPosition": 1,
+      "title": "PoE 2 - 1.0 | Shield Wall Infiltrator Sekhema Trial Carry",
+      "url": "https://www.youtube.com/watch?v=4zIhy2J-nFA",
+      "duration": "11:30",
+      "viewCount": 158,
+      "viewCountText": "158",
+      "publishedAt": "2026-12-14T19:24:27+00:00",
+      "privacyStatus": "public",
+      "privacyVerifiedAt": "2026-12-15T03:00:27.436Z",
+      "metricsCheckedAt": "2026-12-15T03:00:27.436Z",
+      "publicVerification": {
+        "isUnlisted": false,
+        "isPrivate": false,
+        "playabilityStatus": "OK",
+        "channelId": "UCGoxZMQWwjm3a77wH3nz3PA",
+        "videoId": "4zIhy2J-nFA"
+      },
+      "isShort": false
+    },
+    {
       "id": "OWJe1zBDv9A",
       "playlistPosition": 2,
       "title": "PoE 2 - 0.5.5 | Semi Temporalis Gemling Comet Sekhema Rush",
@@ -195,6 +223,34 @@
         "playabilityStatus": "OK",
         "channelId": "UCGoxZMQWwjm3a77wH3nz3PA",
         "videoId": "OWJe1zBDv9A"
+      },
+      "isShort": false
+    },
+    {
+      "type": "VIDEO",
+      "ver": "",
+      "desc": "",
+      "tags": [
+        "PoE 2"
+      ],
+      "image": "",
+      "id": "97sClVuQqs8",
+      "playlistPosition": 2,
+      "title": "PoE 2 - 1.0 | Trap Sekhema Trial Carry Early Review",
+      "url": "https://www.youtube.com/watch?v=97sClVuQqs8",
+      "duration": "12:07",
+      "viewCount": 324,
+      "viewCountText": "324",
+      "publishedAt": "2026-12-13T19:55:04+00:00",
+      "privacyStatus": "public",
+      "privacyVerifiedAt": "2026-12-15T03:00:23.113Z",
+      "metricsCheckedAt": "2026-12-15T03:00:23.113Z",
+      "publicVerification": {
+        "isUnlisted": false,
+        "isPrivate": false,
+        "playabilityStatus": "OK",
+        "channelId": "UCGoxZMQWwjm3a77wH3nz3PA",
+        "videoId": "97sClVuQqs8"
       },
       "isShort": false
     },
@@ -1740,7 +1796,7 @@
     "playlistTitle": "PoE2",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLlj4MOKpBOsZ38hhrZ1vGERMbzF3TaZYx",
     "importedAt": "2026-10-26T04:47:53.163Z",
-    "publicVideoCount": 57,
+    "publicVideoCount": 59,
     "unavailableVideoCount": 2,
     "unavailableNotices": [
       "2 unavailable videos are hidden"
@@ -1780,22 +1836,26 @@
       "complete": false,
       "window": {
         "timeZone": "Asia/Ho_Chi_Minh",
-        "date": "2026-12-11",
-        "start": "2026-12-10T17:00:00.000Z",
-        "until": "2026-12-10T23:31:40.000Z"
+        "date": "2026-12-15",
+        "start": "2026-12-14T17:00:00.000Z",
+        "until": "2026-12-15T03:00:14.536Z"
       },
-      "startedAt": "2026-12-10T23:31:56.886Z",
-      "completedAt": "2026-12-10T23:31:57.935Z",
+      "startedAt": "2026-12-15T03:00:25.586Z",
+      "completedAt": "2026-12-15T03:00:27.436Z",
       "discovery": {
         "method": "Official channel RSS, bounded recent entries; registered playlist membership",
         "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGoxZMQWwjm3a77wH3nz3PA",
         "entryCount": 15,
-        "earliestPublishedAt": "2026-11-28T03:00:17+00:00",
+        "earliestPublishedAt": "2026-11-30T03:00:15+00:00",
         "coversDayStart": true,
         "exhaustive": false
       },
-      "candidateIds": [],
-      "updatedIds": [],
+      "candidateIds": [
+        "4zIhy2J-nFA"
+      ],
+      "updatedIds": [
+        "4zIhy2J-nFA"
+      ],
       "excludedIds": []
     }
   }

@@ -13,8 +13,8 @@ const CHROME = process.env.MISTDORY_QA_CHROME || 'C:\\Program Files\\Google\\Chr
 const TEMP_ROOT = fs.realpathSync(process.env.MISTDORY_QA_TEMP || 'C:\\Users\\minh.pham\\AppData\\Local\\Temp');
 const RUN_PREFIX = 'mistdory-v54-qc-review-';
 const BUILD_SHEETS = {
-  poe1: 'https://docs.google.com/spreadsheets/d/1nMhuegfqKisuEikG2I4FI14MhHIpsAQUVjU3y09OTCQ/edit?gid=2005846808#gid=2005846808',
-  poe2: 'https://docs.google.com/spreadsheets/d/1aGhWarz7gICqplYfhh7JxqnGgUu7kUDhYwDtnMv2AGk/edit?gid=1478233064#gid=1478233064'
+  poe1: 'https://docs.google.com/spreadsheets/d/1nMhuegfqKisuEikG2I4FI14MhHIpsAQUVjU3y09OTCQ/edit?gid=17157168#gid=17157168',
+  poe2: 'https://docs.google.com/spreadsheets/d/1aGhWarz7gICqplYfhh7JxqnGgUu7kUDhYwDtnMv2AGk/edit?gid=680160728#gid=680160728'
 };
 const PLAYER_BLOCKS = ['*://www.youtube.com/embed/*', '*://www.youtube-nocookie.com/embed/*'];
 const results = [];
