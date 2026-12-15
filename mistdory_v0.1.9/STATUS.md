@@ -1,3 +1,6 @@
+# Delivery complete - TEAM-020 (2026-12-15)
+
+Application commit 826f764358afc8a75574251b899dc6f90e20714d pushed to origin/main; fresh ls-remote matched. Pages https://github.com/mphCat/MistDory-PoE/actions/runs/49474995836 completed success for this exact SHA. Both public catalogs match local JSON semantically and public js/site.js matches local source. Counts 48/59, both new public PoE2 videos and Builds tab1.0 are published. Evidence: %TEMP%/mist019-delivery-status.out. No playback or full-catalog audit claimed. 95/95 offline and 25/25 focused Chrome passed; broader language-runner failures remain disclosed below. Next owner Coordinator for future maintenance and separate language/state investigation. A documentation-only receipt commit follows with identical runtime. Earlier pending-delivery wording below is superseded.
 # Current session - v0.1.9 multi-day videos and Builds links (2026-12-15)
 
 Owner retained v0.1.9, requested more than one day of video updates, then updated Builds destinations and authorized wrap. Baseline main 38c15f6f4cda2a2f3cd2ca329adec8c6abd7a408 matched fresh origin/main. Coordinator owns this task; no sub-agents.
