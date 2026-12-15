@@ -7,6 +7,7 @@ Entry: `/videos` in project chat. This recipe is an execution route, not a sched
 - Generated outputs: `data/poe1.json`, `data/poe2.json`. Day mode merges proven candidates into both catalogs transactionally; explicit full mode audits all registered playlist and auxiliary videos. Do not emulate a single-game refresh by manually replacing one file or weaken the shared transaction/public-proof rules.
 - Curated dependent records: `data/guides-poe1.json` -> `crafting`. Reconcile existing records against the new PoE 1 catalog; do not reread unrelated Atlas/build/regex/farm records or fetch Sheets for a video-only task.
 - Preserve original titles, descriptions/tags, guide groups, IDs, current source edits and multilingual search metadata. Only explicit public, playable, first-party video proof is eligible. Shorts classification comes from the channel Shorts feed, not duration.
+- Day updates include regular videos and Shorts in the same requested time window and registered playlists. Compare publication time with the previous cutoff before diagnosing a missing Short. Check the Shorts filter when previewing a newly added Short.
 - No automatic creation of crafting recipes, build recommendations or guide records from video titles. Report newly discovered walkthrough candidates separately unless guide updates were also requested.
 - Runtime JS/HTML/CSS and importer implementation are outside routine data-update scope. Inspect them only when an actual failure or requested behavior change requires it.
 

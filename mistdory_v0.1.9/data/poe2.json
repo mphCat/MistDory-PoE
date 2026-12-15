@@ -6,7 +6,7 @@
     "stats": [
       null,
       null,
-      "59"
+      "60"
     ],
     "ytId": "moYuQWWPIXI",
     "ytHint": "Featured video — PoE 2 - 0.5.5 | Semi Temporalis Infernalist Comet Tanker Variant -  Sekhema Rush",
@@ -177,17 +177,45 @@
         "PoE 2"
       ],
       "image": "",
-      "id": "4zIhy2J-nFA",
+      "id": "tntbUI803dw",
       "playlistPosition": 1,
+      "title": "How To solve Sekhema Timer Trap Issue - it maybe a BUG #pathofexile2  #sekhema #timertrapbug",
+      "url": "https://www.youtube.com/watch?v=tntbUI803dw",
+      "duration": "0:35",
+      "viewCount": 877,
+      "viewCountText": "877",
+      "publishedAt": "2026-12-15T03:09:25+00:00",
+      "privacyStatus": "public",
+      "privacyVerifiedAt": "2026-12-15T07:15:54.841Z",
+      "metricsCheckedAt": "2026-12-15T07:15:54.841Z",
+      "publicVerification": {
+        "isUnlisted": false,
+        "isPrivate": false,
+        "playabilityStatus": "OK",
+        "channelId": "UCGoxZMQWwjm3a77wH3nz3PA",
+        "videoId": "tntbUI803dw"
+      },
+      "isShort": true
+    },
+    {
+      "type": "VIDEO",
+      "ver": "",
+      "desc": "",
+      "tags": [
+        "PoE 2"
+      ],
+      "image": "",
+      "id": "4zIhy2J-nFA",
+      "playlistPosition": 2,
       "title": "PoE 2 - 1.0 | Shield Wall Infiltrator Sekhema Trial Carry",
       "url": "https://www.youtube.com/watch?v=4zIhy2J-nFA",
       "duration": "11:30",
-      "viewCount": 158,
-      "viewCountText": "158",
+      "viewCount": 294,
+      "viewCountText": "294",
       "publishedAt": "2026-12-14T19:24:27+00:00",
       "privacyStatus": "public",
-      "privacyVerifiedAt": "2026-12-15T03:00:27.436Z",
-      "metricsCheckedAt": "2026-12-15T03:00:27.436Z",
+      "privacyVerifiedAt": "2026-12-15T07:15:57.508Z",
+      "metricsCheckedAt": "2026-12-15T07:15:57.508Z",
       "publicVerification": {
         "isUnlisted": false,
         "isPrivate": false,
@@ -1796,7 +1824,7 @@
     "playlistTitle": "PoE2",
     "playlistUrl": "https://www.youtube.com/playlist?list=PLlj4MOKpBOsZ38hhrZ1vGERMbzF3TaZYx",
     "importedAt": "2026-10-26T04:47:53.163Z",
-    "publicVideoCount": 59,
+    "publicVideoCount": 60,
     "unavailableVideoCount": 2,
     "unavailableNotices": [
       "2 unavailable videos are hidden"
@@ -1838,22 +1866,24 @@
         "timeZone": "Asia/Ho_Chi_Minh",
         "date": "2026-12-15",
         "start": "2026-12-14T17:00:00.000Z",
-        "until": "2026-12-15T03:00:14.536Z"
+        "until": "2026-12-15T07:15:50.494Z"
       },
-      "startedAt": "2026-12-15T03:00:25.586Z",
-      "completedAt": "2026-12-15T03:00:27.436Z",
+      "startedAt": "2026-12-15T07:15:50.494Z",
+      "completedAt": "2026-12-15T07:15:57.508Z",
       "discovery": {
         "method": "Official channel RSS, bounded recent entries; registered playlist membership",
         "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGoxZMQWwjm3a77wH3nz3PA",
         "entryCount": 15,
-        "earliestPublishedAt": "2026-11-30T03:00:15+00:00",
+        "earliestPublishedAt": "2026-11-30T17:56:07+00:00",
         "coversDayStart": true,
         "exhaustive": false
       },
       "candidateIds": [
+        "tntbUI803dw",
         "4zIhy2J-nFA"
       ],
       "updatedIds": [
+        "tntbUI803dw",
         "4zIhy2J-nFA"
       ],
       "excludedIds": []

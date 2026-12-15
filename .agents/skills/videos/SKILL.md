@@ -7,4 +7,4 @@ description: Refresh MistDory's local public YouTube catalogs and reconcile exis
 
 Read [root AGENTS.md](../../../AGENTS.md) and execute its `/videos` convention. Follow the video task recipe linked there; resolve the active version from AGENTS.md instead of hardcoding it here.
 
-Use the established importer and focused checks. Read implementation only for an actual failure or behavior change. Report the before/after delta in Vietnamese. Honor additional user scope; this workflow alone does not request Sheet synchronization or publication.
+Include regular videos and Shorts within the requested time window. Classify Shorts from the official channel tab, never duration. Uploads after the previous cutoff need another refresh. Use the established importer and focused checks. Read implementation only for an actual failure or behavior change. Report the before/after delta in Vietnamese. Honor additional user scope; this workflow alone does not request Sheet synchronization or publication.
