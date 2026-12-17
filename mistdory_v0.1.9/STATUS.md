@@ -1,3 +1,13 @@
+# Session wrap - Sheet link and agent setup (2026-12-17)
+
+Owner retained v0.1.9 and invoked wrap. Baseline main 3cf20cefbaa4f74073eab09668abb188438c91f1 matches fresh origin/main. Scope: resume interactive waits; active-version-aware Builder/Coordinator and semi-automatic workflow; inactive runner preparation with the automation chat skill withdrawn at owner request; source-verified PoE2 gc2 workbook link updated to1.0/gid680160728. No new video, Sheet remote edits or game-status refresh. Counts48/60; archive gc4 and all video/proof data retained.
+
+Both Sheet indexes and five relevant content tabs inspected through approved execution outside sandbox; sandbox shell proxy127.0.0.1:9 caused earlier failures. Exact scope and evidence: agent-team/TASKS.md TEAM-023. Source snapshot date retained because this was not a complete visual/workbook audit. Independent product/setup review found no blocking findings. Focused browser preview not completed; existing broad language-runner issues remain deferred.
+
+Wrap checks:95/95 offline, catalog valid true48/60, fresh eight-page package and scoped whitespace checks passed; inactive runner AST parsing passed. Evidence: %TEMP%/mist019-wrap-dec17-16989639219346fb80359c37f79b7429. Runner remains inactive, PowerShell policy unchanged; preflight, scheduling controls, unattended execution and timeout child cleanup unverified. No automation chat command is available. Preserve unrelated root/v0.1.5/archive work.
+
+Commit/push/Pages results pending actual delivery. Next owner Coordinator to verify delivery, then future owner-requested maintenance. Earlier receipts below are historical.
+
 # Delivery complete - TEAM-021 Shorts (2026-12-15)
 
 Application c25a65ce0ae29b2f8a9f49419df0c34d99c6d69b pushed; fresh origin/main matched. Pages https://github.com/mphCat/MistDory-PoE/actions/runs/49501414647 completed success for exact SHA. Both public catalogs match local JSON semantically, including new tntbUI803dw isShort:true and counts48/60; public site.js also matches. Evidence %TEMP%/mist019-shorts-delivery-status.out. 95/95 offline and25/25focused Chrome passed; no full-channel/playback certification. Session scope complete, documentation-only receipt follows with identical runtime. Next owner Coordinator for future requested maintenance; earlier pending-delivery text below is superseded.
