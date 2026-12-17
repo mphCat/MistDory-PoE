@@ -388,6 +388,8 @@ Application c25a65ce0ae29b2f8a9f49419df0c34d99c6d69b pushed; fresh origin/main m
 
 ## TEAM-022 - owner-controlled agent setup
 
+Delivery complete for authorized setup scope: application529f22d pushed and Pages run50002340289 successful; inactive runner and withdrawn command are the delivered state, not operational automation. Runtime blockers remain deferred. Final receipt in HANDOFF.
+
 Latest owner decision (2026-12-17): temporarily remove the automation chat command from active conventions until usable. Removed the mistdory skill and UI metadata and replaced active instruction links with withdrawn-status notes. Inactive runner scripts retained; no scheduler/policy/product changes. Earlier command creation/review notes are historical. Reintroduction requires owner request and verified runtime readiness.
 
 - Status: reviewed (semi-automatic setup); scheduled activation blocked pending owner cadence/environment decisions and runner verification. Owner chose semi-automatic coordination first, scheduled execution later; explicitly requested updated active-version resolution in setup documentation.
@@ -407,7 +409,7 @@ Latest owner decision (2026-12-17): temporarily remove the automation chat comma
 
 ## TEAM-023 - registered Sheet reconciliation (2026-12-17)
 
-- Status: reviewed (local data diff; focused browser preview remains unverified). Source access recovered through approved execution outside sandbox. Owner invoked bare $sheets on retained v0.1.9, authorizing reconciliation of both registered workbooks and existing website mappings only.
+- Status: done (scoped source/data reconciliation delivered; focused browser preview remains unverified). Source access recovered through approved execution outside sandbox. Owner invoked bare $sheets on retained v0.1.9, authorizing reconciliation of both registered workbooks and existing website mappings only.
 - Baseline: main 3cf20cefbaa4f74073eab09668abb188438c91f1; active version clean at start. Preserve unrelated historical dirty work and pending setup/skill changes.
 - Ownership: Builder owns affected active Sheet-mapped records and direct dependencies; Coordinator owns task/handoff records; independent Reviewer checks the stable final diff and source evidence.
 - Acceptance: bounded actual source comparisons, original regex/IDs/credits/warnings/provenance and EN/VI retained, inaccessible portions reported blocked; no YouTube refresh, remote edits, new guide system or publishing.
@@ -421,3 +423,4 @@ Latest owner decision (2026-12-17): temporarily remove the automation chat comma
 - Final independent review: no findings in two-field diff; saved current PoE2 source supports new target, JSON comparison proves all other fields unchanged, PoE1/guides hashes match baseline, parse/whitespace checks passed. Reviewer did not rerun structural validator (Node absent from PATH); Builder's documented VS Code runtime validation passed. Focused browser preview was not completed; known Chrome/Edge executable checks in root did not locate an available browser. Do not claim visual/browser or whole-workbook certification.
 - Next owner: Coordinator for requested local preview/delivery or later maintenance. Source reconciliation and local diff complete within stated limits; no commit/push/deploy authorized by sheets alone.
 - Wrap authorization received subsequently. Final95/95offline, catalog valid48/60, fresh eight-page package, inactive runner AST parsing and diff checks passed. Independent final setup/product review found no blocking findings. Evidence %TEMP%/mist019-wrap-dec17-16989639219346fb80359c37f79b7429. Fresh origin/main matched baseline3cf20ce; scoped commit/push and Pages verification now authorized, pending actual results. Browser preview remains unverified.
+- Final delivery: application529f22dda8aa33beeccbd01dbfb46f401892295f pushed, fresh remote matched; Pages50002340289 success for exact SHA; both public catalogs match local JSON semantically48/60/current PoE2 gc2 1.0. Evidence %TEMP%/mist019-live-dec17-f45c8d25ef2d48a190c608f5aee8082f. Documentation-only receipt follows, no runtime changes. Next owner Coordinator for future requests.

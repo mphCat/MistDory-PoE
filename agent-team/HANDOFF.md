@@ -1,3 +1,9 @@
+# Delivery complete - TEAM-022/023 (2026-12-17)
+
+Application commit529f22dda8aa33beeccbd01dbfb46f401892295f pushed to origin/main; fresh ls-remote matched. GitHub Pages run https://github.com/mphCat/MistDory-PoE/actions/runs/50002340289 completed success for that exact SHA. Both public catalogs match local JSON semantically, counts48/60, including PoE2 gc2 current1.0/gid680160728 and preserved archive resources. Live evidence: %TEMP%/mist019-live-dec17-f45c8d25ef2d48a190c608f5aee8082f. No production-browser/playback certification claimed.
+
+95/95offline, catalog validation, eight-page package and independent scoped reviews passed. Resume wait behavior and version-aware agent setup delivered; automation command withdrawn, runner retained inactive and PowerShell policy unchanged. Runtime/scheduling and focused browser limitations remain as recorded below. A documentation-only receipt follows with identical website runtime. Next owner Coordinator for future requested maintenance; no pending session delivery. Preserve unrelated root/v0.1.5/archive changes. Earlier pending-delivery statements below are superseded.
+
 # TEAM-023 - Sheet access recovered and local reconciliation (2026-12-17)
 
 Current command availability: owner temporarily withdrew the automation chat command on 2026-12-17. The mistdory skill and UI metadata were removed, along with active command pointers in AGENTS/SETUP/WORKFLOW/automation README. Runner scripts remain inactive preparation. Earlier command-setup records below are historical and do not indicate an available skill. Manual videos/sheets workflows remain available. No policy, scheduler or website data changed by this removal.

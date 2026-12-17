@@ -1,3 +1,9 @@
+# Delivery complete - TEAM-022/023 (2026-12-17)
+
+Application commit529f22dda8aa33beeccbd01dbfb46f401892295f pushed to origin/main; fresh ls-remote matched. GitHub Pages run https://github.com/mphCat/MistDory-PoE/actions/runs/50002340289 completed success for that exact SHA. Both public catalogs match local JSON semantically, counts48/60, including PoE2 gc2 current1.0/gid680160728 and preserved archive resources. Live evidence: %TEMP%/mist019-live-dec17-f45c8d25ef2d48a190c608f5aee8082f. No production-browser/playback certification claimed.
+
+95/95offline, catalog validation, eight-page package and independent scoped reviews passed. Resume wait behavior and version-aware agent setup delivered; automation command withdrawn, runner retained inactive and PowerShell policy unchanged. Runtime/scheduling and focused browser limitations remain as recorded below. A documentation-only receipt follows with identical website runtime. Next owner Coordinator for future requested maintenance; no pending session delivery. Preserve unrelated root/v0.1.5/archive changes. Earlier pending-delivery statements below are superseded.
+
 # Session wrap - Sheet link and agent setup (2026-12-17)
 
 Owner retained v0.1.9 and invoked wrap. Baseline main 3cf20cefbaa4f74073eab09668abb188438c91f1 matches fresh origin/main. Scope: resume interactive waits; active-version-aware Builder/Coordinator and semi-automatic workflow; inactive runner preparation with the automation chat skill withdrawn at owner request; source-verified PoE2 gc2 workbook link updated to1.0/gid680160728. No new video, Sheet remote edits or game-status refresh. Counts48/60; archive gc4 and all video/proof data retained.
