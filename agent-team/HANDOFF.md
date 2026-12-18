@@ -1,3 +1,30 @@
+# v0.1.10 session wrap authorized (2026-12-18)
+
+Owner invoked wrap for v0.1.10: Google Sheet discovery UI, full catalog refresh (48/62), $videos full command and cumulative page-view preservation policy. Baseline main fe421eb7e0414138a632d0a09b4515cf1cdc2ce7 matches freshly verified origin/main.95/95offline, full refresh gate, eight-page packaging and41/41focused Chrome passed; earlier37/37Sheet-specific checks remain recorded. No runtime changes after final checks. Counter endpoint/config matches v0.1.9 exactly; existing Worker/D1 untouched. Inherited broad language/state and inactive runner limitations remain open. No new source/gameplay/playback certification beyond catalog public proofs. Commit/push/Pages pending actual results. Next owner Coordinator for delivery verification then future owner-requested work. Preserve all unrelated root/v0.1.5/archive changes.
+
+# Full catalog refresh and cumulative counter policy (2026-12-18)
+
+Owner retained v0.1.10 and requested a complete catalog refresh plus a repeatable command. Existing CLI --full via VS Code Node completed at2026-12-18T03:14:25.784Z after checking118distinct watch pages. Launcher was blocked by PowerShell policy; no policy change made. Counts48/60 ->48/62, no removals. Added public non-Short PoE2 -XmqOEdr7UM (1.0.0c patch breakdown) and RChjsCyfyUY (Duelist Cyclone backup plan).70existing video view counts changed (32PoE1,38PoE2). Existing curated desc/tags/featured fields retained; four Crafting title/URL/public proof records reconciled. This audits registered playlists/auxiliary references, not every channel upload or playback/gameplay.
+
+Added explicit $videos full / /videos full skill routing, command discovery description and recipe/map pointers. Default remains day-scoped, with no automatic publication. Updated the day-merge regression fixture to place partial inspection after the current full audit instead of a fixed historical date; initial94/95 -> final95/95offline. Full gate --require-refresh --max-age-hours24 and eight-page packaging passed. Focused Chrome41/41passed: Home/Videos, both games/languages,1440/390, exact displayed views and original titles, both new videos, no overflow or first-party exceptions. Initial browser assertion included the nested Most Viewed badge in title text; corrected harness to compare title text nodes. Inherited broad language/state limitations remain unresolved.
+
+Owner requires cumulative website page views across all versions. Existing client/Worker/D1 architecture already shares one persistent total independent of Pages version; no counter runtime/service/database changes or resets performed. Added durable upgrade rule to root AGENTS and service README. Offline counter tests include persistence/schema reapply; live database state not independently inspected.
+
+Evidence: %TEMP%/mist010-full-before-5638e6b610904d4981201edfcabe8f95 (exact3file baseline), mist010-full-{verify,tests-final,browser,package}.{out,err}; browser artifacts mistdory-v54-language-review-lm1BTY; package mist010-full-package-e9f8e9fd4c9c4c32967b13eebf290bcb. Preview http://127.0.0.1:8010/index.html?lang=vi. Local only; no commit/push/deployment. Next owner Coordinator for owner preview/feedback and separately requested wrap. Preserve unrelated historical dirty work.
+
+# Google Sheet discovery preview (2026-12-18)
+
+Owner approved a local trial on v0.1.10: navigation now says Builds / Google Sheet across five pages; Home has a direct selected-game Sheet CTA below the hero; the shared picker explains bottom tabs. EN/VI, new-tab behavior and existing workbook destinations retained. No remote source edits or content refresh.
+
+Verification: 95/95 offline tests passed with VS Code Node24 and --test-isolation=none (default subprocess isolation blocked by sandbox). Stored catalogs valid48/60; eight-page package generated. Focused Chrome37/37 checks passed for both realms/languages at1440/390/320: correct direct destinations, picker guidance, realm switching and no horizontal overflow or first-party exceptions. Desktop/mobile VI screenshots inspected. Evidence: %TEMP%/mist010-sheet-review.{cjs,out,err}; mistdory-v54-language-review-4b1Lwe. These focused checks do not resolve inherited broad language-runner issues.
+
+Preview: http://127.0.0.1:8010/index.html?lang=vi. Source served by v0.1.10/tests/local-preview.cjs (PID43308 at launch). Local only; no commit/push/deployment. Next owner: Coordinator for owner feedback.
+# v0.1.10 - local version initialization (2026-12-18)
+
+Owner selected a new version during resume. Copied v0.1.9 to v0.1.10; updated active pointers, source labels and future Pages workflow. No content refresh or feature change. Catalogs remain 48/60 with original provenance. Historical v0.1.9 is preserved. Local only; no commit, push or deployment. Previous test/deployment receipts below apply to the inherited v0.1.9 baseline, not this version.
+
+Next owner: Coordinator for owner-requested product work. Automation stays inactive; inherited browser/state and runner limitations remain open. Verification: all inherited data file SHA-256 hashes match v0.1.9; scoped git diff --check passed. Node is unavailable in PATH and checked standard locations, so offline tests and packaging were not rerun. No browser verification. Remote recheck failed through sandbox proxy; gh unavailable. Local initialization only.
+
 # Delivery complete - TEAM-022/023 (2026-12-17)
 
 Application commit529f22dda8aa33beeccbd01dbfb46f401892295f pushed to origin/main; fresh ls-remote matched. GitHub Pages run https://github.com/mphCat/MistDory-PoE/actions/runs/50002340289 completed success for that exact SHA. Both public catalogs match local JSON semantically, counts48/60, including PoE2 gc2 current1.0/gid680160728 and preserved archive resources. Live evidence: %TEMP%/mist019-live-dec17-f45c8d25ef2d48a190c608f5aee8082f. No production-browser/playback certification claimed.

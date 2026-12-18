@@ -1,6 +1,6 @@
 # Version naming history
 
-Normalized on **2026-11-11**. The active source is **v0.1.9** in `mistdory_v0.1.9/` (2026-12-08).
+Normalized on **2026-11-11**. The active source is **v0.1.10** in `mistdory_v0.1.10/` (2026-12-18).
 
 | Original directory | Unified directory/version |
 | --- | --- |
@@ -11,7 +11,7 @@ Normalized on **2026-11-11**. The active source is **v0.1.9** in `mistdory_v0.1.
 | `mistdory_public_v0.0.1/` (internal v5.5) | `mistdory_v0.1.5/` — v0.1.5 |
 
 - Existing local v5.2/v5.3 changes were committed separately before the directory migration.
-- v0.1.1–v0.1.4 are historical snapshots; future website work starts in v0.1.9.
+- v0.1.1–v0.1.4 are historical snapshots; future website work starts in v0.1.10.
 - Earlier legacy folders and unrelated root working-tree changes are outside this migration.
 - Documentation uses the unified names for navigation. Earlier Git commits and their messages still use the original names and paths; history was not rewritten. No tags or GitHub Releases were renamed or created.
 - GitHub shows the new directory structure after this migration is pushed. Public hosting is a separate step; the rename does not deploy GitHub Pages.
@@ -30,3 +30,7 @@ Copied reviewed v0.1.7 into a new active folder. Adds the owner-supplied Ultimat
 ## v0.1.9 - 2026-12-08
 
 Owner-authorized local version copied from v0.1.8. Adds a bilingual PoE 2 league-start roadmap with timestamped source links using owner-supplied Vietnamese captions for Mist's DNyUfbd2R0o video. Ambiguous skill names remain descriptive and the boss combo remains untested. Trap into Sekhema carry remains conditional on balance changes. Historical v0.1.8 is preserved. A bounded Vietnam-day update adds one public PoE2 video for counts48/57 while retaining old proofs. Owner approved preview and requested wrap; actual delivery is recorded in the active HANDOFF and TEAM-017/018.
+
+## v0.1.10 - 2026-12-18
+
+Owner-authorized local copy of v0.1.9. Active pointers, source version labels and future Pages workflow now target v0.1.10. Adds EN/VI Google Sheet discovery, a complete registered-catalog refresh (48/62), explicit $videos full maintenance routing and a persistent page-view upgrade policy. Verification and actual commit/push/deployment evidence are tracked in the active HANDOFF.md. Historical v0.1.9 and unrelated working changes are preserved.

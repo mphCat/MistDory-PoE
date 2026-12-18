@@ -424,3 +424,15 @@ Latest owner decision (2026-12-17): temporarily remove the automation chat comma
 - Next owner: Coordinator for requested local preview/delivery or later maintenance. Source reconciliation and local diff complete within stated limits; no commit/push/deploy authorized by sheets alone.
 - Wrap authorization received subsequently. Final95/95offline, catalog valid48/60, fresh eight-page package, inactive runner AST parsing and diff checks passed. Independent final setup/product review found no blocking findings. Evidence %TEMP%/mist019-wrap-dec17-16989639219346fb80359c37f79b7429. Fresh origin/main matched baseline3cf20ce; scoped commit/push and Pages verification now authorized, pending actual results. Browser preview remains unverified.
 - Final delivery: application529f22dda8aa33beeccbd01dbfb46f401892295f pushed, fresh remote matched; Pages50002340289 success for exact SHA; both public catalogs match local JSON semantically48/60/current PoE2 gc2 1.0. Evidence %TEMP%/mist019-live-dec17-f45c8d25ef2d48a190c608f5aee8082f. Documentation-only receipt follows, no runtime changes. Next owner Coordinator for future requests.
+
+## TEAM-024 - v0.1.10 initialization (2026-12-18)
+
+Owner authorized a new version at resume. Coordinator copied v0.1.9 and updated active pointers, labels and Pages workflow. No data refresh, commit, push or deployment. Historical source and unrelated dirty work preserved. Next owner: Coordinator for requested product work. Verification: all inherited data file SHA-256 hashes match v0.1.9; scoped git diff --check passed. Node is unavailable in PATH and checked standard locations, so offline tests and packaging were not rerun. No browser verification. Remote recheck failed through sandbox proxy; gh unavailable. Local initialization only.
+
+## TEAM-025 - Google Sheet discovery preview (2026-12-18)
+
+Coordinator owns local trial authorized by owner. Home direct Sheet callout follows realm; five nav labels and shared picker guidance updated EN/VI. Source destinations/data preserved.95/95offline and37/37focused Chrome checks passed; package/catalog valid. See active HANDOFF for scope/evidence. No commit/push/deploy. Next owner Coordinator for owner feedback.
+
+## TEAM-026 - Full catalog refresh and persistent page views (2026-12-18)
+
+Coordinator owns owner-authorized local full refresh on retained v0.1.10. Complete audit118watch pages,48/60 ->48/62, two new PoE2 non-Shorts,70existing metrics changed, no removals; four Crafting proofs reconciled. Added $videos full / /videos full route and durable version-independent cumulative page-view policy; no service/database changes. Full verification,95/95offline,41/41focused Chrome and eight-page package passed. Fixed historical-date dependency in day-merge regression test. Active HANDOFF contains evidence and scope. Local only; no commit/push/deploy. Next owner Coordinator for owner feedback/wrap; preserve unrelated work and inherited broad language/state limitations.

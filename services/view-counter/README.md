@@ -1,5 +1,7 @@
 # Cumulative website view counter
 
+Version upgrades must retain the existing Worker endpoint and D1 binding/database. The cumulative total is shared across website versions and is never reset by a Pages deployment. Do not create version-specific totals. Any future service migration must preserve and verify the existing total before switching clients.
+
 The website stays on GitHub Pages. This optional Cloudflare Worker + D1 service stores one cumulative total across Home, Videos and About. It is not deployed by the Pages workflow.
 
 ## Counting and privacy

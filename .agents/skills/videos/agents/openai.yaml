@@ -1,4 +1,4 @@
 interface:
   display_name: "MistDory Videos"
-  short_description: "Refresh local YouTube catalogs and report changes"
+  short_description: "Update today's videos; use $videos full for all catalog metrics"
   default_prompt: "Use $videos to update the local MistDory YouTube catalogs and report the changes."
