@@ -437,3 +437,23 @@ Coordinator owns local trial authorized by owner. Home direct Sheet callout foll
 
 Coordinator owns owner-authorized local full refresh on retained v0.1.10. Complete audit118watch pages,48/60 ->48/62, two new PoE2 non-Shorts,70existing metrics changed, no removals; four Crafting proofs reconciled. Added $videos full / /videos full route and durable version-independent cumulative page-view policy; no service/database changes. Full verification,95/95offline,41/41focused Chrome and eight-page package passed. Fixed historical-date dependency in day-merge regression test. Active HANDOFF contains evidence and scope. Local only; no commit/push/deploy. Next owner Coordinator for owner feedback/wrap; preserve unrelated work and inherited broad language/state limitations.
 Delivery complete: application367b497 pushed, fresh remote matched; Pages50217472322 success for exact SHA; public Home exact and both catalogs semantic matches48/62. Scoped checks passed as recorded in active HANDOFF. Documentation-only receipt follows; next owner Coordinator for future maintenance.
+
+## TEAM-027 - v0.1.11 initialization (2026-12-21)
+
+Owner authorized a new version during resume. Coordinator copied v0.1.10 and updated active pointers, labels, map and future Pages workflow. Data and persistent counter configuration preserved. Local only; no commit/push/deployment. Next owner Coordinator for requested product work. See active HANDOFF for verification and inherited limitations.
+
+## TEAM-028 - Up Next lifecycle for both games (2026-12-21)
+
+Coordinator implemented future-only official release eligibility per selected game, optional releases[] and legacy compatibility. Exact-time and date-only expiration remove banners without updating game status; PoE2 topics remain independent. 8/8 offline, 117/117 Chrome and eight-page package passed. See active HANDOFF for evidence and limits. Local only; next owner Coordinator for feedback. No commit/push/deployment.
+
+## TEAM-029 - PoE2 current patch correction (2026-12-21)
+
+Coordinator source-verified official JS-rendered GGG patch index and cross-checked PoE2DB. Current PoE2 status now 1.0.0c / Conquerors of Wraeclast 1.0, with per-game inspection date and direct source links. PoE1 and broader snapshot dates preserved. 8/8 offline, 123/123 Chrome and eight-page packaging passed. Active HANDOFF has evidence. Local only, no commit/push/deploy; next owner Coordinator for feedback.
+
+## TEAM-030 - README-only repository overview (2026-12-21)
+
+Owner approved and authorized implementation. Created/pushed overview root commit 3cacc8044e4a598b57fd4180a75639dfe311b9d9 with only README.md, set repository default to overview, added description/homepage. API confirms exact file list and default. Main remains ae4109e; public Home HTTP200 and unchanged; Pages main push/environment configuration preserved. Local checkout main and dirty work preserved, origin/HEAD now overview. No website deployment or main push. Active HANDOFF records evidence, branch ownership and manual-workflow UI caveat. Delivery complete for overview; next owner Coordinator for pending local v0.1.11 work.
+
+## TEAM-031 - v0.1.11 day videos and authorized wrap (2026-12-21)
+
+Owner requested videos then wrap. Day scope00:00-16:12:37.073 GMT+7; bounded RSS15 covers day start, zero candidates/watch pages, counts48/62 unchanged. Only partial provenance changed; four Crafting proofs match and guides bytes retained. Final96/96 offline, day gate, eight-page package and scoped whitespace passed; earlier final123/123 focused Chrome retained with no later runtime changes. Wrap scope includes v0.1.11 Up Next lifecycle, current PoE2 status, version pointers and compact main README; overview3cacc804 already published separately. Preserve root/v0.1.5/archive changes. Active HANDOFF has evidence and limits. Commit/push/Pages pending actual results; next owner Coordinator for delivery verification.

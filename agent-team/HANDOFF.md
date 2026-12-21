@@ -1,3 +1,56 @@
+# v0.1.11 session wrap authorized (2026-12-21)
+
+Owner invoked wrap. Scope: new active v0.1.11 copied from v0.1.10; future-only official Up Next banners for both games; source-verified PoE2 current status 1.0.0c / Conquerors of Wraeclast with game-specific inspection date; compact GitHub-facing README; active pointers and future Pages workflow. Historical v0.1.10 and unrelated root/v0.1.5/archive work are preserved. Existing cumulative counter endpoint/config is byte-identical; Worker/D1 untouched.
+
+The separate README-only overview commit 3cacc8044e4a598b57fd4180a75639dfe311b9d9 is already pushed and set as GitHub default. Source maintenance and publication remain on main. Main baseline ae4109eb531f1ea70c7ef2142f0a9f10862f182f matched fresh origin/main. Future source work/wrap must use main; overview has no workflow files, so do not rely on its Run workflow UI.
+
+Day video refresh: 2026-12-21 00:00-16:12:37.073 Asia/Ho_Chi_Minh (2026-12-20T17:00:00Z through 2026-12-21T09:12:37.073Z); inspection 09:13:12.848Z-09:13:15.442Z. Official RSS returned 15 entries back to 2026-12-08T18:59:46+00:00 and covered day start; bounded/non-exhaustive discovery. Zero candidates and watch pages checked, no added/removed/changed cards; counts48/62. Cards/meta/guideRows and global full-audit metadata match exact current-byte baseline. Only lastPartialRefresh changed. Four Crafting records match retained individual public proofs; guides file byte-identical. Full audit remains December18, not re-run. No Sheets or new game-source inspection during wrap.
+
+Final checks: 96/96 offline with normal test isolation, day catalog gate, fresh eight-page package and scoped whitespace checks passed. Earlier final runtime Chrome123/123 passed for both games/EN/VI, future and expired/no-schedule banners, current patch, topics/navigation and responsive layouts; no subsequent runtime changes. Inherited broad language/state and inactive runner limitations remain open. No production-browser/audio/gameplay/playback or live database inspection claimed.
+
+Evidence: %TEMP%/mist011-wrap-674203a904a0444f89dc7316e9d9a03a (tests, catalog and package); %TEMP%/mist011-videos-before-a6dde91f00d64874ae3cbb2b3c6c75aa (exact3file baseline); %TEMP%/mist011-videos-{day,delta,verify,guides}.out; %TEMP%/mist-inline-game-browser-C4xtaZ. Temporary files may expire. Preview remains http://127.0.0.1:8011/index.html?lang=vi.
+
+Commit/push/Pages pending actual results. Next owner Coordinator for delivery verification, then future requested work; preserve unrelated dirty work. Earlier local-only/pending records below are historical where superseded.
+
+# Overview branch delivered (2026-12-21)
+
+Owner explicitly authorized implementation of the approved README-only repository presentation. Created independent overview root commit 3cacc8044e4a598b57fd4180a75639dfe311b9d9 in an isolated temporary repository and pushed without force. GitHub default branch is now overview; authenticated API confirms exactly one file, README.md. Added repository description and website homepage link. Source/history/deployment remain on main, unchanged at ae4109eb531f1ea70c7ef2142f0a9f10862f182f. No existing files/versions were removed or moved.
+
+Verified public Home HTTP200 and exact content equality before/after; latest main Pages run 50217651951 remains completed success. Pages build type is workflow and github-pages environment policy explicitly permits main. Existing main push trigger preserved; no new website deployment requested or triggered. Local checkout remains main; added overview tracking branch and updated origin/HEAD to origin/overview. Website v0.1.11 changes, shortened main .github/README.md and unrelated historical dirty work remain local and uncommitted.
+
+Maintenance: use main for source work and future wrap, overview only for its root README. Default clones/PRs now select overview; choose main for development. GitHub's Run workflow UI depends on workflow presence on the default branch; overview intentionally contains no workflows. Keep the existing push-to-main publication route. Reference: https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#workflow_dispatch . No manual dispatch or future push deployment was exercised in this presentation-only task.
+
+Evidence: %TEMP%/mistdory-overview-90ab94269df94f4ba9f304cc127d0602/verification.json and %TEMP%/mistdory-overview-receipt.json. Local root AGENTS records branch responsibilities. Next owner Coordinator for requested v0.1.11 work/wrap; overview publication itself is complete. Earlier draft/pending statements below are historical.
+
+# Repository presentation draft (2026-12-21)
+
+Owner supplied current repository and README-only reference screenshots. Shortened the actual GitHub-facing .github/README.md to a compact introduction, website link, main source link and affiliation note. Root README deletion remains untouched. Scoped whitespace check passed. Local only; no commit/push or repository settings changed.
+
+Owner chose the overview presentation approach on 2026-12-21: a README-only overview branch for visitors, with website source and deployment retained on main. The owner asks for feedback on this choice; no remote publication/default-branch change has occurred. Compact .github/README.md is prepared locally. Existing v0.1.11 website work remains local. Next owner Coordinator to prepare the overview branch and verify Pages/default-branch implications before separately authorized remote delivery. Preserve unrelated working changes and historical versions.
+
+# PoE2 current-status correction (2026-12-21)
+
+Owner identified stale 0.5.5h and supplied https://pathofexile2.com/community/patch-notes. Text browser returns a JavaScript shell; Chrome rendered the official index and confirmed 1.0.0c, hotfixes through Hotfix 5, and Full Release 1.0.0 with Conquerors of Wraeclast. Original posts: /community/post/12865 (patch), /15409 (Hotfix 5), /683 (Full Release). Cross-checked PoE2DB home, Version_1.0.0C, Version_1.0.0 and the league page. No official launch instant inferred.
+
+Updated only PoE2 current status to patch 1.0.0c, expansion/league Conquerors of Wraeclast 1.0 and current official/database source links. Early Access labels removed from current-status display; historical sources/topics/release retained. Per-game inspectedAt/inspectionTimeZone now scopes status-card freshness; PoE2 reads 2026-12-21 while whole snapshot/PoE1/topics retain original inspection dates. Source records retain exact UTC inspection times. No PoE1, video, Sheet, topic-content or counter refresh.
+
+Verification: 8/8 focused offline tests, 123/123 Chrome assertions and eight-page package passed; preview JSON HTTP200 shows 1.0.0c. Mobile VI screenshot inspected. Evidence: %TEMP%/mist011-patch-source-1OShUQ/patch-notes.json, mist011-patch-browser.out, mist-inline-game-browser-C4xtaZ, package mist011-patch-package-c867adb121824842931e53ac365632a7. Up Next browser fixtures use a synthetic pre-launch clock; no gameplay certification. Local only, no commit/push/deploy. Next owner Coordinator for feedback; inherited broad language/state and inactive-runner limits remain.
+
+# Up Next lifecycle update (2026-12-21)
+
+Owner requested hiding expired Up Next content for both games. Added upcomingRelease() with selected-game filtering, official provenance and future-only eligibility. Optional releases[] supports both games and explicit empty schedules; legacy release remains supported. Exact instants expire at the target; date-only entries hide at the start of the announced date in the source timezone. Timers, pageshow and visibility resume remove expired banners; topics and current-status snapshot remain independent. No source data refresh or current-game status promotion; new announcements require a verified local snapshot update.
+
+Verification: 8/8 focused offline tests, 117/117 Chrome checks and eight-page packaging passed using VS Code Electron Node. Browser fixtures cover both games, EN/VI, exact expiry, no schedule, legacy date-only behavior and resumed expiry; existing responsive/topic/navigation/error checks passed. Browser clock is deliberately fixed before the release for future-banner fixtures; no gameplay/live-source verification. Artifacts: %TEMP%/mist-inline-game-browser-kIUSPL and mist011-upnext-browser.out; package mist011-upnext-package-7404a2db73774750bebb818c0acfec73. Mobile VI fixture screenshot inspected. Local preview remains http://127.0.0.1:8011/index.html?lang=vi. Local only; no commit/push/deployment. Next owner Coordinator for owner feedback. Inherited broad language/state and inactive runner limitations remain.
+
+# v0.1.11 local initialization (2026-12-21)
+
+Owner selected a new version during resume. Copied v0.1.10, updated active pointers, source labels, feature map and future Pages workflow. Catalogs remain 48/62 with original provenance; shared persistent counter configuration and Worker/D1 are unchanged. Historical v0.1.10 and unrelated working changes are preserved.
+
+Local only; no commit, push or deployment. Baseline main ae4109eb531f1ea70c7ef2142f0a9f10862f182f matched fresh origin/main; Pages run 50217651951 succeeded and public Home matched v0.1.10 at resume. Inherited test receipts below do not certify this new version. Broad language/state issues and inactive runner limitations remain open. Next owner: Coordinator for owner-requested work.
+
+
+Initialization verification: all inherited data files match v0.1.10 SHA-256 hashes; changed-file inventory contains only release-label HTML and documentation. Shared JS/CSS and counter configuration are byte-identical. Scoped tracked whitespace check passed; v0.1.10 has no Git diff. Node unavailable in PATH and checked VS Code location, so tests and packaging were not rerun; no browser verification. Prior deployment remains v0.1.10.
+
 # Delivery complete - v0.1.10 (2026-12-18)
 
 Application commit367b4970e9ba8a6dd99147313e723a8b8fe8185d pushed to origin/main; fresh ls-remote matched. GitHub Pages run https://github.com/mphCat/MistDory-PoE/actions/runs/50217472322 completed success for that exact SHA. Public index.html matches local bytes; both public catalogs match local JSON semantically, counts48/62. Public counter config is unchanged from v0.1.9; existing Worker/D1 not modified or reset.95/95offline,41/41focused Chrome, full-audit gate and eight-page package passed. No production-browser/playback or live database inspection claimed. A documentation-only receipt follows with identical runtime. Next owner Coordinator for future requested maintenance; inherited broad language/state and inactive runner limitations remain. Preserve unrelated dirty root/v0.1.5/archive work. Earlier local-only/pending statements below are historical.
