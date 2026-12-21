@@ -1,3 +1,11 @@
+# Delivery complete - v0.1.11 (2026-12-21)
+
+Application commit9acb6484f174b6bc2f0e685bbc06168d15b56fcc pushed to origin/main; fresh ls-remote matched. GitHub Pages https://github.com/mphCat/MistDory-PoE/actions/runs/50777938113 completed success for that exact SHA, including verify-and-package and deploy. Seven downloaded public files match exact committed Git blobs: index.html, js/game-info.js, js/game-info-utils.js, data/game-info.json, both catalogs and js/view-counter-config.js. Public Home shows v0.1.11, PoE2 current patch1.0.0c and catalog counts48/62. Public counter configuration is byte-identical to v0.1.10; Worker/D1 were untouched. No live counter total/database or production-browser/playback claim.
+
+96/96 offline, day catalog gate, eight-page package and scoped whitespace checks passed; earlier123/123 focused Chrome remains applicable with no later runtime edits. The December21 video result is bounded/day-only; full-audit timestamps remain December18. Overview remains default with exactly README.md at3cacc8044e4a598b57fd4180a75639dfe311b9d9; source/publication remain on main. Unrelated root/v0.1.5/archive working state matches the pre-wrap baseline and is preserved.
+
+Evidence: %TEMP%/mist011-wrap-674203a904a0444f89dc7316e9d9a03a/live-verification.json and live/ downloads, tests/catalog/package logs. This documentation-only receipt follows with identical runtime. Next owner Coordinator for future owner-requested maintenance; inherited broad language/state and inactive runner limitations remain open. Session product and overview delivery are complete. Earlier local-only/pending statements below are superseded.
+
 # v0.1.11 session wrap authorized (2026-12-21)
 
 Owner invoked wrap. Scope: new active v0.1.11 copied from v0.1.10; future-only official Up Next banners for both games; source-verified PoE2 current status 1.0.0c / Conquerors of Wraeclast with game-specific inspection date; compact GitHub-facing README; active pointers and future Pages workflow. Historical v0.1.10 and unrelated root/v0.1.5/archive work are preserved. Existing cumulative counter endpoint/config is byte-identical; Worker/D1 untouched.
