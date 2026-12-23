@@ -1,3 +1,8 @@
+# Delivery complete - v0.1.12 (2026-12-23)
+
+Application commit3b72f725c46c66fedca7ed25ff8ce1dd393e996a pushed to origin/main; fresh ls-remote matched. Pages https://github.com/mphCat/MistDory-PoE/actions/runs/51289223829 completed success for that exact SHA, including verify-and-package and deploy. Five downloaded public files match local/committed source SHA-256: index.html, js/game-info.js, js/view-counter-config.js and both catalogs. Public v0.1.12 includes GGG Post; counts48/62. Persistent counter configuration unchanged from v0.1.11; Worker/D1 untouched. No live database/production-browser/playback inspection claimed.
+
+96/96offline, catalog and eight-page package passed;17/17final focused mobile Chrome passed. Live evidence: %TEMP%/mist012-live-12c432160b2043baa28e654ac3397dbc. Inherited broad language/state and inactive runner limitations remain deferred. Session delivery complete; documentation-only receipt follows with identical runtime. Next owner Coordinator for future requested maintenance. Preserve unrelated dirty work. Earlier pending/local-only records below are superseded.
 # v0.1.12 session wrap (2026-12-23)
 
 Owner requested wrap after approving the shorter GGG Post title. New active v0.1.12 inherits v0.1.11; Home/Videos status headings now read GGG Post in EN/VI, with cache keys updated. Patch/expansion/league/source content is unchanged. No YouTube/Sheet/game-source refresh. Counts48/62; all data files and persistent counter configuration match v0.1.11. Existing Worker/D1 storage untouched.
