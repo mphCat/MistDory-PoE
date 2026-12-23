@@ -1,6 +1,6 @@
 # Version naming history
 
-Normalized on **2026-11-11**. The active source is **v0.1.11** in `mistdory_v0.1.11/` (2026-12-21).
+Normalized on **2026-11-11**. The active source is **v0.1.12** in `mistdory_v0.1.12/` (2026-12-23).
 
 | Original directory | Unified directory/version |
 | --- | --- |
@@ -11,7 +11,7 @@ Normalized on **2026-11-11**. The active source is **v0.1.11** in `mistdory_v0.1
 | `mistdory_public_v0.0.1/` (internal v5.5) | `mistdory_v0.1.5/` — v0.1.5 |
 
 - Existing local v5.2/v5.3 changes were committed separately before the directory migration.
-- v0.1.1–v0.1.4 are historical snapshots; future website work starts in v0.1.11.
+- v0.1.1–v0.1.4 are historical snapshots; future website work starts in v0.1.12.
 - Earlier legacy folders and unrelated root working-tree changes are outside this migration.
 - Documentation uses the unified names for navigation. Earlier Git commits and their messages still use the original names and paths; history was not rewritten. No tags or GitHub Releases were renamed or created.
 - GitHub shows the new directory structure after this migration is pushed. Public hosting is a separate step; the rename does not deploy GitHub Pages.
@@ -38,3 +38,7 @@ Owner-authorized local copy of v0.1.9. Active pointers, source version labels an
 ## v0.1.11 - 2026-12-21
 
 Owner-authorized copy of v0.1.10 with official future-only Up Next banners for both games and source-verified PoE2 current status 1.0.0c / Conquerors of Wraeclast. Active pointers, release labels and Pages workflow target v0.1.11. December21 bounded day video check retains counts48/62 and historical proofs. Repository default overview is README-only; source/publication remain on main. Persistent counter configuration and historical v0.1.10 are preserved. See active HANDOFF.md for actual delivery evidence and verification limits.
+
+## v0.1.12 - 2026-12-23
+
+Owner selected a new version during resume. Copied v0.1.11 with catalogs, source provenance and persistent counter configuration unchanged. Active pointers, source labels and future Pages workflow now target v0.1.12. Local initialization only; no commit, push or deployment. Historical v0.1.11 and unrelated working changes are preserved.

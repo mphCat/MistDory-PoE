@@ -1,3 +1,19 @@
+# v0.1.12 session wrap (2026-12-23)
+
+Owner requested wrap after approving the shorter GGG Post title. New active v0.1.12 inherits v0.1.11; Home/Videos status headings now read GGG Post in EN/VI, with cache keys updated. Patch/expansion/league/source content is unchanged. No YouTube/Sheet/game-source refresh. Counts48/62; all data files and persistent counter configuration match v0.1.11. Existing Worker/D1 storage untouched.
+
+Final verification:96/96offline tests passed with VS Code Node24 and --test-isolation=none; catalog valid; fresh eight-page package passed. Final focused Chrome17/17 passed on Home/Videos, both games/EN/VI at390/320 with no overflow or first-party exceptions. Earlier heading variant17/17 passed at1440/390. Inherited broad language/state and inactive runner limitations remain deferred. Evidence: %TEMP%/mist012-wrap-94f771a119b14dc2b4cb6e411dd126af; mist012-ggg-post-browser.{cjs,out,err}; mist-inline-game-browser-GIsOAc. No production-browser/playback or live database inspection claimed.
+
+Baseline main0963099970e7031a345d51f4f625159de54ec4ef matches fresh origin/main. Scoped commit/push and actual Pages verification pending; earlier local-only statements below are historical. Next owner Coordinator for delivery verification, then future owner-requested maintenance. Preserve unrelated root/v0.1.5/archive work. Local preview http://127.0.0.1:8010/index.html?lang=vi serves v0.1.12.
+# v0.1.12 local initialization (2026-12-23)
+
+Owner selected a new version during resume. Copied v0.1.11, updated active pointers, feature map, source version labels and future Pages workflow. Catalogs and all source provenance retained; shared persistent counter configuration unchanged. Existing Worker/D1 untouched.
+
+Local only; no commit, push or deployment. Baseline main 0963099970e7031a345d51f4f625159de54ec4ef matched fresh origin/main. Pages run 50778337097 succeeded for that SHA; public Home returned HTTP200 and v0.1.11 during resume. Prior verification receipts below belong to earlier versions and do not certify v0.1.12. Inherited broad language/state and inactive runner limitations remain open. Next owner Coordinator for owner-requested product work. Preserve unrelated root/v0.1.5/archive changes.
+
+
+Initialization verification: all data files and shared JS/CSS match v0.1.11 SHA-256 hashes; differences are limited to source HTML version labels and project documentation. Existing v0.1.11 has no Git diff. Scoped tracked whitespace checks passed. Fresh eight-page Pages package passed via VS Code Node at %TEMP%/mist012-init-5bd1f8b379234a26b60abf15dbe0656d; runtime emitted a Crashpad access warning but packaging exited zero. Offline tests and browser checks were not rerun for this copy-only initialization. Public deployment remains v0.1.11.
+
 # Delivery complete - v0.1.11 (2026-12-21)
 
 Application commit9acb6484f174b6bc2f0e685bbc06168d15b56fcc pushed to origin/main; fresh ls-remote matched. GitHub Pages https://github.com/mphCat/MistDory-PoE/actions/runs/50777938113 completed success for that exact SHA, including verify-and-package and deploy. Seven downloaded public files match exact committed Git blobs: index.html, js/game-info.js, js/game-info-utils.js, data/game-info.json, both catalogs and js/view-counter-config.js. Public Home shows v0.1.11, PoE2 current patch1.0.0c and catalog counts48/62. Public counter configuration is byte-identical to v0.1.10; Worker/D1 were untouched. No live counter total/database or production-browser/playback claim.
