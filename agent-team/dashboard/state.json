@@ -1,14 +1,14 @@
 {
     "version":  "v0.1.13",
     "title":  "Wrap v0.1.13",
-    "summary":  "Kiểm tra, cập nhật handoff, commit/push và xác minh Pages.",
-    "updatedAt":  "2026-12-24T08:05:11.3594666Z",
+    "summary":  "v0.1.13 đã push và triển khai Pages thành công; 6 tệp công khai khớp commit.",
+    "updatedAt":  "2026-12-24T08:09:13.6428881Z",
     "agents":  [
                    {
                        "id":  "coordinator",
                        "name":  "Coordinator",
-                       "status":  "running",
-                       "task":  "Chạy kiểm tra cuối và chuẩn bị giao bản."
+                       "status":  "completed",
+                       "task":  "Đã giao bản v0.1.13. Hai preview local vẫn chạy."
                    },
                    {
                        "id":  "builder",
@@ -35,6 +35,14 @@
                    {
                        "at":  "2026-12-24T08:05:11.3594666Z",
                        "text":  "Owner yêu cầu wrap; Coordinator bắt đầu kiểm tra giao bản."
+                   },
+                   {
+                       "at":  "2026-12-24T08:07:15.1978941Z",
+                       "text":  "Commit e46a622 đã push, remote khớp; đang kiểm tra Pages."
+                   },
+                   {
+                       "at":  "2026-12-24T08:09:13.6428881Z",
+                       "text":  "Pages 51542198802 thành công; kiểm tra 6 tệp công khai đạt."
                    }
                ]
 }

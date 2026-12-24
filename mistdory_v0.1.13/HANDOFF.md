@@ -1,3 +1,14 @@
+# Delivery complete - v0.1.13 (2026-12-24)
+
+Application commit e46a622571bb7c7d7a0fcd1e691f79ab8af975df pushed to origin/main; fresh ls-remote matched. GitHub Pages https://github.com/mphCat/MistDory-PoE/actions/runs/51542198802 completed success for that exact SHA, including verify-and-package and deploy. Six downloaded public files match exact committed Git blobs by SHA-256: index.html, data/game-info.json, both catalogs, js/view-counter-config.js and js/game-info.js. Public v0.1.13 includes counts48/64, PoE1 3.30.0f, PoE2 1.0.1/Hotfix4 and the official future Weapons of Mass Corruption event. Windows working-copy newline differences were excluded by comparing Git blobs directly. Counter configuration remains byte-identical to v0.1.12; Worker/D1 untouched.
+
+Final97/97 offline, day catalog gate and eight-page package passed. Earlier41/41video,123/123legacy GGG and73/73actual-snapshot Chrome remain applicable;7/7dashboard checks passed, with state UTF-8 correction HTTP-verified afterward. No full-channel/archive, production-browser/playback or live database inspection claimed. Inherited broad language/state and inactive runner limitations remain deferred; bundled skill validator still lacks PyYAML (manual link/metadata checks passed).
+
+Owner-requested website preview http://127.0.0.1:8013/index.html?lang=vi (PID37848) and local dashboard http://127.0.0.1:8014/ (PID46772) remain running and were checked this wrap. Dashboard is manual milestones, not automatic agent telemetry; Coordinator completed and Builder/Reviewer not started. Reverify source/process identity before future reuse. Both previews are local; dashboard is excluded from Pages. Preserve unrelated root/v0.1.5/archive work.
+
+Session delivery complete. This receipt and dashboard completion follow with identical website runtime. Next owner Coordinator for future owner-requested maintenance; earlier pending/local-only statements below are superseded.
+Live evidence: C:\Users\MINH~1.PHA\AppData\Local\Temp\mist013-wrap-da922d9633514a779785fc54ae86f8b9/live-verification.json and live/ downloads; tests/catalog/package logs in the same directory. Temporary artifacts may expire.
+
 # v0.1.13 authorized wrap (2026-12-24)
 
 Owner invoked wrap after local preview/dashboard delivery. Scope: new v0.1.13, bounded day videos48/64, official GGG status and future event, GGG recipe/discoverable skill, verified preview on resume, and the separate local agent dashboard. No additional source refresh. Baseline main6c82bff10de1f3705e0a99106ab2b93ca4958971 matched fresh origin/main. Commit/push/deployment pending actual results; earlier local-only receipts are historical.
