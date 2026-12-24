@@ -1,0 +1,4 @@
+interface:
+  display_name: "MistDory GGG"
+  short_description: "Update GGG Post from official news and patch notes"
+  default_prompt: "Use $ggg to refresh the local MistDory GGG Post snapshot from official GGG sources and report the changes."

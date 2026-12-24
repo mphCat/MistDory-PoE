@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MistDory · Hậu trường</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <script src="dashboard.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><a class="brand" href="/">Mist<span>Dory</span> <small>HẬU TRƯỜNG</small></a><span class="local">LOCAL PREVIEW</span></header>
+    <section class="intro">
+      <p class="eyebrow">TỪ YÊU CẦU ĐẾN KẾT QUẢ</p>
+      <h1>Ai đang làm gì?</h1>
+      <p>Mỗi bước có một người phụ trách. Ô đang chạy sẽ sáng lên theo trạng thái được ghi nhận.</p>
+    </section>
+    <section class="session" aria-labelledby="session-title"><div><p class="eyebrow">CÔNG VIỆC HIỆN TẠI</p><h2 id="session-title">Đang đọc trạng thái…</h2><p id="summary"></p></div><span id="version" class="chip"></span></section>
+    <p id="connection" role="status">Đang kết nối bảng trạng thái…</p>
+    <section id="agents" class="agents" aria-label="Trạng thái các agent"></section>
+    <section class="activity"><h2>Các mốc gần nhất</h2><ol id="events"></ol></section>
+    <footer><p id="updated">Chưa có dữ liệu cập nhật.</p><p>Trạng thái được ghi vào tệp local khi chuyển bước; chưa kết nối tự động với hệ thống agent. Bảng đọc lại mỗi 3 giây, không gọi mô hình AI.</p><p>Ô đang chạy quá 3 phút không được cập nhật sẽ chuyển sang “Chưa xác nhận”. Builder và Reviewer chỉ có trạng thái đang chạy khi thực sự được gọi.</p></footer>
+  </main>
+</body>
+</html>

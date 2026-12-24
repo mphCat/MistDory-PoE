@@ -471,3 +471,15 @@ Owner selected a new version during resume. Coordinator copied v0.1.11, updated 
 Owner approved compact GGG Post and authorized wrap. Coordinator owns scoped version/heading/delivery work.96/96offline, catalog48/62, eight-page package and17/17final mobile Chrome passed. All data/counter configuration match v0.1.11. No Worker/D1 changes or source refresh. Commit/push/Pages pending actual results; next owner Coordinator. Evidence and inherited limitations in active HANDOFF.
 
 TEAM-032/033 delivery complete: application3b72f72 pushed; fresh remote matched; Pages51289223829 success for exact SHA, five public files hash-match, v0.1.12/GGG Post/counts48/62 verified. Counter config/storage unchanged. Active HANDOFF records evidence/limits. Documentation-only receipt follows; next owner Coordinator for future maintenance.
+
+## TEAM-034 - v0.1.13 initialization (2026-12-24)
+
+Owner selected a new version during resume. Coordinator copied v0.1.12 and updated active pointers, source labels, map and future Pages workflow. Data and persistent counter configuration preserved; Worker/D1 untouched. Local only; no commit/push/deployment. Next owner Coordinator for requested product work. See active HANDOFF for verification and inherited limitations.
+
+## TEAM-035 - v0.1.13 videos, preview and GGG maintenance (2026-12-24)
+
+Coordinator owns local maintenance. Day videos add one regular and one Short,48/64. Resume now starts a verified active-version preview; requested Live Server stays on8013/PID37848. New GGG recipe and discoverable skill; official sources update PoE1 3.30.0f, PoE2 1.0.1/Hotfix4 and a separate exact-time Weapons of Mass Corruption event.9/9 GGG offline,123/123 legacy-fixture Chrome,73/73 actual snapshot Chrome,5/5 Guides,41/41 video Chrome and package passed. Active HANDOFF records scope, source evidence and limits. Local only; no commit/push/deployment. Next owner Coordinator for requested work or wrap.
+
+## TEAM-036 - local agent dashboard and v0.1.13 wrap (2026-12-24)
+
+Owner requested clickable local dashboard and wrap. Coordinator owns dashboard implementation and scoped delivery. Dashboard manually records real role milestones; no automatic telemetry or synthetic agent activity.7/7 Chrome checks passed; UTF-8 state corrected and HTTP-verified. Requested dashboard8014/PID46772 and website8013/PID37848 stay running. Final97/97offline, day catalog48/64 and eight-page package passed; prior focused GGG/video Chrome retained. No independent agents, full refresh or service/database changes. Baseline main6c82bff matches fresh origin/main. Commit/push/Pages pending actual results. Active HANDOFF records evidence and inherited limitations. Next owner Coordinator for delivery then future maintenance.

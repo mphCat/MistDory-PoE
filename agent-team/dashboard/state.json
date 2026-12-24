@@ -1,0 +1,40 @@
+{
+    "version":  "v0.1.13",
+    "title":  "Wrap v0.1.13",
+    "summary":  "Kiểm tra, cập nhật handoff, commit/push và xác minh Pages.",
+    "updatedAt":  "2026-12-24T08:05:11.3594666Z",
+    "agents":  [
+                   {
+                       "id":  "coordinator",
+                       "name":  "Coordinator",
+                       "status":  "running",
+                       "task":  "Chạy kiểm tra cuối và chuẩn bị giao bản."
+                   },
+                   {
+                       "id":  "builder",
+                       "name":  "Builder",
+                       "status":  "not_started",
+                       "task":  "Chưa gọi agent Builder trong công việc này."
+                   },
+                   {
+                       "id":  "reviewer",
+                       "name":  "Reviewer",
+                       "status":  "not_started",
+                       "task":  "Chưa gọi agent Reviewer trong công việc này."
+                   }
+               ],
+    "events":  [
+                   {
+                       "at":  "2026-12-24T07:49:13.4903720Z",
+                       "text":  "Coordinator bắt đầu tạo dashboard local; chưa gọi Builder/Reviewer."
+                   },
+                   {
+                       "at":  "2026-12-24T07:50:03.5869826Z",
+                       "text":  "Dashboard đã mở ở cổng 8014; 7/7 kiểm tra Chrome đạt."
+                   },
+                   {
+                       "at":  "2026-12-24T08:05:11.3594666Z",
+                       "text":  "Owner yêu cầu wrap; Coordinator bắt đầu kiểm tra giao bản."
+                   }
+               ]
+}
