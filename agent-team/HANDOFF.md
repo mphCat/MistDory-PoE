@@ -1,3 +1,8 @@
+# December28 delivery complete - v0.1.13
+
+Application commit101e5f87a043587b5c8695507a9b11d160417b93 pushed to origin/main; fresh ls-remote matched. Pages run https://github.com/mphCat/MistDory-PoE/actions/runs/52269369558 completed success for that exact SHA, both verify-and-package and deploy. Public Home HTTP200/v0.1.13 and both downloaded catalogs SHA-256 match local committed content. Counts48/64; December28 day inspection only, no candidates.97/97 offline, day gate and eight-page packaging passed. No UI/Sheet/GGG/counter/storage changes or new full-channel/playback/database claims.
+
+Preview http://127.0.0.1:8013/index.html?lang=vi PID39300 reverified HTTP/version/both catalog hashes and left running. Current session complete; next owner Coordinator for owner-requested maintenance. Build-navigation proposal deferred in favor of owner-led user education; no tutorial production requested. Unrelated root/v0.1.5/archive changes preserved. This documentation-only receipt follows the verified application with identical runtime; earlier pending-delivery statements below are superseded.
 # v0.1.13 day-video wrap (2026-12-28)
 
 Owner retained v0.1.13 and chose user education instead of changing build navigation. No website UI edits or tutorial artifact requested. Owner invoked videos followed by wrap.
