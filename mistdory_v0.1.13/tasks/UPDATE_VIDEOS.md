@@ -7,7 +7,7 @@ Explicit full command: `$videos full` (or `/videos full`). Refresh both register
 ## Scope and contracts
 
 - Generated outputs: `data/poe1.json`, `data/poe2.json`. Day mode merges proven candidates into both catalogs transactionally; explicit full mode audits all registered playlist and auxiliary videos. Do not emulate a single-game refresh by manually replacing one file or weaken the shared transaction/public-proof rules.
-- Curated dependent records: `data/guides-poe1.json` -> `crafting`. Reconcile existing records against the new PoE 1 catalog; do not reread unrelated Atlas/build/regex/farm records or fetch Sheets for a video-only task.
+- Curated dependent records: `data/guides-poe1.json` and `data/crafting-poe2.json` -> `crafting`. Reconcile each against its matching game catalog; do not reread unrelated Atlas/build/regex/farm records or fetch Sheets for a video-only task.
 - Preserve original titles, descriptions/tags, guide groups, IDs, current source edits and multilingual search metadata. Only explicit public, playable, first-party video proof is eligible. Shorts classification comes from the channel Shorts feed, not duration.
 - Day updates include regular videos and Shorts in the same requested time window and registered playlists. Compare publication time with the previous cutoff before diagnosing a missing Short. Check the Shorts filter when previewing a newly added Short.
 - No automatic creation of crafting recipes, build recommendations or guide records from video titles. Report newly discovered walkthrough candidates separately unless guide updates were also requested.
@@ -15,7 +15,7 @@ Explicit full command: `$videos full` (or `/videos full`). Refresh both register
 
 ## Execute
 
-1. Check branch/HEAD and scoped dirty paths. Save the exact current bytes of both catalogs and the guides snapshot to a unique temporary directory outside the served tree. Compare with this baseline, not just HEAD, when local edits already exist. Do not expose entire catalogs in the conversation.
+1. Check branch/HEAD and scoped dirty paths. Save the exact current bytes of both catalogs and both curated crafting snapshots to a unique temporary directory outside the served tree. Compare with this baseline, not just HEAD, when local edits already exist. Do not expose entire catalogs in the conversation.
 2. From the active version directory, run:
 
    ```powershell
@@ -24,7 +24,7 @@ Explicit full command: `$videos full` (or `/videos full`). Refresh both register
 
    The launcher resolves Node or VS Code's Node runtime. Default scope is the Vietnam calendar day from 00:00 Asia/Ho_Chi_Minh through the request cutoff; pin it with -Until ISO. It reads the bounded official channel RSS, registered playlists, and initial channel Shorts/Videos tabs, then verifies only selected day watch pages sequentially. RSS is a limited recent feed, so record its earliest timestamp and coverage without claiming an exhaustive channel audit. Unknown classification or public proof blocks the transaction. Use -Full (CLI --full) only for an explicit complete refresh; this retains the full release audit and 24-hour verification. Run once; use `-DryRun` only when a no-write audit is requested or needed to diagnose importer behavior. Network/permission failures are blockers, not evidence of no new videos. Do not change system proxy/authentication settings.
 3. Compare before/after by `cards[].id`. Report added/removed IDs and original titles, changed title/visibility/Shorts state, counts and audit time. Summarize metric-only changes rather than dumping the whole JSON diff. Review changes to `meta` and `guideRows` too: the importer audits their YouTube destinations.
-4. For each existing `crafting` record with `status: "verified-video"`, match `videoId` to a retained public card. Copy its current original `title`, canonical `url`, public status and matched card `privacyVerifiedAt` into the record's verification fields. Preserve patch/item/source context. If a video is absent or no longer public, keep the stable record ID and item context, set `status: "awaiting-video"` and `videoUrl: null`, and remove stale verification fields so the action cannot render. Report this removal explicitly. Never fabricate fresh proof. This reconciliation is required: the Guides tests compare these records with the catalog, including audit time.
+4. For each existing `crafting` record with `status: "verified-video"`, match `videoId` to a retained public card in the matching game catalog. Copy its current original `title`, canonical `url`, public status and matched card `privacyVerifiedAt` into the record's verification fields. Preserve patch/item/source context. If a video is absent or no longer public, keep the stable record ID and item context, set `status: "awaiting-video"` and `videoUrl: null`, and remove stale verification fields so the action cannot render. Report this removal explicitly. Never fabricate fresh proof. This reconciliation is required: the Guides tests compare these records with the catalog, including audit time.
 5. Validate the final files and inspect a scoped diff before reporting success. If the importer fails, stop and check whether original bytes remain intact; report any recovery need. Do not commit or publish merely because the refresh succeeded.
 
 ## Focused verification
@@ -34,7 +34,7 @@ Run from the active version, using the documented VS Code runtime fallback if No
 ```text
 node scripts/verify-catalog.cjs --require-day-refresh
 node --test tests/guides.test.cjs
-git diff --check -- data/poe1.json data/poe2.json data/guides-poe1.json
+git diff --check -- data/poe1.json data/poe2.json data/guides-poe1.json data/crafting-poe2.json
 ```
 
 The launcher already verifies the catalogs before curated-record reconciliation; the final verification above checks the deliverable. No full browser suite is needed for ordinary metrics/timestamp changes. When added/removed videos or curated actions change, preview the affected Home/Videos/Crafting views in EN/VN. Follow the local preview instructions before starting/reusing a server; verify its source directory. Do not infer successful playback from a visible link.

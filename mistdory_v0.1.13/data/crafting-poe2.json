@@ -1,0 +1,318 @@
+{
+  "schemaVersion": 1,
+  "game": "poe2",
+  "terminologySources": [
+    {
+      "url": "https://poe2db.tw/us/Desecrated_Modifiers",
+      "inspectedAt": "2026-12-29",
+      "inspectionTimeZone": "Asia/Ho_Chi_Minh",
+      "type": "database-derived",
+      "applicability": "Current database vocabulary/effect check only; does not independently certify patch 1.0 or the video currency selections.",
+      "note": "Confirms suffix-directed Necromancy, Kurgal group terminology and Echo as an option reroll rather than guaranteed cooldown."
+    }
+  ],
+  "crafting": [
+    {
+      "id": "energy-shield-gloves-05",
+      "deferred": true,
+      "title": "PoE 2 - 0.5 | Cheap Energy Shield Gloves Craft | Full Detail From Scratch",
+      "patch": "0.5",
+      "itemTarget": "Gloves",
+      "status": "verified-video",
+      "videoId": "80o3y_LA1Y8",
+      "videoUrl": "https://www.youtube.com/watch?v=80o3y_LA1Y8",
+      "privacyStatus": "public",
+      "verifiedAt": "2026-12-18T03:14:12.314Z",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=80o3y_LA1Y8",
+        "inspectedAt": "2026-12-29",
+        "inspectionTimeZone": "Asia/Ho_Chi_Minh",
+        "type": "owner-video-description",
+        "coverage": "Original description and author chapter markers only. Caption endpoint returned an empty response; footage and speech not inspected."
+      },
+      "chapters": [
+        {
+          "seconds": 74,
+          "label": "Start crafting"
+        },
+        {
+          "seconds": 278,
+          "label": "Echo Omen will cost more, CONSIDER!"
+        },
+        {
+          "seconds": 480,
+          "label": "Thank you"
+        }
+      ]
+    },
+    {
+      "id": "semi-temporalis-amulet-10",
+      "title": "PoE 2 - 1.0 | Early Semi Temporalis 2.0 - Amulet Craft",
+      "patch": "1.0",
+      "itemTarget": "Amulet",
+      "status": "verified-video",
+      "videoId": "RL1iP_FJoRs",
+      "videoUrl": "https://www.youtube.com/watch?v=RL1iP_FJoRs",
+      "privacyStatus": "public",
+      "verifiedAt": "2026-12-29T03:20:09.723Z",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=RL1iP_FJoRs",
+        "inspectedAt": "2026-12-29",
+        "inspectionTimeZone": "Asia/Ho_Chi_Minh",
+        "type": "owner-supplied-subtitles",
+        "file": "tasks/sources/amulet-craft.vi.sbv",
+        "sha256": "FBACFC376E90F5045DB51D83F41FBD4FEA91074367BAC98671737B0BAEBDFCDA",
+        "coverage": "Entire supplied Vietnamese SBV; no independent footage/audio inspection. Ambiguous item names and opening base preparation remain explicit uncertainties."
+      },
+      "summary": {
+        "en": "Semi Temporalis v2.0 amulet: prioritise +3 spell levels, add cooldown recovery, then use caster quality to reach the +4 result described by Mist.",
+        "vi": "Amulet cho Semi Temporalis v2.0: ưu tiên +3 level phép, bổ sung hồi chiêu, rồi tăng quality caster để đạt kết quả +4 level như Mist mô tả."
+      },
+      "preparation": [
+        {
+          "en": "Match the base and initial preparation to the original video before buying. The exact base, item level and opening currency still need confirmation.",
+          "vi": "Đối chiếu base và cách chuẩn bị với video gốc trước khi mua. Tên base, item level và currency mở đầu vẫn cần xác nhận."
+        },
+        {
+          "en": "Set aside a flexible Chaos budget. Mist identifies the +3 level roll as the main RNG and currency bottleneck; there is no fixed completion cost.",
+          "vi": "Chuẩn bị ngân sách Chaos linh hoạt. Mist xác định bước roll +3 level là phần tốn tài nguyên và phụ thuộc RNG nhất; không có chi phí hoàn thành cố định."
+        }
+      ],
+      "steps": [
+        {
+          "seconds": 15,
+          "title": {
+            "en": "Prepare the base",
+            "vi": "Chuẩn bị base"
+          },
+          "text": {
+            "en": "Prepare the same base as in the video, including the initial quality/fracture setup. Remove unwanted modifiers until only one remains. Check the unresolved base and currency names below before spending.",
+            "vi": "Chuẩn bị base giống video, gồm phần quality/fracture ban đầu. Xóa các mod thừa để còn một dòng. Kiểm tra những tên base và currency còn cần đối chiếu bên dưới trước khi chi tiền."
+          }
+        },
+        {
+          "seconds": 36,
+          "title": {
+            "en": "Roll exactly +3 spell levels",
+            "vi": "Roll đúng +3 level phép"
+          },
+          "text": {
+            "en": "Roll with Chaos until you hit +3 spell levels. Do not stop at +2: the later quality upgrade needs a +3 starting point. Prioritise this modifier over perfect prefixes.",
+            "vi": "Roll bằng Chaos cho tới khi có +3 level phép. Không dừng ở +2 vì bước nâng bằng quality cần bắt đầu từ +3. Ưu tiên dòng này trước, chưa cần prefix hoàn hảo."
+          }
+        },
+        {
+          "seconds": 82,
+          "title": {
+            "en": "Choose whether to spend more on extra modifiers",
+            "vi": "Cân nhắc nhánh thêm mod tốn kém"
+          },
+          "text": {
+            "en": "If you hit a useful prefix, you can try adding a modifier with Exalted and removing failed rolls. This optional branch costs more Exalted and Annulment currency. Keep rolling Chaos if you want the simpler, lower-cost route described in the video.",
+            "vi": "Nếu gặp prefix tốt, bạn có thể thử thêm mod bằng Exalted rồi xóa khi không ra dòng cần. Nhánh tùy chọn này tốn thêm Exalted và Annulment. Muốn đi theo hướng đơn giản, ít tốn kém hơn trong video thì tiếp tục roll Chaos."
+          }
+        },
+        {
+          "seconds": 260,
+          "title": {
+            "en": "Prepare the cooldown suffix",
+            "vi": "Chuẩn bị suffix hồi chiêu"
+          },
+          "text": {
+            "en": "Once +3 spell levels is ready, prepare a suffix-directed Desecration attempt from the Kurgal group. Use the suffix-only setup shown in the video; Omen of Dextral Necromancy directs the added modifier to a suffix. Confirm the exact jewellery currency before applying it.",
+            "vi": "Khi đã có +3 level phép, chuẩn bị lượt Desecration hướng vào suffix thuộc nhóm Kurgal. Dùng thiết lập chỉ thêm suffix như trong video; Omen of Dextral Necromancy có tác dụng hướng mod được thêm vào suffix. Kiểm tra đúng currency cho trang sức trước khi dùng."
+          }
+        },
+        {
+          "seconds": 295,
+          "title": {
+            "en": "Fill the prefixes; keep a usable result",
+            "vi": "Bổ sung prefix, giữ kết quả đủ dùng"
+          },
+          "text": {
+            "en": "Add the two prefix modifiers. The example lands Energy Shield and usable mana, which is enough to continue. Leave the mana roll alone if it meets your needs; the attempted improvement in the video did not work.",
+            "vi": "Thêm hai mod prefix. Ví dụ trong video ra Energy Shield và mana đã dùng được, đủ để đi tiếp. Nếu mana đáp ứng nhu cầu thì giữ lại; thao tác thử sửa dòng này trong video không thực hiện được."
+          }
+        },
+        {
+          "seconds": 364,
+          "title": {
+            "en": "Reveal and select cooldown recovery",
+            "vi": "Reveal và chọn hồi chiêu"
+          },
+          "text": {
+            "en": "Reveal the Desecrated modifier with the Echo setup active, then choose cooldown recovery when offered. Echo gives one extra reroll of the options; it does not guarantee the modifier you want.",
+            "vi": "Bật thiết lập Echo rồi reveal mod Desecrated. Chọn hồi chiêu nếu có trong các lựa chọn. Echo cho thêm một lượt đổi bộ lựa chọn, không bảo đảm ra đúng mod mong muốn."
+          }
+        },
+        {
+          "seconds": 412,
+          "title": {
+            "en": "Apply caster quality and stop at the target",
+            "vi": "Tăng quality caster tới ngưỡng cần thiết"
+          },
+          "text": {
+            "en": "Apply caster quality while checking the spell-level tooltip. In this example, 35% is enough to turn the +3 modifier into +4; going to 40% spends more than needed. Stop when your item reaches the intended result.",
+            "vi": "Tăng quality caster và kiểm tra dòng level trên món đồ. Với ví dụ này, 35% đã đủ để +3 thành +4; lên 40% là tốn thêm không cần thiết. Dừng khi món của bạn đạt kết quả cần."
+          }
+        }
+      ],
+      "cautions": [
+        {
+          "en": "This is Mist’s patch 1.0 source walkthrough, not a verified recipe for every later patch. Prices mentioned in the recording are historical examples.",
+          "vi": "Đây là hướng dẫn nguồn của Mist ở patch 1.0, chưa xác minh áp dụng cho mọi patch sau. Giá trong video chỉ là ví dụ tại thời điểm quay."
+        },
+        {
+          "en": "The failed mana-edit attempt may reflect a restriction or changed behaviour. Mist explicitly leaves the cause unresolved; do not present it as a confirmed game bug or repeat it as a working step.",
+          "vi": "Thao tác sửa mana không dùng được có thể do giới hạn hoặc thay đổi cơ chế. Mist chưa chốt nguyên nhân; không khẳng định đây là lỗi game hay hướng dẫn lại như một bước đang hoạt động."
+        }
+      ],
+      "uncertainties": [
+        {
+          "en": "Confirm the exact base, item level, opening quality/fracture currency and prefix-adding currency tier in the original video. These names cannot be established reliably from the supplied source.",
+          "vi": "Cần đối chiếu tên base, item level, currency chuẩn bị quality/fracture và cấp currency thêm prefix trong video gốc. Nguồn hiện có chưa đủ để chốt chính xác các tên này."
+        }
+      ]
+    },
+    {
+      "id": "semi-temporalis-ring-10",
+      "title": "PoE 2 - 1.0 | Early Semi Temporalis 2.0 - Ring Craft",
+      "patch": "1.0",
+      "itemTarget": "Ring",
+      "status": "verified-video",
+      "videoId": "2Ky4YnVSPX8",
+      "videoUrl": "https://www.youtube.com/watch?v=2Ky4YnVSPX8",
+      "privacyStatus": "public",
+      "verifiedAt": "2026-12-29T03:20:12.811Z",
+      "source": {
+        "url": "https://www.youtube.com/watch?v=2Ky4YnVSPX8",
+        "inspectedAt": "2026-12-29",
+        "inspectionTimeZone": "Asia/Ho_Chi_Minh",
+        "type": "owner-supplied-subtitles",
+        "file": "tasks/sources/ring-craft.vi.sbv",
+        "sha256": "4A515DBF29E2303C5D0FCD578570D83D609C0D5EB8F087704A46D17E1F89495E",
+        "coverage": "Entire supplied Vietnamese SBV; no independent footage/audio inspection. Blood suffix replacement currency and exact base name remain unconfirmed."
+      },
+      "summary": {
+        "en": "A mana-oriented ring upgrade for Semi Temporalis v2.0. Keep useful spell/mana modifiers, aim for cooldown recovery, and finish with the resistance-reduction outcome shown by Mist.",
+        "vi": "Nhẫn nâng cấp theo hướng mana cho Semi Temporalis v2.0. Giữ các dòng phép/mana hữu ích, nhắm tới hồi chiêu và kết quả trừ kháng mà Mist nhận được."
+      },
+      "preparation": [
+        {
+          "en": "Look for a base with a percentage-mana implicit. Mist checks Spell Damage, maximum Mana, critical spell damage bonus and Cast Speed before deciding how much further to spend.",
+          "vi": "Tìm base có implicit phần trăm mana. Mist xét Spell Damage, maximum Mana, bonus sát thương chí mạng phép và Cast Speed trước khi quyết định mức đầu tư tiếp."
+        },
+        {
+          "en": "The examples depend on the purchased item’s modifier layout. Check its prefixes and suffixes before using any modifier-removal currency.",
+          "vi": "Các ví dụ phụ thuộc bố cục mod của nhẫn mua được. Kiểm tra prefix/suffix trên món cụ thể trước khi dùng currency xóa mod."
+        }
+      ],
+      "steps": [
+        {
+          "seconds": 36,
+          "title": {
+            "en": "Remove the unwanted prefix",
+            "vi": "Xóa prefix không cần"
+          },
+          "text": {
+            "en": "Activate the prefix-only removal setup and try to remove added Cold Damage. The example has a one-in-three outcome and succeeds. If you lose the prefix setup you need, the route shown is to buy another base and try again.",
+            "vi": "Bật thiết lập chỉ xóa prefix và nhắm xóa dòng added Cold Damage. Ví dụ trong video có xác suất được mô tả là 1/3 và đã xóa trúng. Nếu mất bộ prefix cần giữ, hướng được dùng là mua base khác và làm lại."
+          }
+        },
+        {
+          "seconds": 60,
+          "title": {
+            "en": "Identify the suffix you can replace",
+            "vi": "Xác định suffix có thể thay"
+          },
+          "text": {
+            "en": "With prefixes ready, identify Intelligence as the suffix to replace and keep the useful existing suffixes. Check the exact Collarbone tier and suffix-directed setup in the original video before using them.",
+            "vi": "Khi prefix đã xong, xác định Intelligence là suffix cần thay và giữ các suffix hữu ích còn lại. Kiểm tra đúng cấp Collarbone và thiết lập hướng suffix trong video gốc trước khi dùng."
+          }
+        },
+        {
+          "seconds": 105,
+          "title": {
+            "en": "Add the Kurgal cooldown attempt",
+            "vi": "Thêm lượt nhắm hồi chiêu nhóm Kurgal"
+          },
+          "text": {
+            "en": "Apply the suffix-directed Kurgal setup. On the full item shown, it replaces a suffix: removing Intelligence is ideal, while losing critical damage or Cast Speed is a setback. The actual craft loses critical damage, so be prepared for a less favourable outcome.",
+            "vi": "Dùng thiết lập hướng suffix thuộc nhóm Kurgal. Trên món đã đầy mod trong ví dụ, một suffix sẽ bị thay: xóa Intelligence là tốt nhất; mất chí mạng hoặc Cast Speed là bất lợi. Lượt craft thực tế mất dòng chí mạng, nên cần tính trước cả nhánh không thuận lợi."
+          }
+        },
+        {
+          "seconds": 145,
+          "title": {
+            "en": "Prepare Echo for the reveal",
+            "vi": "Chuẩn bị Echo khi reveal"
+          },
+          "text": {
+            "en": "Prepare Omen of Abyssal Echoes and keep it active when revealing. It lets you reroll the offered options once, improving your chance to find cooldown recovery without guaranteeing success.",
+            "vi": "Chuẩn bị Omen of Abyssal Echoes và bật khi reveal. Omen cho đổi bộ lựa chọn một lần, giúp có thêm cơ hội tìm hồi chiêu nhưng không bảo đảm thành công."
+          }
+        },
+        {
+          "seconds": 189,
+          "title": {
+            "en": "Replace Intelligence with the Blood suffix attempt",
+            "vi": "Thử thay Intelligence bằng suffix Blood"
+          },
+          "text": {
+            "en": "Use the jewellery suffix-replacement item referred to as Blood to replace Intelligence while keeping Cast Speed. Aim for the described elemental-resistance reduction against enemies in your storm. Confirm the exact item name in the video before buying or applying it.",
+            "vi": "Dùng vật phẩm thay suffix trang sức được gọi là Blood để sửa Intelligence và giữ Cast Speed. Nhắm dòng được mô tả là kẻ địch trong storm bị giảm kháng nguyên tố. Cần xác nhận đúng tên vật phẩm trong video trước khi mua hoặc dùng."
+          }
+        },
+        {
+          "seconds": 240,
+          "title": {
+            "en": "Reveal the outcomes",
+            "vi": "Reveal các kết quả"
+          },
+          "text": {
+            "en": "Reveal with Echo active and select cooldown recovery when offered. Then reveal the remaining random result. The example lands the desired Blood resistance-reduction modifier, but another craft can roll differently.",
+            "vi": "Reveal khi Echo đang bật và chọn hồi chiêu nếu có. Sau đó mở kết quả ngẫu nhiên còn lại. Ví dụ trong video ra đúng mod Blood trừ kháng mong muốn, nhưng món khác có thể ra kết quả khác."
+          }
+        },
+        {
+          "seconds": 273,
+          "title": {
+            "en": "Tune numeric rolls only if the budget allows",
+            "vi": "Chỉnh trị số khi ngân sách cho phép"
+          },
+          "text": {
+            "en": "If the budget allows, reroll the values toward the pair described as 12 cooldown and 6 mana. The video also accepts 5 mana as usable. Check the exact units on your item and treat this as optional optimisation.",
+            "vi": "Nếu ngân sách cho phép, roll lại trị số về cặp được gọi là 12 cooldown và 6 mana. Trong video, 5 mana cũng được xem là dùng được. Kiểm tra đúng đơn vị trên món thực tế; đây chỉ là bước tối ưu tùy chọn."
+          }
+        },
+        {
+          "seconds": 302,
+          "title": {
+            "en": "Finish with mana quality",
+            "vi": "Hoàn thiện bằng quality mana"
+          },
+          "text": {
+            "en": "Apply mana quality to improve the mana-related modifiers. This finishes the transition ring used for the later mana-stacking direction of the build.",
+            "vi": "Tăng quality mana để nâng các dòng liên quan mana. Đây là bước hoàn thiện chiếc nhẫn chuyển tiếp cho hướng stack mana về sau của build."
+          }
+        }
+      ],
+      "cautions": [
+        {
+          "en": "Patch 1.0 source walkthrough. One-in-three remarks apply to Mist’s item layout; no probability calculation or guaranteed number of reveals has been independently verified.",
+          "vi": "Hướng dẫn nguồn ở patch 1.0. Các câu 1/3 gắn với bố cục mod của món Mist dùng; chưa kiểm chứng phép tính xác suất hay số lần reveal chắc chắn thành công."
+        },
+        {
+          "en": "Removal and replacement can lose valuable modifiers. Echo and repeated attempts add cost; the prices and extra spending mentioned in the recording are not a current budget estimate.",
+          "vi": "Xóa và thay mod có thể làm mất dòng tốt. Echo và việc làm lại làm tăng chi phí; giá và khoản chi thêm trong video không phải dự toán ngân sách hiện tại."
+        }
+      ],
+      "uncertainties": [
+        {
+          "en": "Confirm the exact base, Collarbone tier and Blood replacement item on screen before spending. The storm resistance modifier is paraphrased from the supplied speech, not independently identified as an exact game modifier.",
+          "vi": "Xác nhận đúng base, cấp Collarbone và vật phẩm Blood trên màn hình trước khi chi tiền. Dòng trừ kháng trong storm được diễn đạt theo lời nói, chưa xác định độc lập nguyên văn mod trong game."
+        }
+      ]
+    }
+  ]
+}

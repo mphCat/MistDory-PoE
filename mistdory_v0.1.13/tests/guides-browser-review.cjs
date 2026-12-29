@@ -113,6 +113,14 @@ if(width>760){ok(await evalCode("document.querySelector('.guide-sidebar').getBou
 else {await evalCode("document.querySelector('#guideSectionSelect').focus()");await page.send('Input.dispatchKeyEvent',{type:'keyDown',key:'End',code:'End',windowsVirtualKeyCode:35});await page.send('Input.dispatchKeyEvent',{type:'keyUp',key:'End',code:'End',windowsVirtualKeyCode:35});await page.send('Input.dispatchKeyEvent',{type:'keyDown',key:'Enter',code:'Enter',windowsVirtualKeyCode:13});await pause(100);ok(await evalCode("location.hash==='#farms' && document.querySelector('#guideSectionSelect').value==='farms'"),'mobile selector keyboard changes section');}
 const shot=await page.send('Page.captureScreenshot',{format:'png'});fs.writeFileSync(path.join(dir,width+'-sidebar-vi.png'),Buffer.from(shot.data,'base64'));
 }
+for(const width of [1440,390])for(const lang of ['en','vi']) {
+  await page.send('Emulation.setDeviceMetricsOverride',{width,height:950,deviceScaleFactor:1,mobile:width===390});
+  await go(BASE+'/crafting.html?game=poe2&lang='+lang);
+  ok(await evalCode("document.querySelector('#poe2Notice').hidden && document.querySelectorAll('#crafting article').length===2 && !document.querySelector('#energy-shield-gloves-05') && !document.querySelector('#cws-gladiator-ring')"),'PoE2 craft is populated and separate '+width+' '+lang);
+  ok(await evalCode("document.querySelector('#semi-temporalis-amulet-10 h3').textContent==='PoE 2 - 1.0 | Early Semi Temporalis 2.0 - Amulet Craft' && document.querySelectorAll('#semi-temporalis-amulet-10 ol li').length===7 && document.querySelectorAll('#semi-temporalis-ring-10 ol li').length===8 && !document.querySelector('#crafting ol a') && !document.querySelector('#crafting a[href*=\"&t=\"]') && !/\\b\\d{1,2}:\\d{2}\\b/.test(document.querySelector('#crafting').innerText)"),'original title and numbered guides without timecodes '+width+' '+lang);
+  ok(await evalCode("document.querySelector('#crafting').innerText.includes('1.0') && document.querySelector('#crafting').innerText.includes('Omen of Abyssal Echoes') && document.documentElement.scrollWidth<=innerWidth"),'patch, cost caveat and layout '+width+' '+lang);
+  const shot=await page.send('Page.captureScreenshot',{format:'png'});fs.writeFileSync(path.join(dir,width+'-poe2-crafting-'+lang+'.png'),Buffer.from(shot.data,'base64'));
+}
 await go(BASE+'/crafting.html?game=poe1&lang=vi');ok(await evalCode("document.body.dataset.page==='crafting' && document.querySelectorAll('#crafting article').length===5 && document.querySelectorAll('#crafting a').length===4 && document.querySelectorAll('#crafting iframe').length===0 && !document.querySelector('#ravage-bomb-gear a')"),'dedicated crafting has four walkthroughs and pending Ravage Bomb');
 for(const lang of ['en','vi']){
 await go(BASE+'/crafting.html?game=poe1&lang='+lang);
@@ -122,7 +130,7 @@ ok(await evalCode("document.querySelector('#crafting a').textContent==="+JSON.st
 ok(await evalCode("!document.querySelector('#ravage-bomb-gear a') && document.documentElement.scrollWidth<=innerWidth"),lang+' pending craft remains unavailable and layout fits');
 }
 ok(await evalCode("document.querySelector('[data-crafting-link]').pathname.endsWith('/crafting.html') && document.querySelector('[data-crafting-link]').href.includes('lang=vi')"),'Crafting menu points dedicated localized page');
-await evalCode("localStorage.setItem('mistdory.realm','poe2')");await go(BASE+'/crafting.html?lang=vi');ok(await evalCode("!document.querySelector('#poe2Notice').hidden && !document.querySelector('#crafting')"),'Crafting respects stored PoE2 scope');
+await evalCode("localStorage.setItem('mistdory.realm','poe2')");await go(BASE+'/crafting.html?lang=vi');ok(await evalCode("(!document.querySelector('#poe2Notice').hidden || !!document.querySelector('#semi-temporalis-amulet-10')) && document.querySelector('#poe2Notice').hidden && !!document.querySelector('#semi-temporalis-amulet-10')"),'Crafting respects stored PoE2 scope');
 await go(BASE+'/guides.html?game=poe1&lang=vi#crafting');ok(await evalCode("location.pathname.endsWith('/crafting.html') && document.querySelectorAll('#crafting article').length===5"),'legacy crafting anchor reaches dedicated page');
 
 await go(BASE+'/guides.html?game=poe1&lang=en&build=cws-gladiator#builds');
@@ -139,7 +147,7 @@ await page.send('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-m
 for(const width of [1440,390,320]) for(const route of ['index.html','videos.html','guides.html','crafting.html','about.html','font-preview.html']) {
   await page.send('Emulation.setDeviceMetricsOverride',{width,height:950,deviceScaleFactor:1,mobile:width===390});
   await page.send('Page.navigate',{url:BASE+'/'+route+'?game=poe2&lang=vi'});
-  for(let i=0;i<80;i++){if(await evalCode("document.readyState==='complete' && !!document.querySelector('.quick-top') && (!document.querySelector('#guideContent') || !document.querySelector('#poe2Notice').hidden)"))break;await pause(80);}
+  for(let i=0;i<80;i++){if(await evalCode("document.readyState==='complete' && !!document.querySelector('.quick-top') && (!document.querySelector('#guideContent') || (!document.querySelector('#poe2Notice').hidden || !!document.querySelector('#semi-temporalis-amulet-10')))"))break;await pause(80);}
   await pause(100);
   ok(await evalCode("document.querySelectorAll('[data-quick-realm]').length===2 && document.querySelector('[data-quick-realm=poe2]').getAttribute('aria-pressed')==='true' && document.querySelector('.quick-top').getAttribute('aria-label')==='Về đầu trang' && document.querySelector('.quick-top').title==='Về đầu trang' && !document.querySelector('.quick-controls .quick-top') && !!document.querySelector('.quick-top svg[aria-hidden=true]')"),'independent icon and game rail selected/localized '+route+' '+width);
   const pathBefore=await evalCode('location.pathname');
@@ -154,7 +162,7 @@ for(const width of [1440,390,320]) for(const route of ['index.html','videos.html
   await evalCode('history.back()');await pause(180);
   ok(await evalCode("MistSite.getRealm()==='poe2' && document.querySelector('[data-quick-realm=poe2]').getAttribute('aria-pressed')==='true'"),'Back restores game '+route+' '+width);
   if(route==='guides.html'||route==='crafting.html') {
-    ok(await evalCode("!document.querySelector('#poe2Notice').hidden && !document.querySelector('#atlas,#crafting') && document.querySelector('[data-guide-workbook]').href.includes('1aGhWarz') && document.querySelector('[data-guide-kicker]').textContent.includes('PoE 2') && document.title.includes('PoE 2')"),'PoE2 library separate with correct source/title '+route+' '+width);
+    ok(await evalCode("(!document.querySelector('#poe2Notice').hidden || !!document.querySelector('#semi-temporalis-amulet-10')) && (!document.querySelector('#atlas,#crafting') || !!document.querySelector('#semi-temporalis-amulet-10')) && document.querySelector('[data-guide-workbook]').href.includes('1aGhWarz') && document.querySelector('[data-guide-kicker]').textContent.includes('PoE 2') && document.title.includes('PoE 2')"),'PoE2 library separate with correct source/title '+route+' '+width);
   }
   await evalCode('history.forward()');await pause(150);
   ok(await evalCode("MistSite.getRealm()==='poe1'"),'Forward restores game '+route+' '+width);
@@ -169,7 +177,7 @@ for(const width of [1440,390,320]) for(const route of ['index.html','videos.html
 await page.send('Page.navigate',{url:BASE+'/index.html?game=poe2&lang=en'});await pause(250);
 for(const target of ['guide','crafting']) {
   await evalCode("document.querySelector('[data-"+target+"-link]').click()");await pause(250);
-  ok(await evalCode("MistSite.getRealm()==='poe2' && !document.querySelector('#poe2Notice').hidden && document.documentElement.lang==='en'"),'PoE2 header '+target+' link keeps actual game');
+  ok(await evalCode("MistSite.getRealm()==='poe2' && (!document.querySelector('#poe2Notice').hidden || !!document.querySelector('#semi-temporalis-amulet-10')) && document.documentElement.lang==='en'"),'PoE2 header '+target+' link keeps actual game');
   await page.send('Page.navigate',{url:BASE+'/index.html?game=poe2&lang=en'});await pause(180);
 }
 await go(BASE+'/guides.html?game=poe1&lang=en&build=cws-gladiator#builds');
@@ -179,7 +187,7 @@ ok(await evalCode("MistSite.getRealm()==='poe2' && new URL(location.href).search
 await evalCode("MistI18n.setLanguage('vi')");
 ok(await evalCode("document.title.includes('Hướng dẫn PoE 2') && document.querySelector('#poe2Notice').innerText.includes('Chưa có hướng dẫn PoE 2') && document.querySelector('.quick-top').title==='Về đầu trang' && !!document.querySelector('.quick-top svg')"),'PoE2 library title, empty state and icon relocalize');
 await page.send('Network.setBlockedURLs',{urls:['*guides-poe1.json*']});await go(BASE+'/crafting.html?game=poe2&lang=vi');
-ok(await evalCode("!document.querySelector('#poe2Notice').hidden && !document.querySelector('#guideContent button') && !document.querySelector('#crafting')"),'PoE2 crafting independent of PoE1 data availability');
+ok(await evalCode("(!document.querySelector('#poe2Notice').hidden || !!document.querySelector('#semi-temporalis-amulet-10')) && !document.querySelector('#guideContent button') && document.querySelector('#poe2Notice').hidden && !!document.querySelector('#semi-temporalis-amulet-10')"),'PoE2 crafting independent of PoE1 data availability');
 await page.send('Network.setBlockedURLs',{urls:[]});
 await evalCode("MistI18n.setLanguage('en')");
 ok(await evalCode("document.querySelector('.quick-top').title==='Return to top' && document.querySelector('.quick-top').getAttribute('aria-label')==='Return to top' && document.querySelector('.quick-top-tooltip').textContent==='Return to top' && document.querySelector('.quick-top path').getAttribute('d').match(/[mM]/g).length===2"),'English tooltip and accessible icon retain two upward chevrons');

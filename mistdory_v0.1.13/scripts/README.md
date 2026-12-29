@@ -78,3 +78,7 @@ The public HTML view of `Mist Path of Exile 2` was inspected on 2026-12-01. Its 
 ## Game status and launch information
 
 Use `../tasks/UPDATE_GAME_INFO.md` for bounded source reconciliation. `../data/game-info.json` is separate from generated video catalogs and owner Sheets. PoEDB/PoE2DB supply game references; original GGG announcements control official launch precision. No public browser scrape or recurring task runs. Verify with `node --test tests/game-info.test.cjs`, then `tests/game-info-browser-review.cjs` against an inspected preview and seven-page packaging. A countdown reaching zero does not establish server availability.
+
+## PoE 2 written Crafting
+
+The Crafting page reads data/crafting-poe2.json separately from PoE1. Owner-supplied subtitle provenance, hashes and unresolved item identities are recorded in [POE2_CRAFT_SOURCE.md](../tasks/POE2_CRAFT_SOURCE.md). EN/VI summaries, preparation, numbered steps and cautions are curated; source timecodes remain internal. the video importer does not generate recipes. Keep source.file and sha256 aligned with the excluded raw SBV evidence. deferred:true retains a record while hiding it from the Crafting page. Reconcile verified public title/URL/timestamp fields against the matching game catalog using the [video recipe](../tasks/UPDATE_VIDEOS.md). Run Guides tests and preview both games/languages after changing the shared renderer.

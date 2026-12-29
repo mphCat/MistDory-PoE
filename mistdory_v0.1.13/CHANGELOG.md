@@ -1,3 +1,9 @@
+# December29 - PoE2 written Crafting
+
+- Add source-backed Ring/Amulet EN/VI numbered walkthroughs, preparation and RNG/uncertainty notes. Keep one original-video action; omit visible timecodes and images by owner choice.
+- Retain Gloves as deferred; preserve PoE1 guides and shared counter storage.
+- Catch up registered December25/27 uploads: full Ring, full Amulet and separate Amulet Short; catalogs48/64 ->48/67. No full-channel audit or other-day refresh.
+- Record owner-supplied SBV hashes outside runtime, extend Crafting proof reconciliation to both games and update feature navigation/testing pointers.
 ## v0.1.13 - 2026-12-24
 
 Owner-authorized successor to v0.1.12. Adds one regular PoE2 video and one Short through the bounded December24 day update (48/64). Updates source-backed current status to PoE1 3.30.0f and PoE2 1.0.1 / Hotfix4; schedules the official Weapons of Mass Corruption event separately at 2026-12-26T19:00:00Z. Adds /ggg recipe and discoverable skill, verified preview on resume, and a separate local milestone-based agent dashboard. Persistent counter configuration and storage are preserved. Owner requested wrap; 97/97 offline, day catalog gate and eight-page packaging passed. Focused video/GGG/dashboard browser results and actual delivery state are recorded in HANDOFF.md.

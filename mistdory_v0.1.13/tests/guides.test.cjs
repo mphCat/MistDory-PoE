@@ -5,6 +5,35 @@ const fs = require('node:fs');
 const path = require('node:path');
 const data = require('../data/guides-poe1.json');
 const policy = require('../js/url-policy.js');
+
+test('PoE2 written crafts preserve catalog proof, subtitle provenance and timestamp bounds', () => {
+  const snapshot=require('../data/crafting-poe2.json');
+  const catalog=require('../data/poe2.json');
+  assert.equal(snapshot.game,'poe2');
+  assert.equal(snapshot.crafting.find(item=>item.itemTarget==='Gloves').deferred,true);
+  const visible=snapshot.crafting.filter(item=>!item.deferred);
+  assert.deepEqual(visible.map(item=>item.itemTarget),['Amulet','Ring']);
+  for(const id of ['RL1iP_FJoRs','2Ky4YnVSPX8','Rkp7T9ScySo'])assert.equal(catalog.cards.find(card=>card.id===id).type,'CRAFTING');
+  for(const item of snapshot.crafting) {
+    const video=catalog.cards.find(card=>card.id===item.videoId);
+    assert.ok(video);assert.equal(item.title,video.title);
+    assert.equal(item.videoUrl,video.url);assert.equal(item.verifiedAt,video.privacyVerifiedAt);
+    assert.equal(item.privacyStatus,video.privacyStatus);
+    if(item.deferred)continue;
+    assert.equal(item.patch,'1.0');assert.equal(item.source.type,'owner-supplied-subtitles');
+    const source=fs.readFileSync(path.join(__dirname,'..',item.source.file));
+    assert.equal(require('node:crypto').createHash('sha256').update(source).digest('hex').toUpperCase(),item.source.sha256);
+    const timecodes=[...source.toString('utf8').matchAll(/^(\d+):(\d+):(\d+(?:\.\d+)?),/gm)].map(m=>Number(m[1])*3600+Number(m[2])*60+Number(m[3]));
+    assert.ok(timecodes.length>20);
+    assert.ok(item.steps.length>=7);let previous=-1;
+    for(const step of item.steps){
+      assert.ok(step.seconds>=previous&&step.seconds<=Math.max(...timecodes));previous=step.seconds;
+      for(const field of ['title','text'])for(const lang of ['en','vi'])assert.ok(step[field][lang]?.length>5);
+      assert.equal(policy.safeExternalUrl(item.videoUrl+'&t='+step.seconds+'s'),item.videoUrl+'&t='+step.seconds+'s');
+    }
+    assert.ok(item.cautions.length>=2);assert.ok(item.uncertainties.length);
+  }
+});
 test('guide sources have safe links, stable unique IDs and explicit patch boundaries', () => {
   const ids = new Set();
   for (const list of [data.atlas, data.builds, data.regex, data.crafting, data.farms]) for (const item of list) {
