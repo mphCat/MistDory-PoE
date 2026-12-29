@@ -1,3 +1,6 @@
+# CI subtitle byte-preservation fix - December29
+
+First application53e5aa6 pushed; Pages52483165361 stopped before deploy with97/98 tests. The only failure was the source-hash check: Git stored LF while original Windows SBVs useCRLF. Added scoped active .gitattributes -text rules for the two owner subtitle files and re-staged their original bytes. The source hashes/tests remain unchanged; this fixes cross-platform evidence storage without weakening validation. Runtime is unchanged. Follow-up commit/push/Pages pending actual results. Earlier local98/98 and browser evidence remain applicable.
 # Authorized Crafting wrap - December29
 
 Owner accepted the text-first Ring/Amulet presentation and invoked wrap. Final scope: seven Amulet/eight Ring EN/VI numbered steps from owner subtitles, one original-video action per guide, no visible timecodes or generated/extracted images. Gloves remains deferred/hidden. Three registered uploads caught up for December25/27 only; catalog48/67. Existing112cards, curated guideRows/featured selections, PoE1 guide bytes and counter configuration/storage preserved. Exact uncertain item names and the failed mana-edit remain disclosed; no independent footage/audio/gameplay or complete-channel inspection claimed.

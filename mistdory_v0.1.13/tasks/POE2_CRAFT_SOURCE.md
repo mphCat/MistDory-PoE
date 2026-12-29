@@ -22,3 +22,5 @@ The Amulet subtitles match the full walkthrough, not the separate `Rkp7T9ScySo` 
 Established importer ran for December25 and27, each00:00–23:59:59 Asia/Ho_Chi_Minh. Three watch pages checked, adding full Amulet, full Ring and separate Amulet Short. Bounded RSS15 entries reached2026-12-18T19:10:00Z and covered both day starts; discovery is not exhaustive. Catalogs48/64 ->48/67; no removals. Existing112cards, guideRows, featured IDs, PoE1 Crafting and historical full-audit timestamps retained. Only new cards are manually classified `CRAFTING`; Shorts remains identified by `isShort:true`. `lastPartialRefresh` records the final December27 window, so this record preserves both executed dates. No other date or full-channel audit is claimed.
 
 Verification/delivery results belong in active HANDOFF.md and TEAM-038. This source record does not itself establish commit, push or deployment.
+
+The active version .gitattributes marks these two SBV evidence files -text so Git preserves original bytes and source hashes across operating systems.
